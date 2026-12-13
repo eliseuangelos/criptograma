@@ -1,0 +1,58 @@
+name: Publicar no GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # Enquanto o banco não atingir as cotas mínimas (500 palavras por tamanho), a compilação é
+      # interrompida de propósito. Para publicar uma versão de testes, crie em
+      # Settings > Secrets and variables > Actions > Variables a variável ALLOW_PARTIAL_BANK com o valor true.
+      ALLOW_PARTIAL_BANK: ${{ vars.ALLOW_PARTIAL_BANK }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      # Depois do primeiro `npm install` local, faça commit do package-lock.json e troque por `npm ci`.
+      - run: npm install --no-audit --no-fund
+      # bank:build -> validate (cotas) -> testes -> vite build -> verificação dos caminhos relativos do dist
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  # Verificação de tipos em paralelo: se falhar, a execução fica vermelha, mas não bloqueia a publicação.
+  typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - run: npm run typecheck
