@@ -1,0 +1,195 @@
+/* Impressão profissional em A4: só a folha .ps é impressa; menus, botões e controles ficam ocultos. */
+@page {
+  size: A4 portrait;
+  margin: 13mm 12mm 15mm;
+}
+
+@media screen {
+  .print-only {
+    display: none !important;
+  }
+}
+
+@media print {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .screen-only {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  .app {
+    max-width: none;
+    padding: 0;
+  }
+
+  .ps {
+    color: #000;
+    font: 11pt/1.35 Georgia, 'Times New Roman', serif;
+  }
+  .ps-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin: 0 0 4mm;
+    padding-bottom: 2mm;
+    border-bottom: 0.5mm solid #000;
+    break-after: avoid;
+  }
+  .ps-title {
+    margin: 0;
+    font-size: 21pt;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+  .ps-sub {
+    margin: 0;
+    font: 10pt Arial, Helvetica, sans-serif;
+  }
+  .ps-message {
+    margin: 0 0 4mm;
+    padding: 2.5mm 0 3.5mm;
+    border-top: 1.1mm double #000;
+    border-bottom: 0.3mm solid #000;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .ps-msg-flow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3mm 5mm;
+  }
+  .ps-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 1.2mm;
+  }
+  .ps-punct {
+    padding-bottom: 1mm;
+    font-size: 16pt;
+    font-weight: 700;
+    line-height: 1;
+  }
+  .ps-solution {
+    margin: 4mm 0 0;
+    font-size: 13pt;
+    font-style: italic;
+  }
+
+  /* célula: símbolo em cima, quadro para a letra embaixo */
+  .pc {
+    display: inline-flex;
+    flex-direction: column;
+    width: 10mm;
+    border: 0.35mm solid #000;
+    background: #fff;
+  }
+  .pc-glyph {
+    display: block;
+    width: 100%;
+    height: 8mm;
+    padding: 1.5mm;
+    color: #000;
+  }
+  .pc-box {
+    display: block;
+    height: 7mm;
+    border-top: 0.25mm solid #000;
+    font: 700 12pt/7mm Georgia, 'Times New Roman', serif;
+    text-align: center;
+  }
+  .pc-block {
+    background: #3b3d42;
+    border-color: #3b3d42;
+  }
+  .pc-block svg {
+    display: block;
+    flex: 1;
+    width: 100%;
+    min-height: 15mm;
+  }
+  .pc-block rect {
+    fill: #3b3d42;
+  }
+
+  .ps-words {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .ps-word {
+    display: grid;
+    grid-template-columns: 8mm max-content 1fr;
+    column-gap: 4mm;
+    align-items: center;
+    padding: 1.8mm 0;
+    border-bottom: 0.2mm solid #888;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .ps-no {
+    font-weight: 700;
+  }
+  .ps-cells {
+    display: inline-flex;
+    gap: 1.2mm;
+  }
+  .ps-clue {
+    font-size: 10.5pt;
+    font-style: italic;
+  }
+  .ps-answer {
+    font-size: 13pt;
+    font-style: normal;
+    letter-spacing: 0.04em;
+  }
+  .ps-foot {
+    margin: 3mm 0 0;
+    font: 9pt Arial, Helvetica, sans-serif;
+  }
+
+  /* gabarito opcional: sempre em página própria */
+  .ps-key {
+    break-before: page;
+    page-break-before: always;
+  }
+  .ps-key .ps-word {
+    padding: 1.4mm 0;
+  }
+  .ps-legend-title {
+    margin: 3mm 0 1.5mm;
+    font-size: 10.5pt;
+    break-after: avoid;
+  }
+  .ps-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2mm 3.5mm;
+    break-inside: avoid;
+    font-size: 10pt;
+  }
+  .ps-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 1mm;
+    font-weight: 700;
+  }
+  .ps-legend-glyph {
+    width: 4.5mm;
+    height: 4.5mm;
+    color: #000;
+  }
+}

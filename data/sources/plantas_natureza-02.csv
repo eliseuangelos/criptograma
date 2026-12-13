@@ -1,0 +1,246 @@
+#category=plantas_natureza
+word;subtype;clue;tags;reference;sourceUrl
+AMEIXA;fruto;Fruta de caroço, de casca lisa roxa ou amarela.;fruta,caroco,arvore,doce;Prunus domestica
+ARATICUM;fruto;Fruta de polpa doce e cremosa, de casca coberta de escamas.;fruta,brasil,cerrado,polpa;Annona crassiflora
+BACURI;fruto;Fruto amazônico de casca grossa e polpa branca perfumada.;fruta,amazonia,polpa;Platonia insignis
+CAMBUCI;fruto;Fruta paulista de formato achatado, nativa da mata atlântica.;fruta,sao paulo,mata atlantica;Campomanesia phaea
+CIDRA;fruto;Fruto cítrico grande, de casca grossa e aromática.;fruta,citrico,casca;Citrus medica
+CUPUAÇU;fruto;Fruto amazônico de polpa ácida usada em doces e sorvetes.;fruta,amazonia,polpa,doce;Theobroma grandiflorum
+GRAVIOLA;fruto;Fruta de casca verde espinhosa e polpa branca, doce e ácida.;fruta,tropical,polpa;Annona muricata
+GROSELHA;fruto;Pequena fruta vermelha e ácida, que cresce em cachos.;fruta,vermelho,cacho,acida;Ribes rubrum
+JENIPAPO;fruto;Fruto de polpa escura, de cujo suco indígenas extraem tinta.;fruta,tinta,indigena,brasil;Genipa americana
+JUJUBA;fruto;Pequeno fruto de polpa doce e farinácea, parecido com a tâmara.;fruta,doce,arvore;Ziziphus jujuba
+LICHIA;fruto;Fruta de casca rugosa avermelhada e polpa branca, translúcida e doce.;fruta,asia,polpa;Litchi chinensis
+MAMÃO;fruto;Fruta tropical de polpa alaranjada e sementes escuras no centro.;fruta,tropical,sementes;Carica papaya
+MANGABA;fruto;Fruta do cerrado e do litoral, que só se come bem madura, ao cair.;fruta,brasil,nordeste;Hancornia speciosa
+MEXERICA;fruto;Fruta cítrica de casca solta, fácil de descascar, e gomos doces.;fruta,citrico,gomos,tangerina;Citrus reticulata
+MIRTILO;fruto;Pequena fruta azul-escura, rica em antocianinas.;fruta,azul,pequena,antioxidante;Vaccinium myrtillus
+NÊSPERA;fruto;Fruta amarela de caroços grandes e polpa suculenta.;fruta,arvore,amarelo;Eriobotrya japonica
+PÊSSEGO;fruto;Fruta de casca aveludada e caroço grande.;fruta,caroco,verao,veludo;Prunus persica
+PITAYA;fruto;Fruto de cactos, de casca rosa vibrante e polpa com pequenas sementes.;fruta,cacto,rosa;Hylocereus undatus
+PITOMBA;fruto;Fruta de polpa translúcida doce e ácida, nativa do Brasil.;fruta,brasil,polpa;Talisia esculenta
+PUPUNHA;fruto;Fruto de palmeira que se come cozido, também fonte de palmito.;fruta,palmeira,amazonia,palmito;Bactris gasipaes
+TOMATE;fruto;Fruto vermelho muito usado em molhos e saladas.;fruta,molho,salada,horta;Solanum lycopersicum
+UVAIA;fruto;Pequeno fruto amarelo da mata, de sabor ácido e adocicado.;fruta,mata atlantica,amarelo;Eugenia pyriformis
+CASTANHA;fruto;Semente comestível de casca dura, extraída de árvore amazônica.;semente,para,casca,amazonia;Bertholletia excelsa
+AZEITONA;fruto;Fruto da oliveira, de que se extrai o azeite.;fruta,oliveira,azeite,conserva;Olea europaea
+MURICI;fruto;Fruto amarelo e aromático de arbustos do cerrado e do Nordeste.;fruta,cerrado,nordeste,amarelo;Byrsonima crassifolia
+TUCUMÃ;fruto;Fruto de palmeira amazônica, de polpa alaranjada.;fruta,palmeira,amazonia;Astrocaryum aculeatum
+BACABA;fruto;Palmeira amazônica de que se faz um suco grosso e escuro.;fruta,palmeira,amazonia;Oenocarpus bacaba
+BABAÇU;fruto;Palmeira de cujos cocos se extrai óleo, típica do Maranhão e do Piauí.;palmeira,oleo,nordeste;Attalea speciosa
+MACAÚBA;fruto;Palmeira de frutos comestíveis, comum no cerrado.;palmeira,cerrado,fruto;Acrocomia aculeata
+PINHÃO;fruto;Semente comestível da araucária, típica do inverno no sul do Brasil.;araucaria,sul,inverno,semente;Araucaria angustifolia
+GUARANÁ;fruto;Planta amazônica cujas sementes dão nome a um refrigerante.;amazonia,semente,energetico;Paullinia cupana
+CACAU;fruto;Fruto de cujas sementes se faz o chocolate.;chocolate,semente,fruto,tropical;Theobroma cacao
+ALGODÃO;planta;Planta de cujos capulhos se extrai a fibra branca usada em tecidos.;fibra,tecido,lavoura,branco;Gossypium hirsutum
+ARROZ;planta;Cereal de grãos brancos, cultivado em campos alagados.;cereal,graos,lavoura,alimento;Oryza sativa
+CENTEIO;planta;Cereal de grãos escuros, usado em pães, típico de climas frios.;cereal,graos,pao,frio;Secale cereale
+LINHO;planta;Planta de cujas fibras se faz tecido e de cujas sementes se extrai óleo.;fibra,tecido,semente,oleo;Linum usitatissimum
+SISAL;planta;Planta de folhas rígidas cujas fibras servem para cordas.;fibra,corda,semiarido,agave;Agave sisalana
+TABACO;planta;Planta de folhas grandes que são secas e usadas no fumo.;folhas,lavoura,fumo;Nicotiana tabacum
+CAFÉ;planta;Arbusto cujas sementes torradas dão uma bebida estimulante.;bebida,semente,arbusto,lavoura;Coffea arabica
+BAUNILHA;planta;Orquídea cujas favas fornecem um aroma muito usado em doces.;orquidea,aroma,doce,vagem;Vanilla planifolia
+CAMOMILA;planta;Planta de pequenas flores brancas usada em chás calmantes.;cha,flor,calmante,erva;Matricaria chamomilla
+COGUMELO;planta;Organismo de chapéu e haste que cresce em locais úmidos, nem planta nem animal.;fungo,umido,chapeu,floresta;Reino Fungi
+GENGIBRE;planta;Raiz picante e aromática, usada como tempero e em chás.;raiz,tempero,picante,cha;Zingiber officinale
+PIMENTÃO;fruto;Fruto de casca lisa e brilhante, verde, amarelo ou vermelho, usado como legume.;legume,horta,colorido,tempero;Capsicum annuum
+SALSINHA;planta;Erva de folhas verdes usada para temperar, junto com a cebolinha.;erva,tempero,horta,verde;Petroselinum crispum
+BRÓCOLIS;planta;Hortaliça verde de ramos com botões de flores, rica em fibras.;horta,verde,legume,fibras;Brassica oleracea
+CHICÓRIA;planta;Hortaliça de folhas amargas, parente da escarola.;horta,folhas,amargo;Cichorium intybus
+ABÓBORA;fruto;Fruto grande de casca grossa e polpa alaranjada, usado em doces e sopas.;horta,laranja,sopa,legume;Gênero Cucurbita
+AGRIÃO;planta;Hortaliça de sabor picante que cresce em água corrente.;horta,folhas,agua,salada;Nasturtium officinale
+ALFACE;planta;Hortaliça de folhas tenras, base das saladas.;horta,salada,folhas,verde;Lactuca sativa
+ASPARGO;planta;Hortaliça de brotos tenros e alongados, comestíveis.;horta,brotos,legume,verde;Asparagus officinalis
+AVEIA;planta;Cereal usado em mingaus e farinhas, rico em fibras.;cereal,graos,fibras,mingau;Avena sativa
+BATATA;planta;Tubérculo que cresce debaixo da terra, base de muitos pratos.;tuberculo,horta,terra,alimento;Solanum tuberosum
+CENOURA;planta;Raiz alaranjada, rica em betacaroteno.;raiz,horta,laranja,legume;Daucus carota
+COENTRO;planta;Erva de folhas aromáticas usada como tempero em muitos pratos.;erva,tempero,horta,aroma;Coriandrum sativum
+COUVE;planta;Hortaliça de folhas largas e verde-escuras, típica da feijoada.;horta,verde,folhas,feijoada;Brassica oleracea
+ERVILHA;planta;Pequena semente verde que cresce dentro de vagens.;horta,vagem,semente,verde;Pisum sativum
+FEIJÃO;planta;Leguminosa de grãos escuros, base da alimentação do brasileiro.;grao,horta,leguminosa,alimento;Phaseolus vulgaris
+INHAME;planta;Tubérculo de casca marrom e polpa clara, comido cozido.;tuberculo,horta,raiz;Gênero Dioscorea
+QUIABO;fruto;Fruto verde alongado e anguloso, de interior viscoso.;horta,verde,legume,viscoso;Abelmoschus esculentus
+RÚCULA;planta;Folha de sabor picante, muito usada em saladas.;horta,salada,folhas,picante;Eruca sativa
+REPOLHO;planta;Hortaliça de folhas dispostas em bola compacta.;horta,folhas,legume,salada;Brassica oleracea
+TOMILHO;planta;Erva aromática de folhas pequenas, usada como tempero.;erva,tempero,aroma,horta;Thymus vulgaris
+VAGEM;fruto;Fruto alongado que guarda as sementes das leguminosas.;leguminosa,semente,horta;Família Fabaceae
+SORGO;planta;Cereal de grãos pequenos, usado na alimentação humana e animal.;cereal,graos,lavoura;Sorghum bicolor
+CAPIM;planta;Planta rasteira de folhas finas, alimento de gado e cobertura de campos.;campo,gado,pasto,verde;Família Poaceae
+NABO;planta;Raiz branca e roxa, arredondada, usada em sopas e cozidos.;raiz,horta,legume;Brassica rapa
+ORÉGANO;planta;Erva aromática muito usada em pizzas e molhos.;erva,tempero,pizza,aroma;Origanum vulgare
+LOURO;planta;Folha aromática usada no tempero do feijão.;erva,tempero,feijao,folha;Laurus nobilis
+SÁLVIA;planta;Erva aromática de folhas aveludadas, usada em chás e temperos.;erva,cha,tempero,aroma;Salvia officinalis
+ARRUDA;planta;Erva de cheiro forte, tradicional em benzeduras.;erva,cheiro,benzedura;Ruta graveolens
+BOLDO;planta;Planta de folhas usadas em chá para o estômago.;erva,cha,estomago;Plectranthus barbatus
+MALVA;planta;Planta de flores arroxeadas usada em chás.;erva,cha,roxo,flor;Malva sylvestris
+AÇAFRÃO;planta;Planta de cujos estigmas se extrai um tempero caro e dourado.;tempero,flor,dourado,especiaria;Crocus sativus
+AROEIRA;arvore;Árvore de frutos vermelhos conhecidos como pimenta-rosa.;arvore,pimenta,vermelho,brasil;Schinus terebinthifolia
+BAOBÁ;arvore;Árvore africana de tronco enorme e muito largo.;arvore,africa,tronco,savana;Gênero Adansonia
+BÉTULA;arvore;Árvore de casca clara e fina, típica de regiões frias.;arvore,casca,frio,clara;Gênero Betula
+CIPRESTE;arvore;Árvore alta e esguia, de copa em forma de cone.;arvore,cone,alta,jardim;Gênero Cupressus
+CARVALHO;arvore;Árvore robusta de madeira dura, que produz bolotas.;arvore,madeira,bolotas,robusta;Gênero Quercus
+COQUEIRO;arvore;Palmeira litorânea que produz cocos.;palmeira,praia,coco,litoral;Cocos nucifera
+FIGUEIRA;arvore;Árvore de folhas largas que produz figos.;arvore,figo,folhas,fruta;Ficus carica
+LIMOEIRO;arvore;Árvore que produz limões.;arvore,limao,citrico,pomar;Citrus limon
+MACIEIRA;arvore;Árvore que produz maçãs.;arvore,maca,pomar,fruta;Malus domestica
+MOGNO;arvore;Árvore de madeira nobre avermelhada, muito valorizada.;arvore,madeira,nobre,amazonia;Swietenia macrophylla
+OLMO;arvore;Árvore de copa ampla e folhas serrilhadas.;arvore,copa,folhas,sombra;Gênero Ulmus
+PLÁTANO;arvore;Árvore de casca que se solta em placas, comum em avenidas.;arvore,casca,avenida,sombra;Gênero Platanus
+SEQUOIA;arvore;Árvore gigantesca da Califórnia, uma das mais altas do mundo.;arvore,gigante,california,floresta;Sequoia sempervirens
+TEIXO;arvore;Árvore de folhas escuras e sementes envolvidas por um arilo vermelho.;arvore,folhas,vermelho,conifera;Taxus baccata
+TÍLIA;arvore;Árvore de flores perfumadas usadas em chá.;arvore,flores,cha,perfume;Gênero Tilia
+PAINEIRA;arvore;Árvore de tronco com espinhos, que solta paina e floresce em rosa.;arvore,paina,espinhos,rosa;Ceiba speciosa
+SAMAÚMA;arvore;Árvore gigante da Amazônia, chamada mãe da floresta.;arvore,amazonia,gigante,floresta;Ceiba pentandra
+CAJUEIRO;arvore;Árvore que produz o caju.;arvore,caju,nordeste,fruta;Anacardium occidentale
+AMOREIRA;arvore;Árvore que produz amoras e alimenta o bicho-da-seda.;arvore,amora,seda,fruta;Morus nigra
+PEREIRA;arvore;Árvore que produz peras.;arvore,pera,pomar,fruta;Pyrus communis
+NOGUEIRA;arvore;Árvore que produz nozes.;arvore,noz,madeira,fruta;Juglans regia
+AVELEIRA;arvore;Arbusto que produz avelãs.;arbusto,avela,fruta;Corylus avellana
+ABETO;arvore;Conífera de copa cônica, usada como árvore de Natal.;conifera,natal,cone,frio;Gênero Abies
+CHOPO;arvore;Árvore alta de tronco reto e folhas trêmulas.;arvore,alta,folhas,rio;Gênero Populus
+FAIA;arvore;Árvore europeia de casca lisa e acinzentada.;arvore,europa,casca,floresta;Gênero Fagus
+JUÇARA;arvore;Palmeira da mata atlântica de frutos roxos, parente do açaí.;palmeira,mata atlantica,roxo,palmito;Euterpe edulis
+TAQUARA;planta;Planta do tipo bambu, de caule oco, usada em artesanato.;bambu,caule,artesanato,oco;Família Poaceae
+LÍQUEN;planta;Associação de alga e fungo que cresce em troncos e rochas.;fungo,alga,rochas,troncos;Associação entre fungo e alga
+BARAÚNA;arvore;Árvore do sertão de madeira muito dura e resistente.;arvore,sertao,madeira,dura;Schinopsis brasiliensis
+IMBUIA;arvore;Árvore do sul do Brasil, de madeira nobre.;arvore,sul,madeira,araucaria;Ocotea porosa
+OITICICA;arvore;Árvore do sertão nordestino, de sombra densa.;arvore,sertao,sombra,nordeste;Licania rigida
+FACHEIRO;planta;Cacto alto do sertão, de caule em colunas.;cacto,sertao,caatinga,coluna;Pilosocereus pachycladus
+JUAZEIRO;arvore;Árvore do sertão que mantém as folhas verdes mesmo na seca.;arvore,sertao,seca,caatinga;Ziziphus joazeiro
+COPAÍBA;arvore;Árvore amazônica de cujo tronco se extrai óleo medicinal.;arvore,amazonia,oleo,medicinal;Gênero Copaifera
+CRAVEIRO;arvore;Árvore de cujos botões florais se obtém o cravo-da-índia.;arvore,especiaria,tempero;Syzygium aromaticum
+ROSEIRA;planta;Arbusto de espinhos que produz rosas.;arbusto,rosa,espinhos,jardim;Gênero Rosa
+PARREIRA;planta;Videira conduzida sobre uma armação, que produz uvas.;uva,videira,jardim,fruta;Vitis vinifera
+FOLHAGEM;planta;Conjunto das folhas de uma planta.;folhas,verde,planta,arvore;Botânica geral
+GRAMÍNEA;planta;Planta da família do capim, como o trigo e o milho.;capim,cereal,familia,campo;Família Poaceae
+RAMAGEM;planta;Conjunto dos ramos de uma árvore.;ramos,arvore,galhos;Botânica geral
+ARBUSTO;planta;Planta lenhosa de pequeno porte, com vários caules desde a base.;planta,lenhosa,pequeno,jardim;Botânica geral
+TRIGAL;planta;Campo plantado de trigo.;trigo,campo,lavoura,cereal;Botânica geral
+MILHARAL;planta;Plantação de milho.;milho,lavoura,campo;Botânica geral
+CANAVIAL;planta;Plantação de cana-de-açúcar.;cana,lavoura,acucar,campo;Botânica geral
+POMAR;planta;Terreno plantado de árvores frutíferas.;fruta,arvores,terreno,colheita;Botânica geral
+HORTA;planta;Terreno cultivado com hortaliças.;hortalica,terreno,legumes,cultivo;Botânica geral
+JARDIM;planta;Terreno cultivado com flores e plantas ornamentais.;flores,plantas,canteiro,cultivo;Botânica geral
+SELVA;elemento;Floresta densa e úmida de clima tropical.;floresta,tropical,umida,mata;Geografia física
+CAPOEIRA;elemento;Mata que cresce onde a vegetação original foi derrubada.;mata,vegetacao,regeneracao;Geografia física
+CERRADÃO;elemento;Formação florestal do cerrado, de árvores mais altas e fechadas.;cerrado,floresta,arvores;Geografia física
+VÁRZEA;elemento;Terreno plano perto de rios, que alaga nas cheias.;rio,alagado,planicie;Geografia física
+AÇUCENA;flor;Flor branca e perfumada, parente do lírio.;flor,jardim,branco,perfume;Lilium candidum
+AMARÍLIS;flor;Flor de grandes pétalas em trombeta, cultivada em vasos.;flor,vaso,jardim,trombeta;Gênero Hippeastrum
+ANTÚRIO;flor;Planta de flor em forma de coração, de cor vermelha brilhante.;flor,vermelho,coracao,tropical;Gênero Anthurium
+BROMÉLIA;flor;Planta que acumula água no centro das folhas.;flor,agua,folhas,tropical;Família Bromeliaceae
+GARDÊNIA;flor;Flor branca de perfume intenso.;flor,branco,perfume,jardim;Gardenia jasminoides
+JACINTO;flor;Flor perfumada em cachos, de tons azuis e rosados.;flor,perfume,cacho,primavera;Hyacinthus orientalis
+PAPOULA;flor;Flor vermelha de pétalas finas como papel.;flor,vermelho,campo,petalas;Gênero Papaver
+PETÚNIA;flor;Flor de jardim em forma de trombeta, de várias cores.;flor,jardim,colorida,vaso;Gênero Petunia
+ZÍNIA;flor;Flor de cores vivas e pétalas dispostas em camadas.;flor,colorida,jardim,borboletas;Gênero Zinnia
+COSMOS;flor;Flor de pétalas finas, rosa ou branca, que atrai borboletas.;flor,borboletas,jardim,rosa;Cosmos bipinnatus
+CRAVINA;flor;Pequena flor de jardim, parente do cravo.;flor,jardim,cravo,pequena;Gênero Dianthus
+VERBENA;flor;Planta de pequenas flores em cachos, muito usada em canteiros.;flor,canteiro,jardim,cacho;Gênero Verbena
+LÓTUS;flor;Flor aquática sagrada em diversas culturas, que brota na lama.;flor,agua,lama,sagrada;Nelumbo nucifera
+NINFEIA;flor;Planta aquática de grandes flores flutuantes.;flor,agua,lago,flutuante;Gênero Nymphaea
+ALAMANDA;flor;Arbusto trepador de flores amarelas em forma de trombeta.;flor,amarelo,trepadeira,jardim;Allamanda cathartica
+BANQUISA;elemento;Camada de gelo marinho flutuante nas regiões polares.;gelo,polar,mar,artico;Geografia física
+BARRANCO;elemento;Escavação íngreme formada pela erosão em terreno de barro.;erosao,terreno,rio;Geografia física
+BREJO;elemento;Terreno úmido e pantanoso, de vegetação própria.;umido,pantano,vegetacao;Geografia física
+CAMPINA;elemento;Terreno plano coberto de vegetação rasteira.;campo,vegetacao,planicie;Geografia física
+CHAPADA;elemento;Planalto de topo plano e bordas escarpadas, comum no Brasil.;planalto,brasil,relevo;Geografia física
+CHARCO;elemento;Pequena poça de água parada e rasa.;agua,poca,lama;Geografia física
+COLINA;elemento;Pequena elevação do terreno, de encostas suaves.;relevo,elevacao,campo;Geografia física
+CÓRREGO;elemento;Pequeno curso de água, menor que um riacho.;agua,riacho,pequeno;Geografia física
+CORRENTE;fenomeno;Movimento contínuo de água ou ar numa direção.;agua,mar,fluxo;Geografia física
+COSTA;elemento;Faixa de terra que margeia o mar.;mar,litoral,praia;Geografia física
+CRATERA;elemento;Depressão em forma de funil, como a que se abre no topo de um vulcão.;vulcao,depressao,lava;Geologia
+CRISTAL;elemento;Mineral transparente de formas geométricas regulares, como o quartzo.;mineral,quartzo,transparente;Geologia
+DELTA;elemento;Foz de rio em forma de leque, com vários braços de água.;rio,foz,sedimentos;Geografia física
+ENCOSTA;elemento;Lado inclinado de uma montanha ou colina.;montanha,declive,relevo;Geografia física
+ENSEADA;elemento;Pequena baía protegida, de águas calmas.;baia,mar,costa;Geografia física
+ESTEPE;elemento;Vasta planície de gramíneas e poucas árvores, em climas frios e secos.;planicie,capim,clima seco;Geografia física
+ESTUÁRIO;elemento;Foz larga de um rio, onde a água doce se mistura à do mar.;rio,mar,foz,agua;Geografia física
+FIORDE;elemento;Longa e profunda entrada do mar entre montanhas, escavada por geleiras.;mar,geleira,montanha,noruega;Geografia física
+FURNA;elemento;Cavidade profunda em rocha, como uma gruta.;gruta,rocha,caverna;Geologia
+GEISER;fenomeno;Fonte natural que lança jatos de água quente e vapor.;agua quente,vapor,vulcanico;Geologia
+GELEIRA;elemento;Grande massa de gelo que escorre lentamente sobre a terra.;gelo,montanha,polar;Geografia física
+IGAPÓ;elemento;Mata da Amazônia que fica alagada boa parte do ano.;amazonia,alagado,floresta;Geografia física
+ILHÉU;elemento;Pequena ilha, muitas vezes rochosa.;ilha,mar,rocha;Geografia física
+LAGOA;elemento;Extensão de água parada, menor que um lago.;agua,lago,parada;Geografia física
+LAGUNA;elemento;Lago de água salgada separado do mar por uma faixa de areia.;mar,areia,agua salgada;Geografia física
+LAVA;elemento;Rocha fundida que escorre de um vulcão durante a erupção.;vulcao,fogo,rocha;Geologia
+LITORAL;elemento;Faixa de terra junto ao mar.;mar,praia,costa;Geografia física
+MARESIA;fenomeno;Cheiro e umidade do ar à beira-mar.;mar,ar,sal,praia;Meteorologia
+MORRO;elemento;Pequena elevação de terreno, de topo arredondado.;relevo,colina,elevacao;Geografia física
+NASCENTE;elemento;Lugar onde brota a água de um rio.;agua,rio,fonte,terra;Geografia física
+NEVOEIRO;fenomeno;Névoa espessa junto ao solo que reduz a visibilidade.;neblina,umidade,manha;Meteorologia
+OÁSIS;elemento;Local com água e vegetação em meio ao deserto.;deserto,agua,palmeiras;Geografia física
+OCEANO;elemento;Vasta extensão de água salgada que cobre grande parte da Terra.;mar,agua,planeta;Geografia física
+PENHASCO;elemento;Rocha alta e íngreme, à beira de abismos.;rocha,abismo,montanha;Geografia física
+PRAIA;elemento;Faixa de areia à beira do mar ou de um rio.;areia,mar,sol;Geografia física
+RECIFE;elemento;Cadeia de rochas ou corais próxima à superfície do mar.;mar,coral,rochas;Geografia física
+RESTINGA;elemento;Vegetação litorânea de solo arenoso, típica do Brasil.;litoral,areia,mata,vegetacao;Geografia física
+RIACHO;elemento;Pequeno rio de água corrente.;rio,agua,corrente;Geografia física
+ROCHA;elemento;Material duro e sólido que forma a crosta da Terra.;pedra,solo,montanha;Geologia
+SERRA;elemento;Cadeia de montanhas de topo irregular.;montanha,relevo,cadeia;Geografia física
+SERTÃO;elemento;Região do interior do Nordeste, de clima seco e vegetação de caatinga.;nordeste,seca,caatinga;Geografia física
+TUNDRA;elemento;Região fria e sem árvores, de solo congelado e vegetação rasteira.;frio,polar,gelo;Geografia física
+VERTENTE;elemento;Declive de uma montanha por onde correm as águas.;montanha,agua,encosta;Geografia física
+VEREDA;elemento;Faixa úmida do cerrado, com buritis e nascentes.;cerrado,buriti,agua;Geografia física
+TORMENTA;fenomeno;Tempestade violenta, com vento forte e chuva.;tempestade,vento,chuva;Meteorologia
+TROVOADA;fenomeno;Série de trovões e relâmpagos durante a tempestade.;trovao,raio,tempestade;Meteorologia
+VENDAVAL;fenomeno;Vento muito forte e violento.;vento,tempestade,forca;Meteorologia
+RIBEIRÃO;elemento;Curso de água maior que um riacho e menor que um rio.;rio,agua,corrente;Geografia física
+PLANÍCIE;elemento;Grande extensão de terreno plano e de pouca altitude.;relevo,plano,campo;Geografia física
+PRADARIA;elemento;Vasta extensão de gramíneas, típica de climas temperados.;campo,capim,planicie;Geografia física
+NEBULOSA;fenomeno;Imensa nuvem de gás e poeira no espaço, onde nascem estrelas.;espaco,estrelas,gas;Astronomia
+MONTANHA;elemento;Grande elevação natural do terreno, bem mais alta que um morro.;relevo,pico,altitude;Geografia física
+ESTIAGEM;fenomeno;Período de seca em que cai pouca ou nenhuma chuva.;seca,chuva,clima;Meteorologia
+ENCHENTE;fenomeno;Elevação do nível de um rio, que alaga as áreas próximas.;rio,chuva,inundacao;Meteorologia
+GRANIZO;fenomeno;Chuva de pedras de gelo, formadas dentro das nuvens.;chuva,gelo,tempestade;Meteorologia
+RAJADA;fenomeno;Golpe súbito e forte de vento.;vento,tempestade;Meteorologia
+COMETA;elemento;Astro de gelo e poeira que forma uma longa cauda ao se aproximar do Sol.;espaco,sol,cauda;Astronomia
+METEORO;fenomeno;Rastro luminoso de um fragmento rochoso que entra na atmosfera.;espaco,estrela cadente,ceu;Astronomia
+PLANETA;elemento;Corpo celeste que gira em torno de uma estrela.;espaco,sol,orbita;Astronomia
+GALÁXIA;elemento;Imenso conjunto de estrelas, gás e poeira, como a Via Láctea.;espaco,estrelas,via lactea;Astronomia
+INVERNO;fenomeno;Estação mais fria do ano.;estacao,frio,ano;Meteorologia
+OUTONO;fenomeno;Estação em que as folhas caem, entre o verão e o inverno.;estacao,folhas,ano;Meteorologia
+VERÃO;fenomeno;Estação mais quente do ano.;estacao,calor,ano;Meteorologia
+ESTAÇÃO;fenomeno;Cada um dos quatro períodos do ano, com clima característico.;ano,clima,verao,inverno;Meteorologia
+SERENO;fenomeno;Umidade fina que cai do ar à noite, em dias frescos.;noite,orvalho,umidade;Meteorologia
+CHUVISCO;fenomeno;Chuva fina e leve, de gotas miúdas.;chuva,garoa,fina;Meteorologia
+GAROA;fenomeno;Chuva fina e persistente, típica de São Paulo.;chuva,fina,sao paulo;Meteorologia
+CORISCO;fenomeno;Raio muito brilhante que risca o céu.;raio,trovao,tempestade;Meteorologia
+MAREJADA;fenomeno;Ondas grandes e agitadas do mar.;mar,ondas,agitacao;Meteorologia
+MONÇÃO;fenomeno;Vento sazonal do sul da Ásia, que traz chuvas.;vento,chuva,asia,estacao;Meteorologia
+POENTE;fenomeno;Lado do horizonte em que o Sol se põe.;sol,horizonte,tarde,oeste;Astronomia
+OCIDENTE;fenomeno;Ponto cardeal onde o Sol se põe.;sol,oeste,horizonte,direcao;Astronomia
+ORIENTE;fenomeno;Ponto cardeal onde o Sol nasce.;sol,leste,horizonte,direcao;Astronomia
+TORRENTE;fenomeno;Corrente de água rápida e impetuosa.;agua,rio,correnteza,forca;Geografia física
+VOÇOROCA;elemento;Grande buraco aberto no solo pela erosão.;erosao,solo,buraco,chuva;Geologia
+ROCHEDO;elemento;Grande rocha elevada, muitas vezes à beira-mar.;rocha,mar,costa;Geologia
+ESCARPA;elemento;Declive íngreme na borda de um planalto ou de uma serra.;relevo,planalto,declive;Geografia física
+PENEDO;elemento;Grande rocha isolada, rochedo.;rocha,montanha,isolada;Geologia
+PÂNTANO;elemento;Terreno alagado, de lama e vegetação.;lama,agua,alagado,vegetacao;Geografia física
+AMAZÔNIA;elemento;Maior floresta tropical do mundo, na América do Sul.;floresta,tropical,brasil,rio;Geografia física
+PAMPA;elemento;Planície de vegetação rasteira do sul do Brasil.;sul,planicie,campo,gaucho;Geografia física
+DIAMANTE;elemento;Pedra preciosa de grande dureza, feita de carbono.;pedra,preciosa,dureza,joia;Geologia
+TOPÁZIO;elemento;Pedra preciosa de cor amarelada, muito usada em joias.;pedra,preciosa,amarelo,joia;Geologia
+ÂMBAR;elemento;Resina fóssil de árvores, usada em joias.;resina,fossil,joia,amarelo;Geologia
+PÉROLA;elemento;Esfera brilhante formada dentro de ostras.;ostra,mar,joia,brilho;Geologia
+GRANITO;elemento;Rocha dura e granulada, muito usada em construções.;rocha,dura,construcao;Geologia
+MÁRMORE;elemento;Rocha lisa e brilhante, usada em esculturas e pisos.;rocha,escultura,piso,branco;Geologia
+BASALTO;elemento;Rocha escura de origem vulcânica.;rocha,vulcao,escura;Geologia
+CALCÁRIO;elemento;Rocha clara usada na fabricação de cimento e cal.;rocha,cimento,cal;Geologia
+CARVÃO;elemento;Combustível sólido e negro, formado de restos de plantas antigas.;combustivel,negro,mineral,energia;Geologia
+PETRÓLEO;elemento;Líquido escuro e oleoso formado no subsolo, fonte de combustíveis.;combustivel,subsolo,oleo,energia;Geologia
+ENXOFRE;elemento;Mineral amarelo de cheiro forte, comum em regiões vulcânicas.;mineral,amarelo,vulcao,cheiro;Geologia
+SALITRE;elemento;Sal mineral branco usado em adubos e na fabricação de pólvora.;sal,mineral,adubo;Geologia
+ARGILA;elemento;Terra fina e macia usada para fazer cerâmica.;terra,ceramica,barro,oleiro;Geologia
+CASCALHO;elemento;Mistura de pedras pequenas e arredondadas, comum em leitos de rio.;pedras,rio,areia;Geologia
+ARDÓSIA;elemento;Rocha de cor cinza-escura que se divide em lâminas.;rocha,cinza,lamina,telhado;Geologia
+QUARTZO;elemento;Mineral muito comum, de cristais transparentes ou coloridos.;mineral,cristal,transparente;Geologia
+FERRO;elemento;Metal escuro e resistente, extraído de minérios.;metal,minerio,resistente;Geologia
+COBRE;elemento;Metal avermelhado, bom condutor de eletricidade.;metal,vermelho,eletricidade;Geologia
+PRATA;elemento;Metal branco e brilhante, muito usado em joias.;metal,joia,brilho,branco;Geologia
+CHUMBO;elemento;Metal pesado, cinza e maleável.;metal,pesado,cinza;Geologia
+ESTANHO;elemento;Metal prateado e macio, usado em ligas como o bronze.;metal,prata,liga;Geologia
+ZINCO;elemento;Metal azulado usado para proteger o ferro da ferrugem.;metal,ferro,protecao;Geologia
+RUBI;elemento;Pedra preciosa vermelha, variedade de coríndon.;pedra,preciosa,vermelho,joia;Geologia

@@ -1,0 +1,54 @@
+#category=plantas_natureza
+word;subtype;clue;tags;reference;sourceUrl
+NATUREZA;elemento;Conjunto de todos os seres e elementos naturais do mundo.;mundo,vida,ambiente;Ciências naturais
+PAISAGEM;elemento;Aspecto de um trecho de terreno visto de um só ponto.;vista,terreno,horizonte;Geografia física
+AMBIENTE;elemento;Meio em que vivem os seres vivos.;meio,vida,natureza;Ciências naturais
+UNIVERSO;elemento;Conjunto de tudo o que existe no espaço, com astros e galáxias.;espaco,estrelas,galaxias;Astronomia
+FLORA;elemento;Conjunto das plantas de uma região.;plantas,regiao,vegetacao;Ciências naturais
+FAUNA;elemento;Conjunto dos animais de uma região.;animais,regiao;Ciências naturais
+BIOMA;elemento;Grande conjunto de vegetação e clima semelhantes, como a caatinga.;vegetacao,clima,regiao;Ciências naturais
+HABITAT;elemento;Lugar onde vive naturalmente um ser vivo.;vida,lugar,especie;Ciências naturais
+TAIGA;elemento;Floresta de coníferas das regiões frias do norte.;floresta,frio,coniferas;Geografia física
+CAMPO;elemento;Terreno aberto e plano, coberto de vegetação rasteira.;pasto,planicie,vegetacao;Geografia física
+CERRO;elemento;Pequeno morro isolado.;morro,elevacao;Geografia física
+PRADO;elemento;Campo coberto de erva.;campo,erva,grama;Geografia física
+GRAMA;planta;Erva rasteira que forma tapetes verdes nos jardins e campos.;erva,jardim,verde,campo;Família Poaceae
+ERVA;planta;Planta de caule tenro e pequeno porte.;planta,verde,pequena;Botânica geral
+ERVAL;planta;Plantação de erva-mate.;mate,sul,plantacao;Ilex paraguariensis
+MATE;planta;Planta de cujas folhas se faz o chimarrão.;folhas,cha,sul;Ilex paraguariensis
+MATA;elemento;Floresta ou bosque de árvores densas.;floresta,arvores,verde;Geografia física
+SOLO;elemento;Camada de terra onde crescem as plantas.;terra,plantas,camada;Geologia
+SUBSOLO;elemento;Camada de terra abaixo do solo.;terra,camada,profundidade;Geologia
+TERRENO;elemento;Porção de terra, plana ou inclinada.;terra,relevo,area;Geografia física
+ORLA;elemento;Faixa de terra junto ao mar ou a um rio.;margem,mar,rio;Geografia física
+MARGEM;elemento;Faixa de terra ao longo de um rio ou lago.;rio,lago,borda;Geografia física
+RIBEIRA;elemento;Margem de um rio ou riacho.;rio,margem,riacho;Geografia física
+REGATO;elemento;Pequeno riacho de água corrente.;riacho,agua,pequeno;Geografia física
+ARROIO;elemento;Pequeno curso de água, como um riacho.;riacho,agua,sul;Geografia física
+IGARAPÉ;elemento;Pequeno curso de água da Amazônia, navegável por canoas.;amazonia,rio,canoa;Geografia física
+MEANDRO;elemento;Curva sinuosa de um rio.;rio,curva,sinuosa;Geografia física
+POÇA;elemento;Pequena porção de água parada no chão.;agua,chuva,chao;Geografia física
+LAMAÇAL;elemento;Terreno coberto de lama espessa.;lama,brejo,terreno;Geografia física
+BANHADO;elemento;Terreno baixo e alagado, comum no sul do Brasil.;alagado,brejo,sul;Geografia física
+MARISMA;elemento;Terreno baixo coberto pela maré, junto ao mar.;mare,costa,alagado;Geografia física
+AGUAPÉ;planta;Planta aquática de flores lilases que flutua em lagos e rios.;agua,lago,flutuante,flor;Eichhornia crassipes
+ILHOTA;elemento;Pequena ilha.;ilha,mar,pequena;Geografia física
+NEVADO;elemento;Pico de montanha coberto de neve.;montanha,neve,cume;Geografia física
+PICO;elemento;Cume pontudo de uma montanha.;montanha,cume,altura;Geografia física
+CHAPADÃO;elemento;Grande planalto de topo plano, típico do Brasil central.;planalto,brasil,relevo;Geografia física
+PEDREGAL;elemento;Terreno coberto de pedras.;pedras,terreno,aspero;Geografia física
+CHARNECA;elemento;Terreno árido de vegetação rala.;arido,vegetacao,seca;Geografia física
+BEIRAMAR;elemento;Faixa de terra à beira do mar.;mar,costa,praia;Geografia física
+CAPINZAL;elemento;Terreno coberto de capim.;capim,campo,vegetacao;Geografia física
+ARENITO;elemento;Rocha formada por grãos de areia compactados.;rocha,areia,sedimento;Geologia
+GLACIAR;elemento;Grande massa de gelo que escorre lentamente nas montanhas.;gelo,montanha,geleira;Geografia física
+LANTANA;flor;Arbusto de flores em pequenos buquês coloridos.;flor,arbusto,colorida,jardim;Gênero Lantana
+CELÓSIA;flor;Flor de crista aveludada, em tons de vermelho e amarelo.;flor,crista,vermelho,amarelo;Celosia argentea
+AÇAFROA;flor;Planta de flores alaranjadas usada como corante.;flor,laranja,corante;Carthamus tinctorius
+DIGITAL;flor;Planta de flores em forma de dedal, em hastes altas.;flor,haste,jardim;Digitalis purpurea
+ASTER;flor;Flor em forma de estrela, de pétalas finas e coloridas.;flor,estrela,colorida;Gênero Aster
+ÉRICA;flor;Arbusto de pequenas flores em forma de sino.;flor,arbusto,sino;Gênero Erica
+PERPÉTUA;flor;Flor que conserva a forma e a cor depois de seca.;flor,seca,duradoura;Gomphrena globosa
+GENCIANA;flor;Planta de flores azuis das montanhas, de raiz amarga.;flor,azul,montanha,raiz;Gênero Gentiana
+ABACAXI;fruto;Fruta de casca áspera, coroa de folhas e polpa doce e ácida.;fruta,tropical,coroa,doce;Ananas comosus
+BAMBUAL;planta;Touceira ou mata de bambus.;bambu,touceira,mata;Botânica geral

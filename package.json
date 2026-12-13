@@ -1,0 +1,34 @@
+{
+  "name": "criptograma-desafio-de-palavras",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gerador e jogo de criptogramas temáticos (bíblicas, animais, plantas e natureza). Roda 100% no navegador.",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "bank:build": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/build-bank.ts",
+    "validate": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/validate-bank.ts",
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test-reporter=spec --test \"tests/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "check:dist": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/check-dist.ts",
+    "build": "npm run bank:build && npm run validate && npm test && vite build && npm run check:dist",
+    "preview": "vite preview",
+    "validate:partial": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/validate-bank.ts --allow-partial",
+    "build:partial": "npm run bank:build && npm run validate:partial && npm test && vite build && npm run check:dist"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.1.0"
+  }
+}

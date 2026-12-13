@@ -1,0 +1,117 @@
+#category=biblicas
+word;subtype;clue;tags;reference;sourceUrl
+ISBOSETE;personagem;Filho de Saul que reinou sobre Israel por dois anos depois da morte do pai.;saul,abner,davi,rei;2 Samuel 2
+ADONIRÃO;personagem;Superintendente dos trabalhos forçados no reinado de Salomão.;salomao,trabalho,reino;1 Reis 4
+ELIAQUIM;personagem;Mordomo do rei Ezequias, enviado a negociar com o Rabsaqué.;ezequias,mordomo,assiria;2 Reis 18
+SEBNA;personagem;Escrivão do rei Ezequias, enviado a negociar com o Rabsaqué.;ezequias,escrivao,assiria;2 Reis 18
+RABSAQUÉ;personagem;Comandante assírio que desafiou Ezequias diante dos muros de Jerusalém.;ezequias,assiria,jerusalem,muros;2 Reis 18
+RABSARIS;personagem;Alto oficial assírio enviado junto com o Rabsaqué contra Jerusalém.;ezequias,assiria,jerusalem;2 Reis 18
+ELIASIBE;personagem;Sumo sacerdote que reconstruiu a Porta das Ovelhas no tempo de Neemias.;neemias,muros,sacerdote,porta;Neemias 3
+ABIASAFE;personagem;Levita da família de Coré, citado na genealogia de Êxodo.;levita,core,genealogia;Êxodo 6
+PARMENAS;personagem;Sexto nome na lista dos sete escolhidos para servir às mesas, em Atos 6.;igreja,diaconos,jerusalem,sete;Atos 6
+NICANOR;personagem;Quarto nome na lista dos sete escolhidos para servir às mesas, em Atos 6.;igreja,diaconos,jerusalem,sete;Atos 6
+PRÓCORO;personagem;Terceiro nome na lista dos sete escolhidos para servir às mesas, em Atos 6.;igreja,diaconos,jerusalem,sete;Atos 6
+NICOLAU;personagem;Prosélito de Antioquia escolhido entre os sete para servir às mesas.;igreja,diaconos,antioquia,sete;Atos 6
+TIMÃO;personagem;Quinto nome na lista dos sete escolhidos para servir às mesas, em Atos 6.;igreja,diaconos,jerusalem,sete;Atos 6
+ELISAMA;personagem;Chefe da tribo de Efraim no recenseamento do deserto.;efraim,deserto,tribo,recenseamento;Números 1
+ABINOÃO;personagem;Pai de Baraque, comandante israelita.;baraque,debora,pai;Juízes 4
+NAASSOM;personagem;Chefe da tribo de Judá no deserto e antepassado de Davi.;juda,deserto,davi,genealogia;Números 1
+SALMOM;personagem;Pai de Boaz, antepassado de Davi e de Jesus.;boaz,rute,davi,genealogia;Rute 4
+ACSA;personagem;Filha de Calebe, dada em casamento a Otniel, que lhe pediu fontes de água.;calebe,otniel,fontes,noiva;Juízes 1
+COATE;personagem;Filho de Levi, antepassado de Moisés e de Arão.;levi,moises,arao,genealogia;Êxodo 6
+MERARI;personagem;Filho de Levi, ancestral de uma das famílias levitas.;levi,levitas,genealogia;Êxodo 6
+UZIEL;personagem;Filho de Coate, tio de Moisés e Arão.;coate,levi,genealogia;Êxodo 6
+ELZAFÃ;personagem;Primo de Moisés e Arão, filho de Uziel.;uziel,levi,genealogia;Êxodo 6
+ODEDE;personagem;Profeta que pediu em Samaria a libertação de prisioneiros de Judá.;profeta,samaria,juda,cativos;2 Crônicas 28
+SEMAÍAS;personagem;Homem de Deus que proibiu Roboão de guerrear contra Israel.;roboao,profeta,divisao,israel;1 Reis 12
+AMARIAS;personagem;Sumo sacerdote no tempo do rei Josafá.;josafa,sacerdote,juda;2 Crônicas 19
+AIMAÁS;personagem;Filho de Zadoque que correu para levar notícias a Davi.;davi,zadoque,corrida,mensagem;2 Samuel 18
+DIBLAIM;personagem;Pai de Gômer, esposa do profeta Oseias.;oseias,gomer,pai;Oseias 1
+BEERI;personagem;Pai do profeta Oseias.;oseias,profeta,pai;Oseias 1
+AMITAI;personagem;Pai do profeta Jonas.;jonas,profeta,pai;Jonas 1
+PETUEL;personagem;Pai do profeta Joel.;joel,profeta,pai;Joel 1
+ELCOSITA;personagem;Natural de Elcos, como o profeta Naum.;naum,profeta,elcos;Naum 1
+AMOZ;personagem;Pai do profeta Isaías.;isaias,profeta,pai;Isaías 1
+BUZI;personagem;Sacerdote, pai do profeta Ezequiel.;ezequiel,profeta,pai,sacerdote;Ezequiel 1
+PELATIAS;personagem;Líder do povo que morreu enquanto Ezequiel profetizava.;ezequiel,profeta,visao,lider;Ezequiel 11
+NERIAS;personagem;Pai de Baruque, escrivão de Jeremias.;baruque,jeremias,pai;Jeremias 32
+BARUQUE;personagem;Escrivão de Jeremias que escreveu suas palavras num rolo.;jeremias,escrivao,rolo,profeta;Jeremias 36
+PASUR;personagem;Sacerdote que mandou espancar Jeremias e prendê-lo no tronco.;jeremias,sacerdote,tronco,perseguicao;Jeremias 20
+RECABE;personagem;Antepassado dos recabitas, que proibiu o vinho aos descendentes.;recabitas,vinho,obediencia,jeremias;Jeremias 35
+SELÁ;conceito;Palavra que aparece no meio de salmos, talvez indicando uma pausa.;salmos,pausa,musica;Salmos 3
+FILHO;personagem;Título de Jesus em relação ao Pai, proclamado pela voz do céu no batismo.;jesus,pai,batismo,voz;Mateus 3
+ADVOGADO;personagem;Título de Jesus junto ao Pai, segundo a primeira carta de João.;jesus,pai,joao,intercessao;1 João 2
+PRÍNCIPE;personagem;Título messiânico ligado à paz, na profecia de Isaías.;isaias,messias,paz,profecia;Isaías 9
+CRIADOR;personagem;Título de Deus que o Pregador manda lembrar nos dias da juventude.;eclesiastes,deus,juventude,criacao;Eclesiastes 12
+CAMINHO;conceito;Uma das três coisas que Jesus disse ser, junto com a verdade e a vida.;jesus,verdade,vida,tome;João 14
+TIMNATE;lugar;Cidade filisteia de onde veio a mulher com quem Sansão se casou.;sansao,filisteus,casamento,leao;Juízes 14
+ACOR;lugar;Vale onde Acã foi apedrejado depois do roubo em Jericó.;aca,jerico,josue,vale;Josué 7
+QUEDES;lugar;Cidade de refúgio na Galileia, terra de Baraque.;refugio,galileia,baraque;Josué 20
+BOZRA;lugar;Cidade de Edom citada nas profecias de juízo de Isaías.;edom,isaias,juizo,cidade;Isaías 34
+HAMATE;lugar;Cidade da Síria citada como limite norte da terra de Israel.;siria,fronteira,israel;2 Reis 14
+ARPADE;lugar;Cidade da Síria cujos deuses o Rabsaqué citou no desafio a Ezequias.;rabsaque,ezequias,siria;2 Reis 18
+MAQUEDÁ;lugar;Caverna onde se esconderam cinco reis amorreus derrotados por Josué.;josue,reis,amorreus,caverna;Josué 10
+LIBNA;lugar;Cidade cananeia conquistada por Josué depois de Maquedá.;josue,canaa,conquista;Josué 10
+JARMUTE;lugar;Cidade cananeia cujo rei se aliou contra Gibeão e foi derrotado por Josué.;josue,canaa,reis,gibeao;Josué 10
+GEZER;lugar;Cidade cananeia que o faraó deu como dote à filha, esposa de Salomão.;salomao,farao,dote,cidade;1 Reis 9
+AROER;lugar;Cidade ao norte do Arnom, no território de Gade e Rúben.;arnom,gade,rubem,cidade;Deuteronômio 2
+RAMOTE;lugar;Cidade de refúgio em Gileade, na tribo de Gade.;refugio,gileade,gade;Deuteronômio 4
+GOLÃ;lugar;Cidade de refúgio em Basã, na tribo de Manassés.;refugio,basa,manasses;Deuteronômio 4
+MAOM;lugar;Deserto onde Davi se escondia de Saul quando foi cercado.;davi,saul,deserto;1 Samuel 23
+GEBA;lugar;Cidade de Benjamim cujo nome significa colina.;benjamim,cidade,colina;Josué 18
+SIDOM;lugar;Cidade fenícia vizinha de Tiro, famosa pelo comércio.;fenicia,tiro,comercio,cidade;Mateus 11
+TARSIS;lugar;Destino para onde Jonas tentou fugir do chamado de Deus.;jonas,fuga,navio,mar;Jonas 1
+GADARENO;povo;Natural da região do outro lado do lago onde Jesus libertou um endemoninhado.;jesus,demonio,porcos,lago;Mateus 8
+ALFA;conceito;Primeira letra do alfabeto grego, usada por Jesus como título.;jesus,apocalipse,principio,omega;Apocalipse 1
+ÔMEGA;conceito;Última letra do alfabeto grego, usada por Jesus como título.;jesus,apocalipse,fim,alfa;Apocalipse 1
+ABBA;conceito;Palavra aramaica com que Jesus chamou a Deus no Getsêmani.;jesus,pai,getsemani,oracao;Marcos 14
+ELOÍ;conceito;Palavra aramaica com que Jesus clamou na cruz: Deus meu.;jesus,cruz,clamor,deus;Marcos 15
+TALITA;conceito;Palavra aramaica com que Jesus ressuscitou a filha de Jairo.;jesus,jairo,filha,milagre;Marcos 5
+EFATÁ;conceito;Palavra aramaica com que Jesus curou um surdo: abre-te.;jesus,surdo,milagre,decapole;Marcos 7
+RABI;conceito;Título judaico que significa mestre, dado a Jesus.;jesus,mestre,discipulos;João 1
+RABUNI;conceito;Palavra com que Maria Madalena chamou Jesus ressuscitado.;maria,jesus,ressurreicao,jardim;João 20
+MAMOM;conceito;Palavra aramaica para riqueza, que Jesus disse não se poder servir junto com Deus.;jesus,riqueza,servir,sermao;Mateus 6
+HADES;conceito;Lugar dos mortos, cujas chaves Cristo possui, segundo o Apocalipse.;apocalipse,morte,chaves,jesus;Apocalipse 1
+ARAMAICO;conceito;Língua usada por Jesus e em trechos de Esdras e Daniel.;jesus,lingua,esdras,daniel;Daniel 2
+HEBRAICO;conceito;Língua em que foi escrita a maior parte do Antigo Testamento.;lingua,antigo testamento,escrituras;João 19
+LATIM;conceito;Uma das três línguas da inscrição colocada sobre a cruz de Jesus.;cruz,inscricao,pilatos;João 19
+TÍTULO;conceito;Escrito que Pilatos mandou colocar na cruz de Jesus.;cruz,pilatos,inscricao,jesus;João 19
+DÍDIMO;personagem;Nome grego de Tomé, que significa gêmeo.;tome,discipulo,gemeo;João 11
+ZELOTE;personagem;Apelido de Simão, um dos doze, ligado a um grupo nacionalista.;simao,discipulo,doze;Lucas 6
+MÁRTIR;personagem;Quem dá a vida por sua fé, como Estêvão, o primeiro cristão assim.;estevao,fe,morte,testemunha;Atos 22
+INOCENTE;conceito;Sangue que Judas confessou ter traído, ao devolver as moedas.;judas,moedas,traicao,pilatos;Mateus 27
+MALDADE;conceito;Mal que Deus viu crescer na terra antes do dilúvio.;noe,diluvio,mal,terra;Gênesis 6
+PIEDADE;conceito;Reverência a Deus que, segundo Paulo, é proveitosa para tudo.;paulo,timoteo,deus,reverencia;1 Timóteo 4
+PUREZA;conceito;Virtude que Paulo pediu a Timóteo que mostrasse como exemplo.;paulo,timoteo,exemplo;1 Timóteo 4
+REBELDIA;conceito;Atitude de Saul que Samuel comparou ao pecado de feitiçaria.;saul,samuel,obediencia,pecado;1 Samuel 15
+RETIDÃO;conceito;Qualidade dos justos, que, segundo Provérbios, os guia.;proverbios,justo,caminho;Provérbios 11
+RIQUEZA;conceito;Bem que Provérbios diz valer menos que o bom nome.;proverbios,dinheiro,nome;Provérbios 22
+SOBERBA;conceito;Atitude que, segundo Provérbios, antecede a queda.;proverbios,queda,orgulho;Provérbios 16
+TRISTEZA;conceito;Sentimento que Jesus disse que se converteria em alegria para os discípulos.;jesus,discipulos,alegria;João 16
+UNIDADE;conceito;Vínculo que Paulo pediu aos efésios que se esforçassem por guardar.;paulo,efesios,igreja,paz;Efésios 4
+VAIDADE;conceito;Palavra com que o Pregador resume tudo o que há debaixo do sol.;eclesiastes,pregador,vida;Eclesiastes 1
+VERGONHA;conceito;Sentimento que Adão e Eva não tinham antes da queda.;adao,eva,eden,nudez;Gênesis 2
+VIRTUDE;conceito;Qualidade que Pedro manda acrescentar à fé.;pedro,fe,carater;2 Pedro 1
+VITÓRIA;conceito;Dom que, segundo Paulo, Deus nos dá por Jesus Cristo sobre a morte.;paulo,ressurreicao,jesus,morte;1 Coríntios 15
+AMIZADE;conceito;Laço entre Davi e Jônatas, que fizeram aliança por amor mútuo.;davi,jonatas,alianca,lealdade;1 Samuel 18
+HONRA;conceito;O que o quinto mandamento manda dar ao pai e à mãe.;mandamentos,pai,mae;Êxodo 20
+ANGÚSTIA;conceito;Aflição profunda de que o salmista clamou ao Senhor para ser livre.;salmos,aflicao,clamor;Salmos 118
+AFLIÇÃO;conceito;Sofrimento que, segundo o Salmo 34, o justo enfrenta, mas é livrado pelo Senhor.;salmos,justo,livramento;Salmos 34
+TEMOR;conceito;Reverência a Deus, princípio da sabedoria segundo Provérbios.;proverbios,sabedoria,reverencia;Provérbios 1
+CORAGEM;conceito;Qualidade que Deus ordenou a Josué, junto com a força, ao assumir a liderança.;josue,forca,lideranca;Josué 1
+FORÇA;conceito;Atributo de Deus que o salmista chama de refúgio e socorro.;salmos,refugio,socorro;Salmos 46
+REFÚGIO;conceito;Lugar de proteção que, segundo o Salmo 46, é o próprio Deus.;salmos,protecao,deus;Salmos 46
+ABRIGO;conceito;Proteção de quem habita no esconderijo do Altíssimo.;salmos,protecao,altissimo;Salmos 91
+SOMBRA;conceito;Proteção do Onipotente sob a qual descansa quem habita no esconderijo do Altíssimo.;salmos,protecao,onipotente;Salmos 91
+SOCORRO;conceito;Auxílio de Deus que o salmista diz ser bem presente nas tribulações.;salmos,ajuda,tribulacao;Salmos 46
+ADORADOR;personagem;Quem, segundo Jesus, adora o Pai em espírito e em verdade.;jesus,samaritana,pai,verdade;João 4
+OBREIRO;personagem;Trabalhador aprovado que não tem de que se envergonhar, segundo Paulo.;paulo,timoteo,trabalho,aprovado;2 Timóteo 2
+PREGADOR;personagem;Quem anuncia a mensagem, sem o qual, segundo Paulo, ninguém ouviria.;paulo,romanos,evangelho,mensagem;Romanos 10
+MENSAGEM;conceito;Palavra de salvação anunciada por Paulo em Antioquia da Pisídia.;paulo,antioquia,sinagoga,palavra;Atos 13
+BRASEIRO;objeto;Recipiente de brasas onde o rei Jeoiaquim queimou o rolo de Jeremias.;jeremias,rolo,jeoiaquim,fogo;Jeremias 36
+FORNALHA;objeto;Forno ardente onde três jovens foram lançados por não adorar a estátua.;daniel,sadraque,mesaque,estatua;Daniel 3
+MALDIÇÃO;conceito;Consequência da desobediência anunciada por Moisés, em oposição à bênção.;moises,bencao,lei,israel;Deuteronômio 28
+IGREJA;conceito;Comunidade dos que seguem a Cristo, sobre a qual Jesus disse que as portas do inferno não prevaleceriam.;jesus,pedro,comunidade,reino;Mateus 16
+INIMIGO;conceito;Pessoa a quem Jesus mandou amar e por quem orar.;jesus,amor,oracao,sermao;Mateus 5
+PECADOR;personagem;Título que o publicano disse de si no templo ao pedir misericórdia.;parabola,publicano,templo,misericordia;Lucas 18
+TRIBUTO;conceito;Imposto que os fariseus perguntaram a Jesus se era lícito pagar a César.;jesus,cesar,fariseus,moeda;Mateus 22

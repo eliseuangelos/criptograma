@@ -1,0 +1,111 @@
+#category=biblicas
+word;subtype;clue;tags;reference;sourceUrl
+JOÃO;personagem;Discípulo amado de Jesus, autor de um Evangelho, três cartas e do Apocalipse.;discipulo,apostolo,evangelho,patmos;João 21
+TIAGO;personagem;Apóstolo, irmão de João e filho de Zebedeu, pescador da Galileia.;apostolo,zebedeu,pescador,joao;Mateus 4
+TADEU;personagem;Apóstolo citado na lista dos doze discípulos de Jesus.;apostolo,discipulo,doze;Mateus 10
+MATIAS;personagem;Escolhido por sorteio para substituir Judas entre os doze.;apostolo,judas,sorteio,doze;Atos 1
+BARSABÁS;personagem;Sobrenome de José, um dos dois indicados para substituir Judas.;apostolo,matias,judas,doze;Atos 1
+SAULO;personagem;Nome hebraico de Paulo, que perseguiu a igreja antes de se converter.;paulo,damasco,conversao,perseguidor;Atos 9
+CEFAS;personagem;Nome aramaico de Pedro, que significa pedra.;pedro,apostolo,pedra,simao;João 1
+ANÁS;personagem;Sumo sacerdote diante de quem Jesus foi levado primeiro.;sumo sacerdote,jesus,julgamento,caifas;João 18
+MALCO;personagem;Servo do sumo sacerdote cuja orelha Pedro cortou no Getsêmani.;pedro,getsemani,orelha,prisao;João 18
+BARRABÁS;personagem;Prisioneiro solto no lugar de Jesus a pedido da multidão.;pilatos,jesus,prisioneiro,multidao;Mateus 27
+HERODIAS;personagem;Mulher que pediu a cabeça de João Batista.;joao batista,herodes,salome,banquete;Mateus 14
+SALOMÉ;personagem;Mulher que foi ao sepulcro de Jesus com Maria Madalena na manhã da ressurreição.;mulheres,sepulcro,ressurreicao;Marcos 16
+MADALENA;personagem;Mulher libertada de sete demônios que viu Jesus ressuscitado.;maria,ressurreicao,sepulcro,mulher;João 20
+JOANA;personagem;Mulher de um mordomo de Herodes que servia a Jesus com seus bens.;mulheres,herodes,discipulas;Lucas 8
+SUSANA;personagem;Mulher que sustentava Jesus e os discípulos com seus bens.;mulheres,discipulas,galileia;Lucas 8
+CLEOPAS;personagem;Discípulo que caminhava para Emaús com outro seguidor de Jesus.;emaus,ressurreicao,caminho;Lucas 24
+RUFO;personagem;Filho de Simão de Cirene, citado por Marcos.;simao,cirene,cruz;Marcos 15
+CIRENE;lugar;Cidade africana de onde era Simão, que carregou a cruz de Jesus.;simao,cruz,africa,cidade;Mateus 27
+CÂNDACE;personagem;Rainha dos etíopes cujo tesoureiro foi batizado por Filipe.;etiopia,filipe,batismo,tesoureiro;Atos 8
+ENÉIAS;personagem;Paralítico de Lida curado por Pedro depois de oito anos acamado.;pedro,lida,milagre,paralitico;Atos 9
+SAFIRA;personagem;Esposa de Ananias, que mentiu à igreja sobre o preço de um terreno.;ananias,pedro,mentira,igreja;Atos 5
+TABITA;personagem;Discípula de Jope, também chamada Dorcas, ressuscitada por Pedro.;dorcas,jope,pedro,ressurreicao;Atos 9
+RODE;personagem;Serva que reconheceu a voz de Pedro à porta, depois de ele sair da prisão.;pedro,prisao,oracao,casa;Atos 12
+LÚCIO;personagem;Profeta e mestre da igreja de Antioquia, natural de Cirene.;antioquia,igreja,profeta,cirene;Atos 13
+ÉLIMAS;personagem;Mago que se opôs a Paulo e ficou cego em Chipre.;paulo,barnabe,chipre,cegueira;Atos 13
+SÉRGIO;personagem;Procônsul de Chipre que creu pela pregação de Paulo.;paulo,chipre,proconsul,fe;Atos 13
+JASOM;personagem;Homem de Tessalônica que hospedou Paulo e Silas e foi arrastado diante dos magistrados.;paulo,silas,tessalonica,casa;Atos 17
+DIONÍSIO;personagem;Membro do Areópago que creu na pregação de Paulo em Atenas.;paulo,atenas,areopago,conversao;Atos 17
+DÂMARIS;personagem;Mulher de Atenas que creu depois de ouvir Paulo.;paulo,atenas,areopago,conversao;Atos 17
+CRISPO;personagem;Chefe da sinagoga de Corinto que creu no Senhor com toda a sua casa.;paulo,corinto,sinagoga,batismo;Atos 18
+GÁLIO;personagem;Procônsul de Acaia que não quis julgar Paulo.;paulo,corinto,acaia,proconsul;Atos 18
+SÓSTENES;personagem;Chefe da sinagoga de Corinto, espancado diante de Gálio.;paulo,corinto,sinagoga,galio;Atos 18
+APOLO;personagem;Judeu de Alexandria, eloquente nas Escrituras, que ensinou em Éfeso e Corinto.;alexandria,efeso,corinto,eloquencia;Atos 18
+DEMÉTRIO;personagem;Ourives de Éfeso que provocou um tumulto contra Paulo.;paulo,efeso,diana,ourives;Atos 19
+GAIO;personagem;Cristão hospitaleiro, a quem João escreveu uma carta.;joao,hospitalidade,carta;3 João 1
+SECUNDO;personagem;Companheiro de Paulo, natural de Tessalônica.;paulo,tessalonica,viagem;Atos 20
+SÓPATRO;personagem;Companheiro de Paulo, natural de Bereia.;paulo,bereia,viagem;Atos 20
+TRÓFIMO;personagem;Efésio que acompanhou Paulo e foi visto com ele em Jerusalém.;paulo,efeso,jerusalem,templo;Atos 21
+TÍQUICO;personagem;Companheiro de Paulo, portador de cartas às igrejas.;paulo,cartas,efeso,colossos;Efésios 6
+ÁGABO;personagem;Profeta que anunciou uma grande fome e a prisão de Paulo em Jerusalém.;profeta,paulo,fome,cinto;Atos 21
+LISÂNIAS;personagem;Tetrarca de Abilene, citado por Lucas no início do ministério de João Batista.;tetrarca,joao batista,abilene;Lucas 3
+QUIRÍNIO;personagem;Governador da Síria no tempo do recenseamento em que Jesus nasceu.;recenseamento,natal,siria,cesar;Lucas 2
+AUGUSTO;personagem;Imperador romano que decretou o recenseamento antes do nascimento de Jesus.;cesar,recenseamento,natal,roma;Lucas 2
+TIBÉRIO;personagem;Imperador romano no décimo quinto ano de cujo reinado João Batista começou a pregar.;cesar,roma,joao batista;Lucas 3
+CLÁUDIO;personagem;Imperador romano no tempo da grande fome anunciada por Ágabo.;cesar,roma,fome,agabo;Atos 11
+DRUSILA;personagem;Esposa judia do governador Félix, que ouviu Paulo falar de justiça.;felix,paulo,governador,cesareia;Atos 24
+BERENICE;personagem;Irmã do rei Agripa, que o acompanhou ao ouvir a defesa de Paulo.;agripa,paulo,cesareia,rei;Atos 25
+TÉRTULO;personagem;Advogado que acusou Paulo diante do governador Félix.;paulo,felix,acusacao,cesareia;Atos 24
+FESTO;personagem;Governador romano que sucedeu Félix e ouviu Paulo.;paulo,felix,governador,agripa;Atos 25
+JÚLIO;personagem;Centurião que conduziu Paulo preso a Roma e o tratou com humanidade.;paulo,roma,naufragio,centuriao;Atos 27
+PÚBLIO;personagem;Principal da ilha de Malta que hospedou Paulo depois do naufrágio.;paulo,malta,naufragio,hospitalidade;Atos 28
+FEBE;personagem;Serva da igreja de Cencreia, recomendada por Paulo aos romanos.;paulo,cencreia,romanos,diaconisa;Romanos 16
+JÚNIAS;personagem;Parente de Paulo, preso com ele e notável entre os apóstolos.;paulo,romanos,apostolo,prisao;Romanos 16
+URBANO;personagem;Cooperador de Paulo em Cristo, saudado em Romanos.;paulo,romanos,cooperador;Romanos 16
+AMPLÍATO;personagem;Amado de Paulo no Senhor, saudado em Romanos.;paulo,romanos,amigo;Romanos 16
+ESTÁQUIS;personagem;Amado de Paulo, saudado em Romanos.;paulo,romanos,amigo;Romanos 16
+APELES;personagem;Cristão aprovado em Cristo, saudado por Paulo em Romanos.;paulo,romanos,aprovado;Romanos 16
+NARCISO;personagem;Homem cuja família cristã foi saudada por Paulo em Romanos.;paulo,romanos,familia;Romanos 16
+TRIFENA;personagem;Primeira das duas mulheres citadas juntas por Paulo como trabalhadoras no Senhor.;paulo,romanos,mulher,trabalho;Romanos 16
+TRIFOSA;personagem;Segunda das duas mulheres citadas juntas por Paulo como trabalhadoras no Senhor.;paulo,romanos,mulher,trabalho;Romanos 16
+PÉRSIDE;personagem;Mulher amada que muito trabalhou no Senhor, saudada por Paulo.;paulo,romanos,mulher,trabalho;Romanos 16
+HERMES;personagem;Terceiro nome da lista saudada por Paulo em Romanos 16:14.;paulo,romanos,saudacao;Romanos 16
+HERMAS;personagem;Quinto e último nome da lista de Romanos 16:14, antes dos irmãos que estavam com eles.;paulo,romanos,saudacao;Romanos 16
+FLEGONTE;personagem;Segundo nome da lista saudada por Paulo em Romanos 16:14, depois de Asíncrito.;paulo,romanos,saudacao;Romanos 16
+PATRÓBAS;personagem;Quarto nome da lista saudada por Paulo em Romanos 16:14.;paulo,romanos,saudacao;Romanos 16
+FILÓLOGO;personagem;Cristão de Roma saudado por Paulo, citado com Júlia.;paulo,romanos,julia;Romanos 16
+JÚLIA;personagem;Cristã de Roma saudada por Paulo, citada com Filólogo.;paulo,romanos,filologo;Romanos 16
+NEREU;personagem;Cristão de Roma saudado por Paulo, citado com sua irmã.;paulo,romanos,saudacao;Romanos 16
+OLIMPAS;personagem;Cristão saudado por Paulo em Romanos 16:15, logo depois de um irmão e sua irmã.;paulo,romanos,saudacao;Romanos 16
+EPENETO;personagem;Primeiro convertido da Ásia, saudado por Paulo como amado.;paulo,romanos,asia,primicias;Romanos 16
+TÉRCIO;personagem;Escrevente que redigiu a carta aos Romanos ditada por Paulo.;paulo,romanos,escriba,carta;Romanos 16
+ERASTO;personagem;Tesoureiro da cidade de Corinto, que saudou os romanos.;paulo,corinto,romanos,tesoureiro;Romanos 16
+CLOÉ;personagem;Mulher de cujos familiares Paulo soube das divisões em Corinto.;paulo,corinto,divisoes,igreja;1 Coríntios 1
+ACAÍCO;personagem;Cristão de Corinto cuja visita alegrou Paulo.;paulo,corinto,visita;1 Coríntios 16
+EVÓDIA;personagem;Mulher de Filipos exortada por Paulo a viver em paz com Síntique.;paulo,filipos,paz,igreja;Filipenses 4
+SÍNTIQUE;personagem;Mulher de Filipos exortada por Paulo a viver em paz com Evódia.;paulo,filipos,paz,igreja;Filipenses 4
+CLEMENTE;personagem;Colaborador de Paulo cujo nome está no livro da vida.;paulo,filipos,livro da vida;Filipenses 4
+EPAFRAS;personagem;Cristão de Colossos que lutava em oração por sua igreja.;paulo,colossos,oracao,igreja;Colossenses 4
+ARQUIPO;personagem;Cristão a quem Paulo pediu que cumprisse o ministério recebido.;paulo,colossos,ministerio;Colossenses 4
+NINFA;personagem;Mulher em cuja casa se reunia uma igreja em Laodiceia.;paulo,laodiceia,igreja,casa;Colossenses 4
+DEMAS;personagem;Colaborador de Paulo que o abandonou por amar o presente século.;paulo,abandono,mundo,colaborador;2 Timóteo 4
+HIMENEU;personagem;Falso mestre que Paulo entregou a Satanás para aprender a não blasfemar.;paulo,timoteo,heresia,blasfemia;1 Timóteo 1
+FILETO;personagem;Falso mestre que dizia que a ressurreição já tinha acontecido.;paulo,timoteo,heresia,ressurreicao;2 Timóteo 2
+FÍGELO;personagem;Cristão da Ásia que se afastou de Paulo.;paulo,timoteo,asia,abandono;2 Timóteo 1
+JANES;personagem;Primeiro dos dois opositores de Moisés citados por Paulo em 2 Timóteo.;moises,jambres,egito,oposicao;2 Timóteo 3
+JAMBRES;personagem;Segundo dos dois opositores de Moisés citados por Paulo em 2 Timóteo.;moises,janes,egito,oposicao;2 Timóteo 3
+EUNICE;personagem;Mãe de Timóteo, de fé sincera.;timoteo,loide,fe,mae;2 Timóteo 1
+LOIDE;personagem;Avó de Timóteo, de fé sincera.;timoteo,eunice,fe,avo;2 Timóteo 1
+ÊUBULO;personagem;Primeiro nome da lista de irmãos de Roma que enviaram saudações a Timóteo.;paulo,timoteo,roma,saudacao;2 Timóteo 4
+PUDENTE;personagem;Segundo nome da lista de irmãos de Roma que enviaram saudações a Timóteo.;paulo,timoteo,roma,saudacao;2 Timóteo 4
+LINO;personagem;Terceiro nome da lista de irmãos de Roma que enviaram saudações a Timóteo.;paulo,timoteo,roma,saudacao;2 Timóteo 4
+CLÁUDIA;personagem;Cristã que enviou saudações a Timóteo, de Roma.;paulo,timoteo,roma,saudacao;2 Timóteo 4
+ARTEMAS;personagem;Cristão que Paulo cogitou enviar a Creta.;paulo,tito,creta;Tito 3
+ZENAS;personagem;Intérprete da lei mencionado na carta a Tito.;paulo,tito,lei,creta;Tito 3
+ANTIPAS;personagem;Fiel testemunha de Cristo morta em Pérgamo.;apocalipse,pergamo,martir,testemunha;Apocalipse 2
+ABADOM;personagem;Nome hebraico do anjo do abismo no Apocalipse.;apocalipse,abismo,anjo,destruicao;Apocalipse 9
+APOLIOM;personagem;Nome grego do anjo do abismo no Apocalipse.;apocalipse,abismo,anjo,destruicao;Apocalipse 9
+JOIADA;personagem;Sacerdote que protegeu o pequeno Joás e o coroou rei.;joas,atalia,sacerdote,templo;2 Reis 11
+ATALIA;personagem;Rainha de Judá que usurpou o trono depois da morte do filho.;juda,rainha,joas,joiada;2 Reis 11
+ORFA;personagem;Nora de Noemi que voltou para o seu povo em Moabe.;noemi,rute,moabe,viuva;Rute 1
+MARA;personagem;Nome que Noemi disse que deveria receber, por causa da amargura.;noemi,rute,amargura,belem;Rute 1
+ZOFAR;personagem;Naamatita, um dos três amigos que visitaram Jó.;jo,amigos,sofrimento;Jó 2
+JEDUTUM;personagem;Levita músico do tempo de Davi, citado em títulos de salmos.;levita,musica,davi,salmos;1 Crônicas 16
+ARIOQUE;personagem;Chefe da guarda do rei da Babilônia, encarregado de executar os sábios.;daniel,babilonia,guarda,sabios;Daniel 2
+ASPENAZ;personagem;Chefe dos eunucos do rei da Babilônia que cuidou de Daniel e seus amigos.;daniel,babilonia,eunuco;Daniel 1
+MELZAR;personagem;Cuidador a quem Daniel pediu legumes e água em vez da comida do rei.;daniel,legumes,babilonia,agua;Daniel 1
+NECO;personagem;Faraó do Egito que matou o rei Josias em Megido.;egito,farao,josias,megido;2 Reis 23
+SISAQUE;personagem;Rei do Egito que invadiu Jerusalém no tempo de Roboão.;egito,rei,roboao,jerusalem;1 Reis 14
+TIRACA;personagem;Rei da Etiópia que se levantou contra o exército de Senaqueribe.;etiopia,rei,ezequias,assiria;2 Reis 19

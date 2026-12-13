@@ -1,0 +1,195 @@
+#category=biblicas
+word;subtype;clue;tags;reference;sourceUrl
+ASSÍRIA;lugar;Império de Nínive que levou o reino do norte, Israel, ao cativeiro.;ninive,israel,cativeiro,imperio;2 Reis 17
+PÉRSIA;lugar;Império cujo rei Ciro permitiu o retorno dos judeus a Jerusalém.;ciro,retorno,imperio,ester;Esdras 1
+MÉDIA;lugar;Região vizinha da Pérsia, citada junto a ela no reino de Assuero.;persia,assuero,imperio;Ester 1
+SÍRIA;lugar;Reino ao norte de Israel, cuja capital era Damasco.;damasco,aram,naama,reino;2 Reis 5
+ARÁBIA;lugar;Terra a que Paulo foi depois de se converter, antes de voltar a Damasco.;paulo,conversao,deserto,damasco;Gálatas 1
+ETIÓPIA;lugar;Terra da rainha Candace, cujo tesoureiro foi batizado por Filipe.;candace,filipe,tesoureiro,africa;Atos 8
+LÍBIA;lugar;Região da África cujos habitantes ouviram os apóstolos em Pentecostes.;pentecostes,africa,linguas;Atos 2
+FENÍCIA;lugar;Região costeira onde ficavam Tiro e Sidom.;tiro,sidom,costa,mediterraneo;Atos 11
+GRÉCIA;lugar;País que Paulo visitou na terceira viagem, antes de voltar à Síria.;paulo,viagem,corinto,atenas;Atos 20
+ACAIA;lugar;Província romana cuja capital era Corinto.;corinto,provincia,galio,grecia;Atos 18
+FRÍGIA;lugar;Região da Ásia Menor citada entre as terras dos ouvintes em Pentecostes.;pentecostes,asia,linguas;Atos 2
+PÂNFILIA;lugar;Região da Ásia Menor onde João Marcos deixou Paulo e Barnabé.;paulo,barnabe,joao marcos,viagem;Atos 13
+PONTO;lugar;Região às margens do mar Negro, de onde vinha Áquila.;aquila,asia,mar negro;Atos 18
+GALÁCIA;lugar;Região da Ásia Menor a cujas igrejas Paulo escreveu uma carta.;paulo,carta,igrejas,asia;Gálatas 1
+BITÍNIA;lugar;Região onde o Espírito não permitiu que Paulo pregasse na segunda viagem.;paulo,espirito,viagem,asia;Atos 16
+CILÍCIA;lugar;Província onde ficava Tarso, cidade de Paulo.;paulo,tarso,provincia;Atos 21
+LICAÔNIA;lugar;Região de Icônio, Listra e Derbe, visitada por Paulo e Barnabé.;paulo,barnabe,listra,derbe;Atos 14
+PISÍDIA;lugar;Região onde ficava a Antioquia visitada por Paulo e Barnabé.;paulo,barnabe,antioquia,viagem;Atos 13
+ITÁLIA;lugar;Península onde fica Roma, de onde Áquila e Priscila foram expulsos.;roma,aquila,priscila,claudio;Atos 18
+ESPANHA;lugar;Terra que Paulo pretendia visitar depois de passar por Roma.;paulo,roma,viagem,romanos;Romanos 15
+ILÍRICO;lugar;Região até onde Paulo disse ter levado plenamente o evangelho.;paulo,evangelho,romanos,missao;Romanos 15
+DALMÁCIA;lugar;Região para onde Tito foi enviado, segundo a segunda carta a Timóteo.;tito,paulo,timoteo,viagem;2 Timóteo 4
+IDUMEIA;lugar;Região ao sul da Judeia, de onde vinham muitos que seguiam Jesus.;jesus,multidao,edom,judeia;Marcos 3
+ABILENE;lugar;Região governada por Lisânias quando João Batista começou a pregar.;lisanias,joao batista,tetrarca;Lucas 3
+ITUREIA;lugar;Região governada por Filipe, irmão de Herodes, quando João Batista começou a pregar.;filipe,herodes,joao batista;Lucas 3
+CALDEIA;lugar;Terra dos caldeus, cuja capital era a Babilônia.;babilonia,caldeus,nabucodonosor;Jeremias 50
+GILEADE;lugar;Região montanhosa a leste do Jordão, famosa por seu bálsamo.;jordao,balsamo,regiao,jaco;Jeremias 8
+ADMÁ;lugar;Terceira cidade da planície na lista que começa com Sodoma e Gomorra.;sodoma,gomorra,juizo,planicie;Deuteronômio 29
+ZEBOIM;lugar;Quarta cidade da planície na lista que começa com Sodoma e Gomorra.;sodoma,gomorra,juizo,planicie;Deuteronômio 29
+ZOAR;lugar;Pequena cidade para onde Ló fugiu quando Sodoma foi destruída.;lo,sodoma,fuga,cidade;Gênesis 19
+GERAR;lugar;Cidade filisteia onde Isaque habitou, no reino de Abimeleque.;isaque,abimeleque,filisteus,pocos;Gênesis 26
+PENIEL;lugar;Lugar onde Jacó lutou com um homem e recebeu o nome Israel.;jaco,luta,israel,jaboque;Gênesis 32
+MAANAIM;lugar;Lugar onde Jacó viu anjos de Deus ao voltar para Canaã.;jaco,anjos,gileade;Gênesis 32
+SUCOTE;lugar;Lugar onde Jacó construiu cabanas para o seu gado, depois de encontrar Esaú.;jaco,esau,cabanas,gado;Gênesis 33
+EFRATA;lugar;Antigo nome de Belém, onde Raquel foi sepultada.;raquel,belem,tumulo,jaco;Gênesis 35
+MACPELA;lugar;Cova comprada por Abraão para sepultar Sara.;abraao,sara,hebrom,sepultura;Gênesis 23
+GÓSEN;lugar;Região do Egito onde Jacó e sua família se estabeleceram.;jaco,egito,jose,familia;Gênesis 47
+RAMESSÉS;lugar;Cidade-celeiro egípcia que depois deu nome a uma região onde Jacó e seus filhos foram morar.;egito,israelitas,escravidao,farao;Êxodo 1
+PITOM;lugar;Cidade-celeiro egípcia construída pelos israelitas, citada em primeiro lugar em Êxodo 1.;egito,israelitas,escravidao,farao;Êxodo 1
+ELIM;lugar;Oásis com doze fontes e setenta palmeiras no caminho do Sinai.;deserto,palmeiras,fontes,exodo;Êxodo 15
+REFIDIM;lugar;Lugar onde Moisés fez sair água da rocha e Israel enfrentou Amaleque.;moises,rocha,amaleque,agua;Êxodo 17
+MASSÁ;lugar;Nome dado ao lugar onde o povo pôs o Senhor à prova por falta de água.;moises,agua,rocha,prova;Êxodo 17
+MERIBÁ;lugar;Nome dado ao lugar onde o povo contendeu com Moisés por falta de água.;moises,agua,rocha,murmuracao;Êxodo 17
+TABERÁ;lugar;Lugar onde o fogo do Senhor queimou parte do arraial por causa da murmuração.;fogo,murmuracao,deserto;Números 11
+HAZEROTE;lugar;Lugar do deserto onde Miriã e Arão falaram contra Moisés.;miria,arao,moises,deserto;Números 12
+PARÃ;lugar;Deserto de onde Moisés enviou os doze espias.;espias,deserto,canaa,moises;Números 13
+CADES;lugar;Lugar do deserto onde Miriã morreu e Moisés feriu a rocha.;miria,moises,rocha,deserto;Números 20
+ARADE;lugar;Cidade cananeia cujo rei atacou Israel no deserto.;cananeu,deserto,guerra;Números 21
+ARNOM;lugar;Ribeiro que servia de limite entre Moabe e os amorreus.;moabe,amorreus,ribeiro,fronteira;Números 21
+JAZER;lugar;Cidade de Gileade conquistada por Israel antes de entrar em Canaã.;gileade,israel,conquista;Números 21
+HESBOM;lugar;Cidade do rei Seom, conquistada por Israel.;seom,amorreus,conquista,cidade;Números 21
+DIBOM;lugar;Cidade a leste do Jordão pedida pelas tribos de Rúben e Gade.;rubem,gade,jordao,cidade;Números 32
+PISGÁ;lugar;Cume de onde Moisés viu a terra de Canaã antes de morrer.;moises,monte,canaa,morte;Deuteronômio 34
+PEOR;lugar;Monte de Moabe de onde Balaão viu o povo de Israel.;balaao,moabe,monte,israel;Números 23
+SITIM;lugar;Lugar onde Israel acampou e pecou com as filhas de Moabe.;israel,moabe,idolatria,acampamento;Números 25
+GILGAL;lugar;Primeiro acampamento de Israel em Canaã, onde foram erguidas doze pedras.;josue,doze pedras,jordao,acampamento;Josué 4
+GIBEÃO;lugar;Cidade cujos habitantes enganaram Josué para fazer aliança com Israel.;josue,engano,alianca,sol;Josué 9
+AIJALOM;lugar;Vale onde a lua parou na batalha de Josué contra os amorreus.;josue,lua,sol,batalha;Josué 10
+LAQUIS;lugar;Cidade amorreia conquistada por Josué, depois cercada por Senaqueribe.;josue,senaqueribe,cidade;Josué 10
+DEBIR;lugar;Cidade conquistada por Otniel, que casou com Acsa.;otniel,calebe,acsa,cidade;Juízes 1
+HAZOR;lugar;Cidade cananeia cujo rei Jabim organizou uma coalizão contra Josué.;jabim,josue,canaa,coalizao;Josué 11
+MEROM;lugar;Águas onde Josué derrotou uma grande coalizão de reis cananeus.;josue,reis,batalha,aguas;Josué 11
+SILÓ;lugar;Cidade onde ficou o tabernáculo no tempo de Eli e do menino Samuel.;tabernaculo,eli,samuel,arca;1 Samuel 1
+GIBEÁ;lugar;Cidade de Benjamim, terra do rei Saul.;saul,benjamim,cidade;1 Samuel 10
+MISPÁ;lugar;Lugar onde Samuel reuniu Israel para orar e onde Saul foi proclamado rei.;samuel,saul,oracao,rei;1 Samuel 7
+ECROM;lugar;Cidade filisteia para onde a arca foi levada e causou pânico.;arca,filisteus,pestes,cidade;1 Samuel 5
+ASCALOM;lugar;Cidade costeira dos filisteus, citada no lamento de Davi por Saul e Jônatas.;filisteus,davi,lamento,cidade;2 Samuel 1
+GILBOA;lugar;Monte onde Saul e seus filhos morreram em batalha contra os filisteus.;saul,jonatas,filisteus,monte;1 Samuel 31
+ENDOR;lugar;Cidade onde Saul consultou uma médium na véspera de sua morte.;saul,medium,samuel,filisteus;1 Samuel 28
+JEZREEL;lugar;Vale e cidade onde ficava a vinha de Nabot, cobiçada por Acabe.;nabot,acabe,jezabel,vinha;1 Reis 21
+QUISOM;lugar;Ribeiro que arrastou os inimigos de Débora e Baraque.;debora,baraque,sisera,ribeiro;Juízes 5
+MEGIDO;lugar;Cidade ao pé do Carmelo, onde o rei Josias morreu em batalha.;josias,neco,batalha,carmelo;2 Reis 23
+TAANAQUE;lugar;Cidade de Canaã junto às águas de Megido, citada na canção de Débora.;debora,megido,canto;Juízes 5
+AFEQUE;lugar;Lugar onde os filisteus venceram Israel e tomaram a arca.;filisteus,arca,eli,batalha;1 Samuel 4
+SOREQUE;lugar;Vale onde vivia Dalila, a mulher que traiu Sansão.;sansao,dalila,filisteus,vale;Juízes 16
+ZORÁ;lugar;Cidade de Dã, terra de Manoá e Sansão.;sansao,manoa,da,cidade;Juízes 13
+ESTAOL;lugar;Cidade de Dã, vizinha de Zorá, onde o Espírito começou a agitar Sansão.;sansao,zora,espirito,da;Juízes 13
+MICMÁS;lugar;Cidade de Benjamim onde Jônatas atacou o posto dos filisteus.;jonatas,filisteus,saul,benjamim;1 Samuel 14
+ANATOTE;lugar;Cidade de Benjamim, terra do profeta Jeremias.;jeremias,profeta,benjamim,cidade;Jeremias 1
+TECOA;lugar;Cidade de Judá, terra do profeta Amós.;amos,profeta,juda,pastor;Amós 1
+SUNÉM;lugar;Cidade onde uma mulher hospedou Eliseu e teve um filho milagroso.;eliseu,sunamita,milagre,cidade;2 Reis 4
+QUERITE;lugar;Ribeiro onde Elias foi sustentado por corvos.;elias,corvos,ribeiro,fome;1 Reis 17
+SAREPTA;lugar;Cidade fenícia onde Elias se hospedou com uma viúva e multiplicou a farinha.;elias,viuva,farinha,milagre;1 Reis 17
+CEDROM;lugar;Ribeiro a leste de Jerusalém que Davi e Jesus atravessaram.;jerusalem,davi,jesus,ribeiro;João 18
+HINOM;lugar;Vale ao sul de Jerusalém ligado aos sacrifícios a Moloque.;jerusalem,moloque,vale,gehena;2 Reis 23
+OFEL;lugar;Colina de Jerusalém fortificada pelo rei Jotão.;jerusalem,jotao,muralha;2 Crônicas 27
+TOFETE;lugar;Lugar do vale de Hinom onde se queimavam filhos em sacrifício, destruído por Josias.;josias,moloque,hinom,idolatria;2 Reis 23
+GIOM;lugar;Fonte perto de Jerusalém onde Salomão foi ungido rei.;salomao,fonte,jerusalem,uncao;1 Reis 1
+SILOÉ;lugar;Tanque de Jerusalém onde Jesus mandou o cego lavar o rosto.;cego,milagre,jesus,tanque;João 9
+CALÁ;lugar;Cidade da Assíria citada junto de Nínive na tabela das nações.;assiria,ninive,cidade;Gênesis 10
+ACADE;lugar;Cidade do reino de Ninrode, em Sinar.;ninrode,sinar,babel,cidade;Gênesis 10
+SINAR;lugar;Região da Mesopotâmia onde se erigiu a torre de Babel.;babel,torre,mesopotamia;Gênesis 11
+SABÁ;lugar;Terra de uma rainha que visitou Salomão para testar sua sabedoria.;salomao,rainha,sabedoria,visita;1 Reis 10
+EDREI;lugar;Cidade de Basã onde Israel derrotou o rei Ogue.;ogue,basa,batalha,israel;Números 21
+ASTAROTE;lugar;Deusa cananeia adorada por Israel, que também deu nome a uma cidade de Basã.;baal,idolatria,canaa,ogue;1 Samuel 7
+SUSÃ;lugar;Capital onde o rei Assuero reinava e onde Ester viveu.;ester,assuero,persia,capital;Ester 1
+RAMÁ;lugar;Cidade de Samuel e lugar de pranto de Raquel, segundo Mateus.;samuel,raquel,herodes,pranto;Mateus 2
+NOBE;lugar;Cidade de sacerdotes onde Davi comeu os pães da proposição.;davi,sacerdotes,saul,paes;1 Samuel 21
+ADULÃO;lugar;Caverna onde Davi se refugiou fugindo de Saul.;davi,saul,caverna,fuga;1 Samuel 22
+QUEILA;lugar;Cidade que Davi livrou dos filisteus e depois deixou ao saber da traição.;davi,filisteus,saul;1 Samuel 23
+ZIFE;lugar;Deserto onde os habitantes revelaram a Saul o esconderijo de Davi.;davi,saul,deserto,traicao;1 Samuel 23
+JEBUS;lugar;Antigo nome de Jerusalém, quando era habitada pelos jebuseus.;jerusalem,jebuseus,davi,cidade;Juízes 19
+JABES;lugar;Cidade de Gileade cujos homens recuperaram os corpos de Saul e de seus filhos.;saul,gileade,sepultura,cidade;1 Samuel 31
+NAIM;lugar;Cidade onde Jesus ressuscitou o filho único de uma viúva.;jesus,viuva,milagre,ressurreicao;Lucas 7
+BETSAIDA;lugar;Cidade de Pedro, André e Filipe, junto ao mar da Galileia.;pedro,andre,filipe,galileia;João 1
+CORAZIM;lugar;Cidade da Galileia repreendida por Jesus por não se arrepender.;jesus,galileia,arrependimento,betsaida;Mateus 11
+MAGDALA;lugar;Povoado da Galileia de onde vinha Maria, chamada Madalena.;maria,galileia,mulher,lago;Mateus 15
+CESAREIA;lugar;Cidade romana do Mediterrâneo onde viveu o centurião Cornélio.;cornelio,pedro,paulo,porto;Atos 10
+JOPE;lugar;Cidade portuária onde Pedro teve a visão do lençol e ressuscitou Dorcas.;pedro,visao,dorcas,porto;Atos 10
+LIDA;lugar;Cidade onde Pedro curou o paralítico Enéias.;pedro,eneias,milagre,paralitico;Atos 9
+SELÊUCIA;lugar;Porto de onde Barnabé e Saulo zarparam para Chipre.;barnabe,saulo,chipre,porto;Atos 13
+SALAMINA;lugar;Cidade de Chipre onde Paulo e Barnabé pregaram nas sinagogas.;paulo,barnabe,chipre,sinagoga;Atos 13
+PAFOS;lugar;Cidade de Chipre onde Paulo cegou o mago Élimas.;paulo,chipre,elimas,sergio;Atos 13
+PERGE;lugar;Cidade da Panfília onde João Marcos deixou Paulo e Barnabé.;paulo,barnabe,joao marcos,panfilia;Atos 13
+ICÔNIO;lugar;Cidade da Licaônia visitada por Paulo e Barnabé.;paulo,barnabe,licaonia,viagem;Atos 14
+LISTRA;lugar;Cidade onde Paulo curou um coxo e foi apedrejado.;paulo,barnabe,coxo,apedrejamento;Atos 14
+DERBE;lugar;Cidade da Licaônia visitada por Paulo e Barnabé na primeira viagem.;paulo,barnabe,licaonia,viagem;Atos 14
+TRÔADE;lugar;Cidade onde Paulo viu em visão o homem da Macedônia, e onde Êutico caiu.;paulo,macedonia,visao,eutico;Atos 16
+NEÁPOLIS;lugar;Porto da Macedônia onde Paulo desembarcou a caminho de Filipos.;paulo,macedonia,filipos,porto;Atos 16
+APOLÔNIA;lugar;Cidade da Macedônia por onde Paulo passou a caminho de Tessalônica.;paulo,macedonia,tessalonica,viagem;Atos 17
+CENCREIA;lugar;Porto de Corinto onde Paulo raspou a cabeça por um voto.;paulo,corinto,porto,febe;Atos 18
+MILETO;lugar;Cidade onde Paulo se despediu dos presbíteros de Éfeso.;paulo,efeso,presbiteros,despedida;Atos 20
+RODES;lugar;Ilha do mar Egeu por onde Paulo passou rumo a Tiro.;paulo,ilha,viagem,egeu;Atos 21
+PÁTARA;lugar;Porto da Lícia onde Paulo trocou de navio rumo à Fenícia.;paulo,navio,viagem,licia;Atos 21
+MIRA;lugar;Cidade da Lícia onde o centurião Júlio embarcou Paulo num navio de Alexandria.;paulo,julio,navio,licia;Atos 27
+CNIDO;lugar;Lugar diante do qual o navio de Paulo passou com dificuldade rumo a Roma.;paulo,navio,roma,viagem;Atos 27
+FENICE;lugar;Porto de Creta onde a tripulação queria passar o inverno.;paulo,creta,navio,inverno;Atos 27
+CAUDA;lugar;Pequena ilha ao abrigo da qual o navio de Paulo foi arrastado pela tempestade.;paulo,tempestade,navio,ilha;Atos 27
+MALTA;lugar;Ilha onde Paulo naufragou e foi picado por uma víbora sem sofrer dano.;paulo,naufragio,vibora,publio;Atos 28
+SIRACUSA;lugar;Cidade da Sicília onde o navio de Paulo ficou três dias.;paulo,roma,sicilia,viagem;Atos 28
+RÉGIO;lugar;Cidade da Itália por onde o navio de Paulo passou rumo a Putéoli.;paulo,italia,navio,viagem;Atos 28
+PUTÉOLI;lugar;Porto italiano onde Paulo encontrou irmãos antes de seguir para Roma.;paulo,roma,irmaos,porto;Atos 28
+COLOSSOS;lugar;Cidade da Frígia a cuja igreja Paulo escreveu uma carta.;paulo,carta,frigia,igreja;Colossenses 1
+SARDES;lugar;Cidade de uma das sete igrejas do Apocalipse, de nome vivo mas morta.;apocalipse,igreja,asia;Apocalipse 3
+SAMOS;lugar;Ilha do mar Egeu em que o navio de Paulo aportou a caminho de Jerusalém.;paulo,ilha,egeu,viagem;Atos 20
+ASSOS;lugar;Cidade portuária onde Paulo embarcou rumo a Mitilene.;paulo,porto,mitilene,viagem;Atos 20
+MITILENE;lugar;Cidade na ilha de Lesbos por onde Paulo passou a caminho de Jerusalém.;paulo,lesbos,viagem;Atos 20
+LASEIA;lugar;Cidade perto de Bons Portos, em Creta, citada na viagem de Paulo.;paulo,creta,viagem;Atos 27
+BETFAGÉ;lugar;Povoado perto do monte das Oliveiras de onde Jesus mandou buscar o jumentinho.;jesus,jumentinho,oliveiras,entrada;Mateus 21
+BETESDA;lugar;Tanque de Jerusalém onde Jesus curou um paralítico de trinta e oito anos.;jesus,paralitico,tanque,milagre;João 5
+SALIM;lugar;Lugar perto de Enom onde João Batista batizava.;joao batista,batismo,enom;João 3
+SICAR;lugar;Cidade de Samaria perto do poço de Jacó, onde Jesus falou com uma mulher.;jesus,samaritana,poco,jaco;João 4
+NILO;lugar;Grande rio do Egito, junto ao qual o faraó sonhou com vacas gordas e magras.;egito,farao,rio,jose;Gênesis 41
+EUFRATES;lugar;Um dos rios do Éden e limite da terra prometida a Abraão.;eden,abraao,promessa,rio;Gênesis 15
+JABOQUE;lugar;Ribeiro onde Jacó lutou com um homem até o romper do dia.;jaco,luta,peniel,ribeiro;Gênesis 32
+PISOM;lugar;Um dos quatro rios que saíam do Éden.;eden,rio,havila,ouro;Gênesis 2
+ABANA;lugar;Rio de Damasco que Naamã julgava melhor que o Jordão.;naama,damasco,jordao,rio;2 Reis 5
+QUEBAR;lugar;Rio da Babilônia junto ao qual Ezequiel teve visões.;ezequiel,visao,babilonia,rio;Ezequiel 1
+ULAI;lugar;Rio junto ao qual Daniel teve uma visão na província de Elão.;daniel,visao,elao,rio;Daniel 8
+GENESARÉ;lugar;Nome do lago da Galileia onde Jesus ensinou do barco de Pedro.;jesus,pedro,pescadores,galileia;Lucas 5
+GERIZIM;lugar;Monte onde Israel proclamou as bênçãos da Lei e onde adoravam os samaritanos.;samaritanos,bencaos,ebal,monte;Deuteronômio 11
+EBAL;lugar;Monte onde Israel proclamou as maldições da Lei, em frente a Gerizim.;gerizim,bencaos,monte,josue;Deuteronômio 11
+SEIR;lugar;Região montanhosa onde habitava Esaú, também chamada Edom.;esau,edom,montanha,regiao;Gênesis 32
+ZALMOM;lugar;Monte onde Abimeleque cortou ramos para queimar a torre de Siquém.;abimeleque,siquem,monte;Juízes 9
+BASÃ;lugar;Região a leste do Jordão, de bons rebanhos, reino de Ogue.;ogue,jordao,gado,regiao;Números 21
+EDOM;lugar;Região ao sul do mar Morto, terra dos descendentes de Esaú.;esau,seir,regiao;Gênesis 36
+ELÃO;lugar;Região a leste da Babilônia, citada na tabela das nações e ligada a Susã.;sem,susa,persia,regiao;Gênesis 10
+ÁSIA;lugar;Província romana cuja capital era Éfeso, onde ficava uma das sete igrejas.;efeso,provincia,paulo,apocalipse;Atos 19
+HITITAS;povo;Povo de Canaã de quem Abraão comprou a cova de Macpela.;canaa,abraao,macpela,povo;Gênesis 23
+AMORREUS;povo;Povo de Canaã derrotado por Israel sob os reis Seom e Ogue.;canaa,seom,ogue,povo;Números 21
+CANANEUS;povo;Povos que habitavam a terra de Canaã antes de Israel.;canaa,povo,terra,israel;Gênesis 15
+JEBUSEUS;povo;Povo que habitava Jerusalém até Davi conquistá-la.;jerusalem,davi,povo,jebus;2 Samuel 5
+FEREZEUS;povo;Um dos povos que habitavam Canaã antes de Israel.;canaa,povo,israel;Gênesis 15
+HEVEUS;povo;Povo de Canaã de cujo território faziam parte Gibeão e Siquém.;canaa,povo,gibeao,siquem;Josué 9
+REFAÍTAS;povo;Antigos habitantes de grande estatura em terras a leste do Jordão.;gigantes,jordao,povo,basa;Gênesis 14
+ENAQUINS;povo;Povo de gigantes que assustou os espias enviados por Moisés.;espias,gigantes,canaa,moises;Números 13
+MOABITA;povo;Descendente de Moabe, como Rute.;rute,moabe,povo;Rute 1
+AMONITA;povo;Descendente de Amom, povo vizinho de Israel a leste do Jordão.;amom,jordao,povo,lo;Deuteronômio 23
+EDOMITA;povo;Descendente de Esaú, como Doegue.;esau,doegue,povo,edom;1 Samuel 21
+EGÍPCIO;povo;Habitante do Egito, onde os israelitas foram escravos.;egito,povo,escravidao;Êxodo 1
+CALDEUS;povo;Povo da Babilônia que destruiu Jerusalém no tempo de Nabucodonosor.;babilonia,jerusalem,exilio,povo;2 Reis 25
+ASSÍRIO;povo;Habitante da Assíria, império de Nínive.;ninive,imperio,povo;Isaías 10
+PERSA;povo;Habitante da Pérsia, como o rei Ciro.;ciro,imperio,povo;Daniel 6
+ROMANO;povo;Cidadão do império cujo centro era Roma, como Paulo.;paulo,imperio,cidadania;Atos 16
+GREGO;povo;Habitante da Grécia, a quem Paulo pregou em Atenas.;paulo,atenas,povo;Romanos 1
+GALILEU;povo;Habitante da Galileia, como Jesus e Pedro.;jesus,pedro,galileia,povo;Mateus 26
+NAZARENO;povo;Natural de Nazaré, como Jesus.;jesus,nazare,galileia;Mateus 2
+JUDEU;povo;Membro do povo de Judá, como Paulo e Jesus.;jesus,paulo,israel,povo;João 4
+ESCRIBA;povo;Doutor da Lei que copiava e interpretava as Escrituras.;lei,escrituras,fariseus,jesus;Mateus 23
+QUENEU;povo;Povo nômade ao qual pertencia Héber, marido de Jael.;heber,jael,nomade,povo;Juízes 4
+HETEU;povo;Habitante hitita, como Urias, marido de Bate-Seba.;urias,davi,hitita,povo;2 Samuel 11
+GETEU;povo;Natural de Gate, como Itai, que seguiu a Davi.;itai,gate,davi,povo;2 Samuel 15
+SUÍTA;povo;Natural de Suá, como Bildade, amigo de Jó.;bildade,jo,amigos,povo;Jó 2
+TEMANITA;povo;Natural de Temã, como Elifaz, amigo de Jó.;elifaz,jo,amigos,povo;Jó 2
+BUZITA;povo;Natural de Buz, como Eliú, que falou depois dos amigos de Jó.;eliu,jo,buz,povo;Jó 32
+EFRATEU;povo;Natural de Efrata, como Jessé, pai de Davi.;jesse,davi,belem,povo;1 Samuel 17
+RECABITA;povo;Descendente de Recabe, que não bebia vinho por obediência ao pai.;recabe,vinho,obediencia,jeremias;Jeremias 35
+NAZIREU;povo;Pessoa consagrada a Deus por voto, que não cortava o cabelo, como Sansão.;sansao,voto,cabelo,consagracao;Números 6
+PELETEUS;povo;Guarda de Davi, junto com os queretitas.;davi,guarda,soldados,povo;2 Samuel 8
+ARQUITA;povo;Natural de Arque, como Husai, amigo de Davi.;husai,davi,absalao;2 Samuel 15
+CIRENEU;povo;Natural de Cirene, como Simão, que carregou a cruz de Jesus.;simao,cruz,jesus,cirene;Marcos 15
+ETÍOPE;povo;Natural da Etiópia, como o tesoureiro da rainha Candace.;candace,filipe,tesoureiro,africa;Atos 8
+SÍRIO;povo;Habitante da Síria, como Naamã.;naama,siria,lepra,povo;2 Reis 5

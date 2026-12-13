@@ -1,0 +1,8373 @@
+[
+  {
+    "id": "bib_abandono",
+    "word": "ABANDONO",
+    "normalized": "ABANDONO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Sentimento expresso por Jesus na cruz: por que me desamparaste?",
+    "tags": [
+      "jesus",
+      "cruz",
+      "clamor",
+      "salmo22"
+    ],
+    "reference": "Mateus 27",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_abednego",
+    "word": "ABEDNEGO",
+    "normalized": "ABEDNEGO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Nome babilônico de Azarias, lançado na fornalha com seus amigos.",
+    "tags": [
+      "azarias",
+      "fornalha",
+      "babilonia",
+      "daniel"
+    ],
+    "reference": "Daniel 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_abiasafe",
+    "word": "ABIASAFE",
+    "normalized": "ABIASAFE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Levita da família de Coré, citado na genealogia de Êxodo.",
+    "tags": [
+      "levita",
+      "core",
+      "genealogia"
+    ],
+    "reference": "Êxodo 6",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_abisague",
+    "word": "ABISAGUE",
+    "normalized": "ABISAGUE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Sunamita jovem que cuidou do rei Davi em sua velhice.",
+    "tags": [
+      "davi",
+      "sunamita",
+      "velhice"
+    ],
+    "reference": "1 Reis 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_acusacao",
+    "word": "ACUSAÇÃO",
+    "normalized": "ACUSACAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "O que Pilatos perguntou aos judeus que lhe trouxeram Jesus.",
+    "tags": [
+      "pilatos",
+      "jesus",
+      "judeus",
+      "julgamento"
+    ],
+    "reference": "João 18",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_adivinho",
+    "word": "ADIVINHO",
+    "normalized": "ADIVINHO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Pessoa condenada pela Lei por tentar prever o futuro por meios ocultos.",
+    "tags": [
+      "lei",
+      "magia",
+      "deuteronomio",
+      "proibicao"
+    ],
+    "reference": "Deuteronômio 18",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_adonirao",
+    "word": "ADONIRÃO",
+    "normalized": "ADONIRAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Superintendente dos trabalhos forçados no reinado de Salomão.",
+    "tags": [
+      "salomao",
+      "trabalho",
+      "reino"
+    ],
+    "reference": "1 Reis 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_adoracao",
+    "word": "ADORAÇÃO",
+    "normalized": "ADORACAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Reverência devida somente a Deus, como Jesus disse ao tentador.",
+    "tags": [
+      "jesus",
+      "deserto",
+      "tentacao",
+      "louvor"
+    ],
+    "reference": "Mateus 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_adorador",
+    "word": "ADORADOR",
+    "normalized": "ADORADOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Quem, segundo Jesus, adora o Pai em espírito e em verdade.",
+    "tags": [
+      "jesus",
+      "samaritana",
+      "pai",
+      "verdade"
+    ],
+    "reference": "João 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_advogado",
+    "word": "ADVOGADO",
+    "normalized": "ADVOGADO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Título de Jesus junto ao Pai, segundo a primeira carta de João.",
+    "tags": [
+      "jesus",
+      "pai",
+      "joao",
+      "intercessao"
+    ],
+    "reference": "1 João 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_agapanto",
+    "word": "AGAPANTO",
+    "normalized": "AGAPANTO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Flor azul-arroxeada em grandes bolas, cultivada em jardins.",
+    "tags": [
+      "flor",
+      "azul",
+      "jardim",
+      "esferica"
+    ],
+    "reference": "Gênero Agapanthus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_aguaviva",
+    "word": "ÁGUA-VIVA",
+    "normalized": "AGUAVIVA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Animal marinho de corpo gelatinoso e tentáculos que queimam.",
+    "tags": [
+      "medusa",
+      "tentaculos",
+      "mar",
+      "queimadura"
+    ],
+    "reference": "Filo Cnidaria",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_alamanda",
+    "word": "ALAMANDA",
+    "normalized": "ALAMANDA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Arbusto trepador de flores amarelas em forma de trombeta.",
+    "tags": [
+      "flor",
+      "amarelo",
+      "trepadeira",
+      "jardim"
+    ],
+    "reference": "Allamanda cathartica",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_albacora",
+    "word": "ALBACORA",
+    "normalized": "ALBACORA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Tipo de atum de nadadeiras amarelas.",
+    "tags": [
+      "atum",
+      "peixe",
+      "amarelo",
+      "mar"
+    ],
+    "reference": "Thunnus albacares",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_albatroz",
+    "word": "ALBATROZ",
+    "normalized": "ALBATROZ",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Ave marinha de enorme envergadura que plana por horas sobre os oceanos.",
+    "tags": [
+      "ave",
+      "mar",
+      "oceano",
+      "voo"
+    ],
+    "reference": "Família Diomedeidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_alcatraz",
+    "word": "ALCATRAZ",
+    "normalized": "ALCATRAZ",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Ave marinha que mergulha de grande altura para pescar.",
+    "tags": [
+      "ave",
+      "mar",
+      "mergulho",
+      "pesca"
+    ],
+    "reference": "Família Sulidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_alfavaca",
+    "word": "ALFAVACA",
+    "normalized": "ALFAVACA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Erva aromática da família do manjericão.",
+    "tags": [
+      "erva",
+      "aroma",
+      "tempero",
+      "horta"
+    ],
+    "reference": "Gênero Ocimum",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_alfazema",
+    "word": "ALFAZEMA",
+    "normalized": "ALFAZEMA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Outro nome da lavanda, erva de perfume suave.",
+    "tags": [
+      "lavanda",
+      "perfume",
+      "roxo"
+    ],
+    "reference": "Lavandula angustifolia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_algodoal",
+    "word": "ALGODOAL",
+    "normalized": "ALGODOAL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Plantação de algodão.",
+    "tags": [
+      "algodao",
+      "lavoura",
+      "fibra"
+    ],
+    "reference": "Botânica geral",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_alicerce",
+    "word": "ALICERCE",
+    "normalized": "ALICERCE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Parte da casa que o homem prudente cavou fundo, na parábola de Jesus.",
+    "tags": [
+      "jesus",
+      "parabola",
+      "casa",
+      "rocha"
+    ],
+    "reference": "Lucas 6",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_aligator",
+    "word": "ALIGÁTOR",
+    "normalized": "ALIGATOR",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Réptil da família do jacaré, de focinho largo, da América do Norte e da China.",
+    "tags": [
+      "reptil",
+      "jacare",
+      "americadonorte"
+    ],
+    "reference": "Gênero Alligator",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_almeirao",
+    "word": "ALMEIRÃO",
+    "normalized": "ALMEIRAO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Hortaliça de folhas amargas, da mesma família da chicória.",
+    "tags": [
+      "horta",
+      "folhas",
+      "amargo",
+      "salada"
+    ],
+    "reference": "Cichorium intybus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_alqueire",
+    "word": "ALQUEIRE",
+    "normalized": "ALQUEIRE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Vasilha de medir sob a qual ninguém esconde a lâmpada, segundo Jesus.",
+    "tags": [
+      "jesus",
+      "lampada",
+      "luz",
+      "sermao"
+    ],
+    "reference": "Mateus 5",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_aluminio",
+    "word": "ALUMÍNIO",
+    "normalized": "ALUMINIO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Metal leve e prateado, muito usado em latas e panelas.",
+    "tags": [
+      "metal",
+      "leve",
+      "lata",
+      "panela"
+    ],
+    "reference": "Química",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_alvorada",
+    "word": "ALVORADA",
+    "normalized": "ALVORADA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Primeiro clarão do dia, quando o sol começa a nascer.",
+    "tags": [
+      "sol",
+      "amanhecer",
+      "luz",
+      "natureza"
+    ],
+    "reference": "Termo geral de ciências naturais",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_amaleque",
+    "word": "AMALEQUE",
+    "normalized": "AMALEQUE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Povo inimigo que atacou Israel em Refidim.",
+    "tags": [
+      "israel",
+      "refidim",
+      "moises",
+      "guerra"
+    ],
+    "reference": "Êxodo 17",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_amargura",
+    "word": "AMARGURA",
+    "normalized": "AMARGURA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Sentimento de Noemi ao voltar a Belém, que a fez pedir para ser chamada de Mara.",
+    "tags": [
+      "noemi",
+      "mara",
+      "belem",
+      "viuva"
+    ],
+    "reference": "Rute 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_amarilis",
+    "word": "AMARÍLIS",
+    "normalized": "AMARILIS",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Flor de grandes pétalas em trombeta, cultivada em vasos.",
+    "tags": [
+      "flor",
+      "vaso",
+      "jardim",
+      "trombeta"
+    ],
+    "reference": "Gênero Hippeastrum",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_amazonas",
+    "word": "AMAZONAS",
+    "normalized": "AMAZONAS",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Maior rio do mundo em volume de água, que cruza o norte do Brasil.",
+    "tags": [
+      "rio",
+      "amazonia",
+      "brasil"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_amazonia",
+    "word": "AMAZÔNIA",
+    "normalized": "AMAZONIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Maior floresta tropical do mundo, na América do Sul.",
+    "tags": [
+      "floresta",
+      "tropical",
+      "brasil",
+      "rio"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_ambiente",
+    "word": "AMBIENTE",
+    "normalized": "AMBIENTE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Meio em que vivem os seres vivos.",
+    "tags": [
+      "meio",
+      "vida",
+      "natureza"
+    ],
+    "reference": "Ciências naturais",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_amendoim",
+    "word": "AMENDOIM",
+    "normalized": "AMENDOIM",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Leguminosa cujas vagens amadurecem sob a terra.",
+    "tags": [
+      "lavoura",
+      "vagem",
+      "terra",
+      "semente"
+    ],
+    "reference": "Arachis hypogaea",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_ametista",
+    "word": "AMETISTA",
+    "normalized": "AMETISTA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Variedade roxa de quartzo, usada em joias.",
+    "tags": [
+      "pedra",
+      "roxo",
+      "quartzo",
+      "joia"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_amoreira",
+    "word": "AMOREIRA",
+    "normalized": "AMOREIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore que produz amoras e alimenta o bicho-da-seda.",
+    "tags": [
+      "arvore",
+      "amora",
+      "seda",
+      "fruta"
+    ],
+    "reference": "Morus nigra",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_amorreus",
+    "word": "AMORREUS",
+    "normalized": "AMORREUS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Povo de Canaã derrotado por Israel sob os reis Seom e Ogue.",
+    "tags": [
+      "canaa",
+      "seom",
+      "ogue",
+      "povo"
+    ],
+    "reference": "Números 21",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_ampliato",
+    "word": "AMPLÍATO",
+    "normalized": "AMPLIATO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Amado de Paulo no Senhor, saudado em Romanos.",
+    "tags": [
+      "paulo",
+      "romanos",
+      "amigo"
+    ],
+    "reference": "Romanos 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_anaconda",
+    "word": "ANACONDA",
+    "normalized": "ANACONDA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Grande serpente aquática sul-americana, também chamada sucuri.",
+    "tags": [
+      "cobra",
+      "sucuri",
+      "rio",
+      "constritora"
+    ],
+    "reference": "Eunectes murinus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_andiroba",
+    "word": "ANDIROBA",
+    "normalized": "ANDIROBA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore amazônica de cujas sementes se extrai um óleo repelente de insetos.",
+    "tags": [
+      "arvore",
+      "amazonia",
+      "oleo",
+      "repelente"
+    ],
+    "reference": "Carapa guianensis",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_angelica",
+    "word": "ANGÉLICA",
+    "normalized": "ANGELICA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Planta aromática de talos grossos e flores em umbela.",
+    "tags": [
+      "erva",
+      "aroma",
+      "flor"
+    ],
+    "reference": "Angelica archangelica",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_angustia",
+    "word": "ANGÚSTIA",
+    "normalized": "ANGUSTIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Aflição profunda de que o salmista clamou ao Senhor para ser livre.",
+    "tags": [
+      "salmos",
+      "aflicao",
+      "clamor"
+    ],
+    "reference": "Salmos 118",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_antilope",
+    "word": "ANTÍLOPE",
+    "normalized": "ANTILOPE",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Mamífero ágil e de chifres, típico das savanas da África.",
+    "tags": [
+      "savana",
+      "africa",
+      "chifres",
+      "veloz"
+    ],
+    "reference": "Família Bovidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_anupreto",
+    "word": "ANU-PRETO",
+    "normalized": "ANUPRETO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Ave preta de bando, de bico alto e voo desajeitado.",
+    "tags": [
+      "ave",
+      "bando",
+      "preto",
+      "bico"
+    ],
+    "reference": "Crotophaga ani",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_apolonia",
+    "word": "APOLÔNIA",
+    "normalized": "APOLONIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Cidade da Macedônia por onde Paulo passou a caminho de Tessalônica.",
+    "tags": [
+      "paulo",
+      "macedonia",
+      "tessalonica",
+      "viagem"
+    ],
+    "reference": "Atos 17",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_apostolo",
+    "word": "APÓSTOLO",
+    "normalized": "APOSTOLO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Um dos doze enviados escolhidos por Jesus.",
+    "tags": [
+      "doze",
+      "jesus",
+      "enviado",
+      "discipulo"
+    ],
+    "reference": "Lucas 6",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_aquifero",
+    "word": "AQUÍFERO",
+    "normalized": "AQUIFERO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Camada subterrânea de rocha que guarda água.",
+    "tags": [
+      "agua",
+      "subsolo",
+      "reserva"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_araguaia",
+    "word": "ARAGUAIA",
+    "normalized": "ARAGUAIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Grande rio do Brasil central, que divide estados e se une ao Tocantins.",
+    "tags": [
+      "rio",
+      "brasilcentral",
+      "tocantins"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_aramaico",
+    "word": "ARAMAICO",
+    "normalized": "ARAMAICO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Língua usada por Jesus e em trechos de Esdras e Daniel.",
+    "tags": [
+      "jesus",
+      "lingua",
+      "esdras",
+      "daniel"
+    ],
+    "reference": "Daniel 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_araponga",
+    "word": "ARAPONGA",
+    "normalized": "ARAPONGA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Ave de canto metálico que lembra golpes de martelo na bigorna.",
+    "tags": [
+      "ave",
+      "canto",
+      "mataatlantica",
+      "metal"
+    ],
+    "reference": "Procnias nudicollis",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_ararauna",
+    "word": "ARARAÚNA",
+    "normalized": "ARARAUNA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Arara de peito amarelo e dorso azul.",
+    "tags": [
+      "ave",
+      "arara",
+      "azul",
+      "amarelo"
+    ],
+    "reference": "Ara ararauna",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_araticum",
+    "word": "ARATICUM",
+    "normalized": "ARATICUM",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fruto",
+    "clue": "Fruta de polpa doce e cremosa, de casca coberta de escamas.",
+    "tags": [
+      "fruta",
+      "brasil",
+      "cerrado",
+      "polpa"
+    ],
+    "reference": "Annona crassiflora",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_arcoiris",
+    "word": "ARCO-ÍRIS",
+    "normalized": "ARCOIRIS",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Arco de sete cores que aparece no céu quando a chuva e o sol se encontram.",
+    "tags": [
+      "chuva",
+      "sol",
+      "cores",
+      "ceu"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_areopago",
+    "word": "ÁREOPAGO",
+    "normalized": "AREOPAGO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Colina de Atenas onde Paulo falou aos filósofos.",
+    "tags": [
+      "paulo",
+      "atenas",
+      "filosofos",
+      "discurso"
+    ],
+    "reference": "Atos 17",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_arfaxade",
+    "word": "ARFAXADE",
+    "normalized": "ARFAXADE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Filho de Sem e ancestral de Abraão.",
+    "tags": [
+      "sem",
+      "genealogia",
+      "abraao"
+    ],
+    "reference": "Gênesis 11",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_argilito",
+    "word": "ARGILITO",
+    "normalized": "ARGILITO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Rocha sedimentar formada de argila endurecida.",
+    "tags": [
+      "rocha",
+      "argila",
+      "sedimentar"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_ariranha",
+    "word": "ARIRANHA",
+    "normalized": "ARIRANHA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Grande lontra amazônica que vive em grupos familiares.",
+    "tags": [
+      "lontra",
+      "amazonia",
+      "rio",
+      "mamifero"
+    ],
+    "reference": "Pteronura brasiliensis",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_armadura",
+    "word": "ARMADURA",
+    "normalized": "ARMADURA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Equipamento espiritual descrito por Paulo, com escudo, capacete e espada.",
+    "tags": [
+      "paulo",
+      "escudo",
+      "espada",
+      "fe"
+    ],
+    "reference": "Efésios 6",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_arqueiro",
+    "word": "ARQUEIRO",
+    "normalized": "ARQUEIRO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Soldado com arco, como os que feriram Saul no monte Gilboa.",
+    "tags": [
+      "saul",
+      "gilboa",
+      "arco",
+      "filisteus"
+    ],
+    "reference": "1 Samuel 31",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_arquelau",
+    "word": "ARQUELAU",
+    "normalized": "ARQUELAU",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Filho de Herodes que reinava na Judeia quando José voltou do Egito com Jesus.",
+    "tags": [
+      "herodes",
+      "jose",
+      "egito",
+      "judeia"
+    ],
+    "reference": "Mateus 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_arvoredo",
+    "word": "ARVOREDO",
+    "normalized": "ARVOREDO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Conjunto de árvores, bosque.",
+    "tags": [
+      "arvores",
+      "bosque",
+      "mata"
+    ],
+    "reference": "Botânica geral",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_ascensao",
+    "word": "ASCENSÃO",
+    "normalized": "ASCENSAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "acontecimento",
+    "clue": "Subida de Jesus ao céu diante dos discípulos.",
+    "tags": [
+      "jesus",
+      "ceu",
+      "discipulos",
+      "nuvem"
+    ],
+    "reference": "Atos 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_asquenaz",
+    "word": "ASQUENAZ",
+    "normalized": "ASQUENAZ",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Filho de Gômer e neto de Jafé, citado na tabela das nações.",
+    "tags": [
+      "jafe",
+      "gomer",
+      "nacoes",
+      "genealogia"
+    ],
+    "reference": "Gênesis 10",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_astarote",
+    "word": "ASTAROTE",
+    "normalized": "ASTAROTE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Deusa cananeia adorada por Israel, que também deu nome a uma cidade de Basã.",
+    "tags": [
+      "baal",
+      "idolatria",
+      "canaa",
+      "ogue"
+    ],
+    "reference": "1 Samuel 7",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_aveleira",
+    "word": "AVELEIRA",
+    "normalized": "AVELEIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Arbusto que produz avelãs.",
+    "tags": [
+      "arbusto",
+      "avela",
+      "fruta"
+    ],
+    "reference": "Corylus avellana",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_avestruz",
+    "word": "AVESTRUZ",
+    "normalized": "AVESTRUZ",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Maior ave do mundo, que não voa e corre muito rápido.",
+    "tags": [
+      "ave",
+      "africa",
+      "corrida",
+      "ovo"
+    ],
+    "reference": "Struthio camelus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_azedinha",
+    "word": "AZEDINHA",
+    "normalized": "AZEDINHA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Erva de folhas ácidas usadas em saladas e sopas.",
+    "tags": [
+      "erva",
+      "acida",
+      "folhas",
+      "salada"
+    ],
+    "reference": "Rumex acetosa",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_azeitona",
+    "word": "AZEITONA",
+    "normalized": "AZEITONA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fruto",
+    "clue": "Fruto da oliveira, de que se extrai o azeite.",
+    "tags": [
+      "fruta",
+      "oliveira",
+      "azeite",
+      "conserva"
+    ],
+    "reference": "Olea europaea",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_babacual",
+    "word": "BABAÇUAL",
+    "normalized": "BABACUAL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Mata de palmeiras de babaçu.",
+    "tags": [
+      "palmeira",
+      "babacu",
+      "maranhao"
+    ],
+    "reference": "Botânica geral",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_bacalhau",
+    "word": "BACALHAU",
+    "normalized": "BACALHAU",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Peixe do Atlântico Norte muito conservado em sal.",
+    "tags": [
+      "peixe",
+      "sal",
+      "atlantico",
+      "pesca"
+    ],
+    "reference": "Gadus morhua",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_bacupari",
+    "word": "BACUPARI",
+    "normalized": "BACUPARI",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de frutinhos amarelo-alaranjados, de sabor agridoce.",
+    "tags": [
+      "arvore",
+      "fruta",
+      "mataatlantica"
+    ],
+    "reference": "Garcinia gardneriana",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_bandeira",
+    "word": "BANDEIRA",
+    "normalized": "BANDEIRA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Estandarte que dá nome ao altar Jeová-Nissi, erguido por Moisés depois da vitória sobre Amaleque.",
+    "tags": [
+      "moises",
+      "amaleque",
+      "altar",
+      "vitoria"
+    ],
+    "reference": "Êxodo 17",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_banquete",
+    "word": "BANQUETE",
+    "normalized": "BANQUETE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "acontecimento",
+    "clue": "Festa de sete dias que o rei Assuero ofereceu em Susã.",
+    "tags": [
+      "assuero",
+      "susa",
+      "festa",
+      "rei"
+    ],
+    "reference": "Ester 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_banquisa",
+    "word": "BANQUISA",
+    "normalized": "BANQUISA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Camada de gelo marinho flutuante nas regiões polares.",
+    "tags": [
+      "gelo",
+      "polar",
+      "mar",
+      "artico"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_baraquel",
+    "word": "BARAQUEL",
+    "normalized": "BARAQUEL",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Pai de Eliú, o buzita, que falou depois dos amigos de Jó.",
+    "tags": [
+      "eliu",
+      "jo",
+      "buzita"
+    ],
+    "reference": "Jó 32",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_barbeiro",
+    "word": "BARBEIRO",
+    "normalized": "BARBEIRO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Inseto que se alimenta de sangue e transmite a doença de Chagas.",
+    "tags": [
+      "inseto",
+      "sangue",
+      "chagas",
+      "doenca"
+    ],
+    "reference": "Subfamília Triatominae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_barjesus",
+    "word": "BARJESUS",
+    "normalized": "BARJESUS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Mago judeu e falso profeta que se opôs a Paulo em Pafos.",
+    "tags": [
+      "paulo",
+      "pafos",
+      "mago",
+      "elimas"
+    ],
+    "reference": "Atos 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_barrabas",
+    "word": "BARRABÁS",
+    "normalized": "BARRABAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Prisioneiro solto no lugar de Jesus a pedido da multidão.",
+    "tags": [
+      "pilatos",
+      "jesus",
+      "prisioneiro",
+      "multidao"
+    ],
+    "reference": "Mateus 27",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_barranca",
+    "word": "BARRANCA",
+    "normalized": "BARRANCA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Margem alta e íngreme de um rio.",
+    "tags": [
+      "rio",
+      "margem",
+      "ribanceira"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_barranco",
+    "word": "BARRANCO",
+    "normalized": "BARRANCO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Escavação íngreme formada pela erosão em terreno de barro.",
+    "tags": [
+      "erosao",
+      "terreno",
+      "rio"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_barsabas",
+    "word": "BARSABÁS",
+    "normalized": "BARSABAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Sobrenome de José, um dos dois indicados para substituir Judas.",
+    "tags": [
+      "apostolo",
+      "matias",
+      "judas",
+      "doze"
+    ],
+    "reference": "Atos 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_bartimeu",
+    "word": "BARTIMEU",
+    "normalized": "BARTIMEU",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Mendigo cego de Jericó curado por Jesus.",
+    "tags": [
+      "jerico",
+      "cegueira",
+      "jesus",
+      "mendigo"
+    ],
+    "reference": "Marcos 10",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_barzilai",
+    "word": "BARZILAI",
+    "normalized": "BARZILAI",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Gileadita idoso que sustentou Davi em Maanaim.",
+    "tags": [
+      "davi",
+      "gileade",
+      "maanaim"
+    ],
+    "reference": "2 Samuel 17",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_basemate",
+    "word": "BASEMATE",
+    "normalized": "BASEMATE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Esposa de Esaú, filha de Ismael.",
+    "tags": [
+      "esau",
+      "ismael",
+      "esposa"
+    ],
+    "reference": "Gênesis 36",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_bauhinia",
+    "word": "BAUHÍNIA",
+    "normalized": "BAUHINIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de flores rosadas e folhas em forma de pata.",
+    "tags": [
+      "arvore",
+      "flores",
+      "rosa",
+      "patadevaca"
+    ],
+    "reference": "Gênero Bauhinia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_baunilha",
+    "word": "BAUNILHA",
+    "normalized": "BAUNILHA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Orquídea cujas favas fornecem um aroma muito usado em doces.",
+    "tags": [
+      "orquidea",
+      "aroma",
+      "doce",
+      "vagem"
+    ],
+    "reference": "Vanilla planifolia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_beiramar",
+    "word": "BEIRAMAR",
+    "normalized": "BEIRAMAR",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Faixa de terra à beira do mar.",
+    "tags": [
+      "mar",
+      "costa",
+      "praia"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_belsazar",
+    "word": "BELSAZAR",
+    "normalized": "BELSAZAR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Rei da Babilônia que viu uma mão escrever na parede.",
+    "tags": [
+      "babilonia",
+      "parede",
+      "daniel",
+      "banquete"
+    ],
+    "reference": "Daniel 5",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_benjamim",
+    "word": "BENJAMIM",
+    "normalized": "BENJAMIM",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Caçula de Jacó, filho de Raquel.",
+    "tags": [
+      "jaco",
+      "raquel",
+      "jose",
+      "tribo"
+    ],
+    "reference": "Gênesis 35",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_berbigao",
+    "word": "BERBIGÃO",
+    "normalized": "BERBIGAO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Molusco de concha comum em manguezais, também chamado vôngole.",
+    "tags": [
+      "molusco",
+      "mangue",
+      "concha"
+    ],
+    "reference": "Anomalocardia flexuosa",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_berenice",
+    "word": "BERENICE",
+    "normalized": "BERENICE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Irmã do rei Agripa, que o acompanhou ao ouvir a defesa de Paulo.",
+    "tags": [
+      "agripa",
+      "paulo",
+      "cesareia",
+      "rei"
+    ],
+    "reference": "Atos 25",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_bertalha",
+    "word": "BERTALHA",
+    "normalized": "BERTALHA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Hortaliça de folhas carnudas e caule trepador.",
+    "tags": [
+      "horta",
+      "folhas",
+      "trepadeira",
+      "verde"
+    ],
+    "reference": "Anredera cordifolia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_betsaida",
+    "word": "BETSAIDA",
+    "normalized": "BETSAIDA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Cidade de Pedro, André e Filipe, junto ao mar da Galileia.",
+    "tags": [
+      "pedro",
+      "andre",
+      "filipe",
+      "galileia"
+    ],
+    "reference": "João 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_bijupira",
+    "word": "BIJUPIRÁ",
+    "normalized": "BIJUPIRA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Grande peixe marinho de corpo alongado e carne apreciada.",
+    "tags": [
+      "peixe",
+      "grande",
+      "mar",
+      "pesca"
+    ],
+    "reference": "Rachycentron canadum",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_borrasca",
+    "word": "BORRASCA",
+    "normalized": "BORRASCA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Tempestade súbita de vento e chuva.",
+    "tags": [
+      "tempestade",
+      "vento",
+      "chuva"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_bosquete",
+    "word": "BOSQUETE",
+    "normalized": "BOSQUETE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Pequeno bosque de árvores.",
+    "tags": [
+      "arvores",
+      "mata",
+      "parque"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_braseiro",
+    "word": "BRASEIRO",
+    "normalized": "BRASEIRO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Recipiente de brasas onde o rei Jeoiaquim queimou o rolo de Jeremias.",
+    "tags": [
+      "jeremias",
+      "rolo",
+      "jeoiaquim",
+      "fogo"
+    ],
+    "reference": "Jeremias 36",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_brocolis",
+    "word": "BRÓCOLIS",
+    "normalized": "BROCOLIS",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Hortaliça verde de ramos com botões de flores, rica em fibras.",
+    "tags": [
+      "horta",
+      "verde",
+      "legume",
+      "fibras"
+    ],
+    "reference": "Brassica oleracea",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_bromelia",
+    "word": "BROMÉLIA",
+    "normalized": "BROMELIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Planta que acumula água no centro das folhas.",
+    "tags": [
+      "flor",
+      "agua",
+      "folhas",
+      "tropical"
+    ],
+    "reference": "Família Bromeliaceae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_caatinga",
+    "word": "CAATINGA",
+    "normalized": "CAATINGA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Bioma exclusivamente brasileiro, típico do sertão nordestino.",
+    "tags": [
+      "bioma",
+      "brasil",
+      "sertao",
+      "natureza"
+    ],
+    "reference": "Termo geral de ciências naturais",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_cabresto",
+    "word": "CABRESTO",
+    "normalized": "CABRESTO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Peça do dono que o jumento reconhece, segundo Isaías, ao contrário de Israel.",
+    "tags": [
+      "isaias",
+      "jumento",
+      "israel",
+      "dono"
+    ],
+    "reference": "Isaías 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_cachorro",
+    "word": "CACHORRO",
+    "normalized": "CACHORRO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Mamífero doméstico, fiel companheiro do ser humano.",
+    "tags": [
+      "cao",
+      "estimacao",
+      "latido",
+      "casa"
+    ],
+    "reference": "Canis lupus familiaris",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_cafeeiro",
+    "word": "CAFEEIRO",
+    "normalized": "CAFEEIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Arbusto que produz o café.",
+    "tags": [
+      "arbusto",
+      "cafe",
+      "fazenda",
+      "grao"
+    ],
+    "reference": "Coffea arabica",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_cajueiro",
+    "word": "CAJUEIRO",
+    "normalized": "CAJUEIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore que produz o caju.",
+    "tags": [
+      "arvore",
+      "caju",
+      "nordeste",
+      "fruta"
+    ],
+    "reference": "Anacardium occidentale",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_calcario",
+    "word": "CALCÁRIO",
+    "normalized": "CALCARIO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Rocha clara usada na fabricação de cimento e cal.",
+    "tags": [
+      "rocha",
+      "cimento",
+      "cal"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_calmaria",
+    "word": "CALMARIA",
+    "normalized": "CALMARIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Ausência total de vento sobre o mar.",
+    "tags": [
+      "vento",
+      "mar",
+      "calma"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_calvario",
+    "word": "CALVÁRIO",
+    "normalized": "CALVARIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Nome do lugar da crucificação de Jesus, em Lucas.",
+    "tags": [
+      "jesus",
+      "cruz",
+      "paixao",
+      "jerusalem"
+    ],
+    "reference": "Lucas 23",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_camaleao",
+    "word": "CAMALEÃO",
+    "normalized": "CAMALEAO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Réptil que muda de cor e move cada olho de forma independente.",
+    "tags": [
+      "reptil",
+      "cor",
+      "olhos",
+      "camuflagem"
+    ],
+    "reference": "Chamaeleo chamaeleon",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_cambista",
+    "word": "CAMBISTA",
+    "normalized": "CAMBISTA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Quem trocava moedas no templo, cujas mesas Jesus derrubou.",
+    "tags": [
+      "jesus",
+      "templo",
+      "mesas",
+      "moedas"
+    ],
+    "reference": "Mateus 21",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_camomila",
+    "word": "CAMOMILA",
+    "normalized": "CAMOMILA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Planta de pequenas flores brancas usada em chás calmantes.",
+    "tags": [
+      "cha",
+      "flor",
+      "calmante",
+      "erva"
+    ],
+    "reference": "Matricaria chamomilla",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_cananeia",
+    "word": "CANANEIA",
+    "normalized": "CANANEIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Mulher que pediu a Jesus a cura da filha e mostrou grande fé.",
+    "tags": [
+      "jesus",
+      "fe",
+      "filha",
+      "milagre"
+    ],
+    "reference": "Mateus 15",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_cananeus",
+    "word": "CANANEUS",
+    "normalized": "CANANEUS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Povos que habitavam a terra de Canaã antes de Israel.",
+    "tags": [
+      "canaa",
+      "povo",
+      "terra",
+      "israel"
+    ],
+    "reference": "Gênesis 15",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_canavial",
+    "word": "CANAVIAL",
+    "normalized": "CANAVIAL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Plantação de cana-de-açúcar.",
+    "tags": [
+      "cana",
+      "lavoura",
+      "acucar",
+      "campo"
+    ],
+    "reference": "Botânica geral",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_capacete",
+    "word": "CAPACETE",
+    "normalized": "CAPACETE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Peça da armadura de Deus que representa a salvação.",
+    "tags": [
+      "armadura",
+      "salvacao",
+      "paulo",
+      "efesios"
+    ],
+    "reference": "Efésios 6",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_capinzal",
+    "word": "CAPINZAL",
+    "normalized": "CAPINZAL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Terreno coberto de capim.",
+    "tags": [
+      "capim",
+      "campo",
+      "vegetacao"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_capivara",
+    "word": "CAPIVARA",
+    "normalized": "CAPIVARA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Maior roedor do mundo, vive perto de rios e lagos.",
+    "tags": [
+      "roedor",
+      "rio",
+      "pantanal",
+      "brasil"
+    ],
+    "reference": "Hydrochoerus hydrochaeris",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_capoeira",
+    "word": "CAPOEIRA",
+    "normalized": "CAPOEIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Mata que cresce onde a vegetação original foi derrubada.",
+    "tags": [
+      "mata",
+      "vegetacao",
+      "regeneracao"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_caramujo",
+    "word": "CARAMUJO",
+    "normalized": "CARAMUJO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Molusco de concha que vive em terra ou na água.",
+    "tags": [
+      "molusco",
+      "concha",
+      "lento"
+    ],
+    "reference": "Classe Gastropoda",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_caramuru",
+    "word": "CARAMURU",
+    "normalized": "CARAMURU",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Nome popular de uma moreia, peixe que vive em tocas de recifes.",
+    "tags": [
+      "peixe",
+      "moreia",
+      "recife"
+    ],
+    "reference": "Família Muraenidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_caridade",
+    "word": "CARIDADE",
+    "normalized": "CARIDADE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Palavra que a versão ARC usa para o amor, a maior das três virtudes.",
+    "tags": [
+      "paulo",
+      "amor",
+      "fe",
+      "esperanca"
+    ],
+    "reference": "1 Coríntios 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_carnauba",
+    "word": "CARNAÚBA",
+    "normalized": "CARNAUBA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Palmeira nordestina de cujas folhas se extrai uma cera valiosa.",
+    "tags": [
+      "palmeira",
+      "nordeste",
+      "cera",
+      "brasil"
+    ],
+    "reference": "Copernicia prunifera",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_carneiro",
+    "word": "CARNEIRO",
+    "normalized": "CARNEIRO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Macho da ovelha, de grandes chifres espiralados.",
+    "tags": [
+      "ovelha",
+      "chifres",
+      "rebanho",
+      "fazenda"
+    ],
+    "reference": "Ovis aries",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_carqueja",
+    "word": "CARQUEJA",
+    "normalized": "CARQUEJA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Erva amarga usada em chás para o estômago e o fígado.",
+    "tags": [
+      "erva",
+      "cha",
+      "amargo",
+      "medicinal"
+    ],
+    "reference": "Baccharis trimera",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_caruncho",
+    "word": "CARUNCHO",
+    "normalized": "CARUNCHO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Pequeno besouro que estraga grãos armazenados.",
+    "tags": [
+      "besouro",
+      "graos",
+      "inseto",
+      "praga"
+    ],
+    "reference": "Família Bruchidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_carvalho",
+    "word": "CARVALHO",
+    "normalized": "CARVALHO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore robusta de madeira dura, que produz bolotas.",
+    "tags": [
+      "arvore",
+      "madeira",
+      "bolotas",
+      "robusta"
+    ],
+    "reference": "Gênero Quercus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_cascalho",
+    "word": "CASCALHO",
+    "normalized": "CASCALHO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Mistura de pedras pequenas e arredondadas, comum em leitos de rio.",
+    "tags": [
+      "pedras",
+      "rio",
+      "areia"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_cascavel",
+    "word": "CASCAVEL",
+    "normalized": "CASCAVEL",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Cobra de guizo na ponta da cauda.",
+    "tags": [
+      "cobra",
+      "guizo",
+      "veneno",
+      "serpente"
+    ],
+    "reference": "Gênero Crotalus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_castanha",
+    "word": "CASTANHA",
+    "normalized": "CASTANHA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fruto",
+    "clue": "Semente comestível de casca dura, extraída de árvore amazônica.",
+    "tags": [
+      "semente",
+      "para",
+      "casca",
+      "amazonia"
+    ],
+    "reference": "Bertholletia excelsa",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_castical",
+    "word": "CASTIÇAL",
+    "normalized": "CASTICAL",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Peça de ouro de sete braços que iluminava o tabernáculo.",
+    "tags": [
+      "tabernaculo",
+      "luz",
+      "ouro",
+      "lampada"
+    ],
+    "reference": "Êxodo 25",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_cegueira",
+    "word": "CEGUEIRA",
+    "normalized": "CEGUEIRA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Condição de Saulo depois do encontro com Cristo no caminho de Damasco.",
+    "tags": [
+      "saulo",
+      "damasco",
+      "paulo",
+      "conversao"
+    ],
+    "reference": "Atos 9",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_ceifeiro",
+    "word": "CEIFEIRO",
+    "normalized": "CEIFEIRO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Trabalhador da colheita, de que Jesus disse serem poucos.",
+    "tags": [
+      "jesus",
+      "colheita",
+      "seara",
+      "missao"
+    ],
+    "reference": "Mateus 9",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_cencreia",
+    "word": "CENCREIA",
+    "normalized": "CENCREIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Porto de Corinto onde Paulo raspou a cabeça por um voto.",
+    "tags": [
+      "paulo",
+      "corinto",
+      "porto",
+      "febe"
+    ],
+    "reference": "Atos 18",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_cerracao",
+    "word": "CERRAÇÃO",
+    "normalized": "CERRACAO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Nevoeiro muito denso que quase impede de enxergar.",
+    "tags": [
+      "nevoeiro",
+      "neblina",
+      "visibilidade"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_cerradao",
+    "word": "CERRADÃO",
+    "normalized": "CERRADAO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Formação florestal do cerrado, de árvores mais altas e fechadas.",
+    "tags": [
+      "cerrado",
+      "floresta",
+      "arvores"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_cesareia",
+    "word": "CESAREIA",
+    "normalized": "CESAREIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Cidade romana do Mediterrâneo onde viveu o centurião Cornélio.",
+    "tags": [
+      "cornelio",
+      "pedro",
+      "paulo",
+      "porto"
+    ],
+    "reference": "Atos 10",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_chapadao",
+    "word": "CHAPADÃO",
+    "normalized": "CHAPADAO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Grande planalto de topo plano, típico do Brasil central.",
+    "tags": [
+      "planalto",
+      "brasil",
+      "relevo"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_charneca",
+    "word": "CHARNECA",
+    "normalized": "CHARNECA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Terreno árido de vegetação rala.",
+    "tags": [
+      "arido",
+      "vegetacao",
+      "seca"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_chicoria",
+    "word": "CHICÓRIA",
+    "normalized": "CHICORIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Hortaliça de folhas amargas, parente da escarola.",
+    "tags": [
+      "horta",
+      "folhas",
+      "amargo"
+    ],
+    "reference": "Cichorium intybus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_chuvisco",
+    "word": "CHUVISCO",
+    "normalized": "CHUVISCO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Chuva fina e leve, de gotas miúdas.",
+    "tags": [
+      "chuva",
+      "garoa",
+      "fina"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_cidreira",
+    "word": "CIDREIRA",
+    "normalized": "CIDREIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Planta de cheiro cítrico muito usada em chás caseiros para acalmar e ajudar a dormir.",
+    "tags": [
+      "erva",
+      "cha",
+      "calmante",
+      "cheiro"
+    ],
+    "reference": "Lippia alba",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_cinamomo",
+    "word": "CINAMOMO",
+    "normalized": "CINAMOMO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de flores lilases e frutos amarelos, comum em ruas e quintais.",
+    "tags": [
+      "arvore",
+      "flores",
+      "lilas",
+      "quintal"
+    ],
+    "reference": "Melia azedarach",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_cipreste",
+    "word": "CIPRESTE",
+    "normalized": "CIPRESTE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore alta e esguia, de copa em forma de cone.",
+    "tags": [
+      "arvore",
+      "cone",
+      "alta",
+      "jardim"
+    ],
+    "reference": "Gênero Cupressus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_cisterna",
+    "word": "CISTERNA",
+    "normalized": "CISTERNA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Reservatório de água em que Jeremias foi lançado.",
+    "tags": [
+      "jeremias",
+      "prisao",
+      "lama",
+      "profeta"
+    ],
+    "reference": "Jeremias 38",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_clemente",
+    "word": "CLEMENTE",
+    "normalized": "CLEMENTE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Colaborador de Paulo cujo nome está no livro da vida.",
+    "tags": [
+      "paulo",
+      "filipos",
+      "livrodavida"
+    ],
+    "reference": "Filipenses 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_codorniz",
+    "word": "CODORNIZ",
+    "normalized": "CODORNIZ",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "animal",
+    "clue": "Ave que Deus enviou ao acampamento de Israel no deserto para servir de alimento.",
+    "tags": [
+      "deserto",
+      "mana",
+      "alimento",
+      "israel"
+    ],
+    "reference": "Êxodo 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_cogumelo",
+    "word": "COGUMELO",
+    "normalized": "COGUMELO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Organismo de chapéu e haste que cresce em locais úmidos, nem planta nem animal.",
+    "tags": [
+      "fungo",
+      "umido",
+      "chapeu",
+      "floresta"
+    ],
+    "reference": "Reino Fungi",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_colheita",
+    "word": "COLHEITA",
+    "normalized": "COLHEITA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "acontecimento",
+    "clue": "Tempo em que Jesus disse ser grande e poucos os operários.",
+    "tags": [
+      "jesus",
+      "operarios",
+      "seara",
+      "missao"
+    ],
+    "reference": "Mateus 9",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_colossos",
+    "word": "COLOSSOS",
+    "normalized": "COLOSSOS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Cidade da Frígia a cuja igreja Paulo escreveu uma carta.",
+    "tags": [
+      "paulo",
+      "carta",
+      "frigia",
+      "igreja"
+    ],
+    "reference": "Colossenses 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_comunhao",
+    "word": "COMUNHÃO",
+    "normalized": "COMUNHAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "União dos primeiros cristãos, citada junto ao partir do pão.",
+    "tags": [
+      "igrejaprimitiva",
+      "pao",
+      "jerusalem"
+    ],
+    "reference": "Atos 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_conselho",
+    "word": "CONSELHO",
+    "normalized": "CONSELHO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Orientação dos ímpios que o bem-aventurado do primeiro salmo não segue.",
+    "tags": [
+      "salmo",
+      "impios",
+      "caminho"
+    ],
+    "reference": "Salmos 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_contenda",
+    "word": "CONTENDA",
+    "normalized": "CONTENDA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Briga que Provérbios compara ao rompimento de uma represa de águas.",
+    "tags": [
+      "proverbios",
+      "briga",
+      "agua"
+    ],
+    "reference": "Provérbios 17",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_coqueiro",
+    "word": "COQUEIRO",
+    "normalized": "COQUEIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Palmeira litorânea que produz cocos.",
+    "tags": [
+      "palmeira",
+      "praia",
+      "coco",
+      "litoral"
+    ],
+    "reference": "Cocos nucifera",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_cordeiro",
+    "word": "CORDEIRO",
+    "normalized": "CORDEIRO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Animal oferecido em sacrifício e título dado a Jesus por João Batista.",
+    "tags": [
+      "jesus",
+      "sacrificio",
+      "pascoa",
+      "joaobatista"
+    ],
+    "reference": "João 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_corindon",
+    "word": "CORÍNDON",
+    "normalized": "CORINDON",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Mineral muito duro, de que são variedades o rubi e a safira.",
+    "tags": [
+      "mineral",
+      "rubi",
+      "safira",
+      "dureza"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_cormorao",
+    "word": "CORMORÃO",
+    "normalized": "CORMORAO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Ave marinha mergulhadora de plumagem escura.",
+    "tags": [
+      "ave",
+      "mar",
+      "mergulho",
+      "pesca"
+    ],
+    "reference": "Família Phalacrocoracidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_cornelio",
+    "word": "CORNÉLIO",
+    "normalized": "CORNELIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Centurião romano de Cesareia, primeiro gentio a ouvir Pedro.",
+    "tags": [
+      "pedro",
+      "cesareia",
+      "centuriao",
+      "conversao"
+    ],
+    "reference": "Atos 10",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_correcao",
+    "word": "CORREÇÃO",
+    "normalized": "CORRECAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Disciplina do Senhor que Provérbios manda não desprezar.",
+    "tags": [
+      "proverbios",
+      "disciplina",
+      "pai",
+      "filho"
+    ],
+    "reference": "Provérbios 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_corrente",
+    "word": "CORRENTE",
+    "normalized": "CORRENTE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Movimento contínuo de água ou ar numa direção.",
+    "tags": [
+      "agua",
+      "mar",
+      "fluxo"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_craveiro",
+    "word": "CRAVEIRO",
+    "normalized": "CRAVEIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de cujos botões florais se obtém o cravo-da-índia.",
+    "tags": [
+      "arvore",
+      "especiaria",
+      "tempero"
+    ],
+    "reference": "Syzygium aromaticum",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_criatura",
+    "word": "CRIATURA",
+    "normalized": "CRIATURA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Ser criado que, segundo Paulo, aguarda a revelação dos filhos de Deus.",
+    "tags": [
+      "paulo",
+      "romanos",
+      "criacao",
+      "esperanca"
+    ],
+    "reference": "Romanos 8",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_curtidor",
+    "word": "CURTIDOR",
+    "normalized": "CURTIDOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Ofício de Simão, em cuja casa em Jope Pedro se hospedou.",
+    "tags": [
+      "simao",
+      "pedro",
+      "jope",
+      "visao"
+    ],
+    "reference": "Atos 9",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_dalmacia",
+    "word": "DALMÁCIA",
+    "normalized": "DALMACIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Região para onde Tito foi enviado, segundo a segunda carta a Timóteo.",
+    "tags": [
+      "tito",
+      "paulo",
+      "timoteo",
+      "viagem"
+    ],
+    "reference": "2 Timóteo 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_delfinio",
+    "word": "DELFÍNIO",
+    "normalized": "DELFINIO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Planta de flores azuis ou roxas em espigas altas.",
+    "tags": [
+      "flor",
+      "azul",
+      "espigas",
+      "jardim"
+    ],
+    "reference": "Gênero Delphinium",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_demetrio",
+    "word": "DEMÉTRIO",
+    "normalized": "DEMETRIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Ourives de Éfeso que provocou um tumulto contra Paulo.",
+    "tags": [
+      "paulo",
+      "efeso",
+      "diana",
+      "ourives"
+    ],
+    "reference": "Atos 19",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_diamante",
+    "word": "DIAMANTE",
+    "normalized": "DIAMANTE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Pedra preciosa de grande dureza, feita de carbono.",
+    "tags": [
+      "pedra",
+      "preciosa",
+      "dureza",
+      "joia"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_dionisio",
+    "word": "DIONÍSIO",
+    "normalized": "DIONISIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Membro do Areópago que creu na pregação de Paulo em Atenas.",
+    "tags": [
+      "paulo",
+      "atenas",
+      "areopago",
+      "conversao"
+    ],
+    "reference": "Atos 17",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_dolomita",
+    "word": "DOLOMITA",
+    "normalized": "DOLOMITA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Rocha parecida com o calcário, rica em magnésio.",
+    "tags": [
+      "rocha",
+      "calcario",
+      "magnesio"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_doutrina",
+    "word": "DOUTRINA",
+    "normalized": "DOUTRINA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Ensino que Paulo mandou Timóteo guardar com cuidado.",
+    "tags": [
+      "paulo",
+      "timoteo",
+      "ensino",
+      "igreja"
+    ],
+    "reference": "1 Timóteo 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_ebenezer",
+    "word": "EBENEZER",
+    "normalized": "EBENEZER",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Pedra erguida por Samuel como memorial do socorro de Deus.",
+    "tags": [
+      "samuel",
+      "pedra",
+      "memorial",
+      "filisteus"
+    ],
+    "reference": "1 Samuel 7",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_edificio",
+    "word": "EDIFÍCIO",
+    "normalized": "EDIFICIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Imagem de Paulo para a nova habitação celestial, não feita por mãos humanas.",
+    "tags": [
+      "paulo",
+      "corintios",
+      "ceu",
+      "tenda"
+    ],
+    "reference": "2 Coríntios 5",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_elcosita",
+    "word": "ELCOSITA",
+    "normalized": "ELCOSITA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Natural de Elcos, como o profeta Naum.",
+    "tags": [
+      "naum",
+      "profeta",
+      "elcos"
+    ],
+    "reference": "Naum 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_elefante",
+    "word": "ELEFANTE",
+    "normalized": "ELEFANTE",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Maior animal terrestre, de tromba e presas de marfim.",
+    "tags": [
+      "africa",
+      "tromba",
+      "marfim",
+      "savana"
+    ],
+    "reference": "Loxodonta africana",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_eliaquim",
+    "word": "ELIAQUIM",
+    "normalized": "ELIAQUIM",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Mordomo do rei Ezequias, enviado a negociar com o Rabsaqué.",
+    "tags": [
+      "ezequias",
+      "mordomo",
+      "assiria"
+    ],
+    "reference": "2 Reis 18",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_eliasafe",
+    "word": "ELIASAFE",
+    "normalized": "ELIASAFE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Chefe da tribo de Gade no recenseamento do deserto.",
+    "tags": [
+      "gade",
+      "tribo",
+      "deserto",
+      "recenseamento"
+    ],
+    "reference": "Números 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_eliasibe",
+    "word": "ELIASIBE",
+    "normalized": "ELIASIBE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Sumo sacerdote que reconstruiu a Porta das Ovelhas no tempo de Neemias.",
+    "tags": [
+      "neemias",
+      "muros",
+      "sacerdote",
+      "porta"
+    ],
+    "reference": "Neemias 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_enaquins",
+    "word": "ENAQUINS",
+    "normalized": "ENAQUINS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Povo de gigantes que assustou os espias enviados por Moisés.",
+    "tags": [
+      "espias",
+      "gigantes",
+      "canaa",
+      "moises"
+    ],
+    "reference": "Números 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_enchente",
+    "word": "ENCHENTE",
+    "normalized": "ENCHENTE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Elevação do nível de um rio, que alaga as áreas próximas.",
+    "tags": [
+      "rio",
+      "chuva",
+      "inundacao"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_epicureu",
+    "word": "EPICUREU",
+    "normalized": "EPICUREU",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Seguidor de uma escola filosófica que debateu com Paulo em Atenas.",
+    "tags": [
+      "paulo",
+      "atenas",
+      "filosofia",
+      "areopago"
+    ],
+    "reference": "Atos 17",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_ervadoce",
+    "word": "ERVA-DOCE",
+    "normalized": "ERVADOCE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Erva de sementes aromáticas e sabor suave, usada em chás e doces.",
+    "tags": [
+      "erva",
+      "aroma",
+      "cha",
+      "doce"
+    ],
+    "reference": "Família Apiaceae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_ervamate",
+    "word": "ERVA-MATE",
+    "normalized": "ERVAMATE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Árvore de cujas folhas se faz o chimarrão e o tereré.",
+    "tags": [
+      "chimarrao",
+      "sul",
+      "folhas"
+    ],
+    "reference": "Ilex paraguariensis",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_escarola",
+    "word": "ESCAROLA",
+    "normalized": "ESCAROLA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Hortaliça de folhas crespas e levemente amargas.",
+    "tags": [
+      "horta",
+      "folhas",
+      "salada",
+      "amargo"
+    ],
+    "reference": "Cichorium endivia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_escrivao",
+    "word": "ESCRIVÃO",
+    "normalized": "ESCRIVAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Cargo de Safã, que leu a Lei ao rei Josias.",
+    "tags": [
+      "safa",
+      "josias",
+      "lei",
+      "rei"
+    ],
+    "reference": "2 Reis 22",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_espirito",
+    "word": "ESPÍRITO",
+    "normalized": "ESPIRITO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Presença de Deus que pairava sobre as águas na criação.",
+    "tags": [
+      "criacao",
+      "deus",
+      "aguas",
+      "pentecostes"
+    ],
+    "reference": "Gênesis 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_estaquis",
+    "word": "ESTÁQUIS",
+    "normalized": "ESTAQUIS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Amado de Paulo, saudado em Romanos.",
+    "tags": [
+      "paulo",
+      "romanos",
+      "amigo"
+    ],
+    "reference": "Romanos 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_estiagem",
+    "word": "ESTIAGEM",
+    "normalized": "ESTIAGEM",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Período de seca em que cai pouca ou nenhuma chuva.",
+    "tags": [
+      "seca",
+      "chuva",
+      "clima"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_estragao",
+    "word": "ESTRAGÃO",
+    "normalized": "ESTRAGAO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Erva aromática de sabor anisado, usada na culinária.",
+    "tags": [
+      "erva",
+      "tempero",
+      "aroma",
+      "anis"
+    ],
+    "reference": "Artemisia dracunculus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_estreito",
+    "word": "ESTREITO",
+    "normalized": "ESTREITO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Faixa estreita de mar entre duas terras.",
+    "tags": [
+      "mar",
+      "passagem",
+      "terra"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_estuario",
+    "word": "ESTUÁRIO",
+    "normalized": "ESTUARIO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Foz larga de um rio, onde a água doce se mistura à do mar.",
+    "tags": [
+      "rio",
+      "mar",
+      "foz",
+      "agua"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_eufrates",
+    "word": "EUFRATES",
+    "normalized": "EUFRATES",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Um dos rios do Éden e limite da terra prometida a Abraão.",
+    "tags": [
+      "eden",
+      "abraao",
+      "promessa",
+      "rio"
+    ],
+    "reference": "Gênesis 15",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_expiacao",
+    "word": "EXPIAÇÃO",
+    "normalized": "EXPIACAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Reconciliação com Deus mediante sacrifício, celebrada num dia santo do ano.",
+    "tags": [
+      "sacrificio",
+      "sumosacerdote",
+      "pecado",
+      "reconciliacao"
+    ],
+    "reference": "Levítico 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_ezequias",
+    "word": "EZEQUIAS",
+    "normalized": "EZEQUIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Rei de Judá que orou e recebeu mais quinze anos de vida.",
+    "tags": [
+      "rei",
+      "juda",
+      "oracao",
+      "isaias"
+    ],
+    "reference": "2 Reis 20",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_ezequiel",
+    "word": "EZEQUIEL",
+    "normalized": "EZEQUIEL",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Profeta do vale de ossos secos.",
+    "tags": [
+      "profeta",
+      "ossos",
+      "visao",
+      "exilio"
+    ],
+    "reference": "Ezequiel 37",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_facheiro",
+    "word": "FACHEIRO",
+    "normalized": "FACHEIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Cacto alto do sertão, de caule em colunas.",
+    "tags": [
+      "cacto",
+      "sertao",
+      "caatinga",
+      "coluna"
+    ],
+    "reference": "Pilosocereus pachycladus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_ferezeus",
+    "word": "FEREZEUS",
+    "normalized": "FEREZEUS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Um dos povos que habitavam Canaã antes de Israel.",
+    "tags": [
+      "canaa",
+      "povo",
+      "israel"
+    ],
+    "reference": "Gênesis 15",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_fermento",
+    "word": "FERMENTO",
+    "normalized": "FERMENTO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Elemento que leveda toda a massa, imagem que Jesus usou para o reino.",
+    "tags": [
+      "jesus",
+      "reino",
+      "massa",
+      "parabola"
+    ],
+    "reference": "Mateus 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_ferreiro",
+    "word": "FERREIRO",
+    "normalized": "FERREIRO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Artesão que não havia em Israel no tempo da opressão filisteia.",
+    "tags": [
+      "filisteus",
+      "israel",
+      "armas",
+      "saul"
+    ],
+    "reference": "1 Samuel 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_ferrugem",
+    "word": "FERRUGEM",
+    "normalized": "FERRUGEM",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "O que, com a traça, destrói os tesouros da terra, segundo Jesus.",
+    "tags": [
+      "jesus",
+      "tesouro",
+      "traca",
+      "sermao"
+    ],
+    "reference": "Mateus 6",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_figueira",
+    "word": "FIGUEIRA",
+    "normalized": "FIGUEIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de folhas largas que produz figos.",
+    "tags": [
+      "arvore",
+      "figo",
+      "folhas",
+      "fruta"
+    ],
+    "reference": "Ficus carica",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_filisteu",
+    "word": "FILISTEU",
+    "normalized": "FILISTEU",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Habitante de uma das cinco cidades costeiras, povo do gigante Golias.",
+    "tags": [
+      "golias",
+      "gaza",
+      "israel",
+      "inimigo"
+    ],
+    "reference": "1 Samuel 17",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_filologo",
+    "word": "FILÓLOGO",
+    "normalized": "FILOLOGO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Cristão de Roma saudado por Paulo, citado com Júlia.",
+    "tags": [
+      "paulo",
+      "romanos",
+      "julia"
+    ],
+    "reference": "Romanos 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_filosofo",
+    "word": "FILÓSOFO",
+    "normalized": "FILOSOFO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Pensador como os epicureus e estoicos que debateram com Paulo em Atenas.",
+    "tags": [
+      "paulo",
+      "atenas",
+      "epicureus",
+      "estoicos"
+    ],
+    "reference": "Atos 17",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_flamingo",
+    "word": "FLAMINGO",
+    "normalized": "FLAMINGO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Ave de pernas finas e plumagem rosada que descansa numa perna só.",
+    "tags": [
+      "ave",
+      "rosa",
+      "lago",
+      "pernas"
+    ],
+    "reference": "Phoenicopterus roseus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_flegonte",
+    "word": "FLEGONTE",
+    "normalized": "FLEGONTE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Segundo nome da lista saudada por Paulo em Romanos 16:14, depois de Asíncrito.",
+    "tags": [
+      "paulo",
+      "romanos",
+      "saudacao"
+    ],
+    "reference": "Romanos 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_floracao",
+    "word": "FLORAÇÃO",
+    "normalized": "FLORACAO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Período em que as plantas se cobrem de flores.",
+    "tags": [
+      "flores",
+      "primavera",
+      "planta"
+    ],
+    "reference": "Botânica geral",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_floresta",
+    "word": "FLORESTA",
+    "normalized": "FLORESTA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Grande área coberta de árvores.",
+    "tags": [
+      "arvores",
+      "mata",
+      "natureza",
+      "selva"
+    ],
+    "reference": "Termo geral de ciências naturais",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_fluorita",
+    "word": "FLUORITA",
+    "normalized": "FLUORITA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Mineral de cores variadas que brilha sob luz ultravioleta.",
+    "tags": [
+      "mineral",
+      "cores",
+      "brilho"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_fogueira",
+    "word": "FOGUEIRA",
+    "normalized": "FOGUEIRA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Fogo junto ao qual Pedro se aqueceu na noite da negação.",
+    "tags": [
+      "pedro",
+      "negacao",
+      "noite",
+      "fogo"
+    ],
+    "reference": "João 18",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_folhagem",
+    "word": "FOLHAGEM",
+    "normalized": "FOLHAGEM",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Conjunto das folhas de uma planta.",
+    "tags": [
+      "folhas",
+      "verde",
+      "planta",
+      "arvore"
+    ],
+    "reference": "Botânica geral",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_fornalha",
+    "word": "FORNALHA",
+    "normalized": "FORNALHA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Forno ardente onde três jovens foram lançados por não adorar a estátua.",
+    "tags": [
+      "daniel",
+      "sadraque",
+      "mesaque",
+      "estatua"
+    ],
+    "reference": "Daniel 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_fraqueza",
+    "word": "FRAQUEZA",
+    "normalized": "FRAQUEZA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Condição em que, segundo Paulo, o poder de Cristo se aperfeiçoa.",
+    "tags": [
+      "paulo",
+      "cristo",
+      "poder",
+      "graca"
+    ],
+    "reference": "2 Coríntios 12",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_fruteira",
+    "word": "FRUTEIRA",
+    "normalized": "FRUTEIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore que dá frutos comestíveis.",
+    "tags": [
+      "arvore",
+      "frutos",
+      "pomar"
+    ],
+    "reference": "Botânica geral",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_fugitivo",
+    "word": "FUGITIVO",
+    "normalized": "FUGITIVO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "O que Caim se tornou na terra, depois de matar Abel.",
+    "tags": [
+      "caim",
+      "abel",
+      "terra",
+      "maldicao"
+    ],
+    "reference": "Gênesis 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_fundeiro",
+    "word": "FUNDEIRO",
+    "normalized": "FUNDEIRO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Soldado benjamita que acertava a pedra num fio de cabelo.",
+    "tags": [
+      "benjamim",
+      "funda",
+      "pedra",
+      "guerra"
+    ],
+    "reference": "Juízes 20",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_gadareno",
+    "word": "GADARENO",
+    "normalized": "GADARENO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Natural da região do outro lado do lago onde Jesus libertou um endemoninhado.",
+    "tags": [
+      "jesus",
+      "demonio",
+      "porcos",
+      "lago"
+    ],
+    "reference": "Mateus 8",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_galileia",
+    "word": "GALILEIA",
+    "normalized": "GALILEIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Região do norte de Israel onde Jesus passou boa parte do ministério.",
+    "tags": [
+      "jesus",
+      "mar",
+      "nazare",
+      "pescadores"
+    ],
+    "reference": "Mateus 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_gamaliel",
+    "word": "GAMALIEL",
+    "normalized": "GAMALIEL",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Fariseu respeitado, mestre de Paulo.",
+    "tags": [
+      "paulo",
+      "fariseu",
+      "mestre",
+      "sinedrio"
+    ],
+    "reference": "Atos 5",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_garanhao",
+    "word": "GARANHÃO",
+    "normalized": "GARANHAO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Cavalo macho usado para reprodução.",
+    "tags": [
+      "cavalo",
+      "macho",
+      "fazenda"
+    ],
+    "reference": "Equus caballus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_gardenia",
+    "word": "GARDÊNIA",
+    "normalized": "GARDENIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Flor branca de perfume intenso.",
+    "tags": [
+      "flor",
+      "branco",
+      "perfume",
+      "jardim"
+    ],
+    "reference": "Gardenia jasminoides",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_garganta",
+    "word": "GARGANTA",
+    "normalized": "GARGANTA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Passagem estreita entre montanhas.",
+    "tags": [
+      "montanha",
+      "passagem",
+      "vale"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_gedalias",
+    "word": "GEDALIAS",
+    "normalized": "GEDALIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Governador de Judá nomeado pelos babilônios, assassinado por Ismael.",
+    "tags": [
+      "juda",
+      "babilonia",
+      "governador"
+    ],
+    "reference": "2 Reis 25",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_genciana",
+    "word": "GENCIANA",
+    "normalized": "GENCIANA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Planta de flores azuis das montanhas, de raiz amarga.",
+    "tags": [
+      "flor",
+      "azul",
+      "montanha",
+      "raiz"
+    ],
+    "reference": "Gênero Gentiana",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_genesare",
+    "word": "GENESARÉ",
+    "normalized": "GENESARE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Nome do lago da Galileia onde Jesus ensinou do barco de Pedro.",
+    "tags": [
+      "jesus",
+      "pedro",
+      "pescadores",
+      "galileia"
+    ],
+    "reference": "Lucas 5",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_gengibre",
+    "word": "GENGIBRE",
+    "normalized": "GENGIBRE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Raiz picante e aromática, usada como tempero e em chás.",
+    "tags": [
+      "raiz",
+      "tempero",
+      "picante",
+      "cha"
+    ],
+    "reference": "Zingiber officinale",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_geraseno",
+    "word": "GERASENO",
+    "normalized": "GERASENO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Natural da região onde Jesus libertou um homem possuído por uma legião de demônios.",
+    "tags": [
+      "jesus",
+      "demonios",
+      "porcos",
+      "regiao"
+    ],
+    "reference": "Marcos 5",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_gergelim",
+    "word": "GERGELIM",
+    "normalized": "GERGELIM",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Planta de cujas sementes se extrai óleo e se faz pasta.",
+    "tags": [
+      "sementes",
+      "oleo",
+      "pasta"
+    ],
+    "reference": "Sesamum indicum",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_girassol",
+    "word": "GIRASSOL",
+    "normalized": "GIRASSOL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Flor amarela e grande, de cujas sementes se extrai óleo.",
+    "tags": [
+      "flor",
+      "amarelo",
+      "sementes",
+      "campo"
+    ],
+    "reference": "Helianthus annuus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_gladiolo",
+    "word": "GLADÍOLO",
+    "normalized": "GLADIOLO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Flor em haste alta, com várias flores em espiga.",
+    "tags": [
+      "flor",
+      "haste",
+      "espiga",
+      "jardim"
+    ],
+    "reference": "Gênero Gladiolus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_golfinho",
+    "word": "GOLFINHO",
+    "normalized": "GOLFINHO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Mamífero marinho inteligente que se comunica com cliques e assobios.",
+    "tags": [
+      "mar",
+      "oceano",
+      "mamifero",
+      "inteligente"
+    ],
+    "reference": "Tursiops truncatus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_graminea",
+    "word": "GRAMÍNEA",
+    "normalized": "GRAMINEA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Planta da família do capim, como o trigo e o milho.",
+    "tags": [
+      "capim",
+      "cereal",
+      "familia",
+      "campo"
+    ],
+    "reference": "Família Poaceae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_grandeza",
+    "word": "GRANDEZA",
+    "normalized": "GRANDEZA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Atributo de Deus louvado por Davi, junto com o poder, a glória e a majestade.",
+    "tags": [
+      "davi",
+      "louvor",
+      "deus",
+      "poder"
+    ],
+    "reference": "1 Crônicas 29",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_graviola",
+    "word": "GRAVIOLA",
+    "normalized": "GRAVIOLA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fruto",
+    "clue": "Fruta de casca verde espinhosa e polpa branca, doce e ácida.",
+    "tags": [
+      "fruta",
+      "tropical",
+      "polpa"
+    ],
+    "reference": "Annona muricata",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_groselha",
+    "word": "GROSELHA",
+    "normalized": "GROSELHA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fruto",
+    "clue": "Pequena fruta vermelha e ácida, que cresce em cachos.",
+    "tags": [
+      "fruta",
+      "vermelho",
+      "cacho",
+      "acida"
+    ],
+    "reference": "Ribes rubrum",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_guaxinim",
+    "word": "GUAXINIM",
+    "normalized": "GUAXINIM",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Mamífero de olhos mascarados que costuma molhar o alimento antes de comer.",
+    "tags": [
+      "mamifero",
+      "mascara",
+      "agua"
+    ],
+    "reference": "Procyon lotor",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_guepardo",
+    "word": "GUEPARDO",
+    "normalized": "GUEPARDO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Felino mais veloz em terra firme.",
+    "tags": [
+      "felino",
+      "velocidade",
+      "savana",
+      "africa"
+    ],
+    "reference": "Acinonyx jubatus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_hananias",
+    "word": "HANANIAS",
+    "normalized": "HANANIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Um dos jovens judeus levados à Babilônia, chamado também Sadraque.",
+    "tags": [
+      "daniel",
+      "sadraque",
+      "babilonia"
+    ],
+    "reference": "Daniel 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_hazerote",
+    "word": "HAZEROTE",
+    "normalized": "HAZEROTE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Lugar do deserto onde Miriã e Arão falaram contra Moisés.",
+    "tags": [
+      "miria",
+      "arao",
+      "moises",
+      "deserto"
+    ],
+    "reference": "Números 12",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_hebraico",
+    "word": "HEBRAICO",
+    "normalized": "HEBRAICO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Língua em que foi escrita a maior parte do Antigo Testamento.",
+    "tags": [
+      "lingua",
+      "antigotestamento",
+      "escrituras"
+    ],
+    "reference": "João 19",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_hematita",
+    "word": "HEMATITA",
+    "normalized": "HEMATITA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Mineral escuro de ferro, de pó vermelho.",
+    "tags": [
+      "mineral",
+      "ferro",
+      "vermelho"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_herdeiro",
+    "word": "HERDEIRO",
+    "normalized": "HERDEIRO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Filho que, por meio de Cristo, recebe a herança de Deus, segundo Paulo.",
+    "tags": [
+      "paulo",
+      "filho",
+      "heranca",
+      "galatas"
+    ],
+    "reference": "Gálatas 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_herodiao",
+    "word": "HERODIÃO",
+    "normalized": "HERODIAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Parente de Paulo, saudado na lista de Romanos 16.",
+    "tags": [
+      "paulo",
+      "romanos",
+      "saudacao",
+      "parente"
+    ],
+    "reference": "Romanos 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_herodias",
+    "word": "HERODIAS",
+    "normalized": "HERODIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Mulher que pediu a cabeça de João Batista.",
+    "tags": [
+      "joaobatista",
+      "herodes",
+      "salome",
+      "banquete"
+    ],
+    "reference": "Mateus 14",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_hilquias",
+    "word": "HILQUIAS",
+    "normalized": "HILQUIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Sumo sacerdote que achou o livro da Lei no templo.",
+    "tags": [
+      "josias",
+      "livrodalei",
+      "templo"
+    ],
+    "reference": "2 Reis 22",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_himalaia",
+    "word": "HIMALAIA",
+    "normalized": "HIMALAIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Cordilheira mais alta do mundo, na Ásia.",
+    "tags": [
+      "montanha",
+      "asia",
+      "gelo"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_inocente",
+    "word": "INOCENTE",
+    "normalized": "INOCENTE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Sangue que Judas confessou ter traído, ao devolver as moedas.",
+    "tags": [
+      "judas",
+      "moedas",
+      "traicao",
+      "pilatos"
+    ],
+    "reference": "Mateus 27",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_isbosete",
+    "word": "ISBOSETE",
+    "normalized": "ISBOSETE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Filho de Saul que reinou sobre Israel por dois anos depois da morte do pai.",
+    "tags": [
+      "saul",
+      "abner",
+      "davi",
+      "rei"
+    ],
+    "reference": "2 Samuel 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_islandia",
+    "word": "ISLÂNDIA",
+    "normalized": "ISLANDIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Ilha vulcânica do Atlântico Norte, de geleiras e gêiseres.",
+    "tags": [
+      "ilha",
+      "vulcao",
+      "gelo"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_jacatupe",
+    "word": "JACATUPÉ",
+    "normalized": "JACATUPE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Raiz suculenta e doce, de casca fina, comida crua.",
+    "tags": [
+      "raiz",
+      "doce",
+      "crua",
+      "horta"
+    ],
+    "reference": "Pachyrhizus erosus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_jambeiro",
+    "word": "JAMBEIRO",
+    "normalized": "JAMBEIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore que produz o jambo.",
+    "tags": [
+      "arvore",
+      "jambo",
+      "fruta",
+      "tropical"
+    ],
+    "reference": "Syzygium malaccense",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_jandaira",
+    "word": "JANDAÍRA",
+    "normalized": "JANDAIRA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Abelha sem ferrão do Nordeste, produtora de mel.",
+    "tags": [
+      "abelha",
+      "mel",
+      "nordeste",
+      "inseto"
+    ],
+    "reference": "Melipona subnitida",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_jaqueira",
+    "word": "JAQUEIRA",
+    "normalized": "JAQUEIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore que produz a jaca.",
+    "tags": [
+      "arvore",
+      "jaca",
+      "fruta",
+      "tropical"
+    ],
+    "reference": "Artocarpus heterophyllus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_jararaca",
+    "word": "JARARACA",
+    "normalized": "JARARACA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Serpente peçonhenta brasileira, de desenho em V nas costas.",
+    "tags": [
+      "cobra",
+      "veneno",
+      "brasil",
+      "serpente"
+    ],
+    "reference": "Bothrops jararaca",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_jebuseus",
+    "word": "JEBUSEUS",
+    "normalized": "JEBUSEUS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Povo que habitava Jerusalém até Davi conquistá-la.",
+    "tags": [
+      "jerusalem",
+      "davi",
+      "povo",
+      "jebus"
+    ],
+    "reference": "2 Samuel 5",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_jedidias",
+    "word": "JEDIDIAS",
+    "normalized": "JEDIDIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Nome dado a Salomão pelo profeta Natã, que significa amado do Senhor.",
+    "tags": [
+      "salomao",
+      "nata",
+      "davi",
+      "nome"
+    ],
+    "reference": "2 Samuel 12",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_jenipapo",
+    "word": "JENIPAPO",
+    "normalized": "JENIPAPO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fruto",
+    "clue": "Fruto de polpa escura, de cujo suco indígenas extraem tinta.",
+    "tags": [
+      "fruta",
+      "tinta",
+      "indigena",
+      "brasil"
+    ],
+    "reference": "Genipa americana",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_jerameel",
+    "word": "JERAMEEL",
+    "normalized": "JERAMEEL",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Filho do rei que recebeu ordem de prender Baruque e Jeremias.",
+    "tags": [
+      "jeremias",
+      "baruque",
+      "rei",
+      "prisao"
+    ],
+    "reference": "Jeremias 36",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_jeremias",
+    "word": "JEREMIAS",
+    "normalized": "JEREMIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Profeta que visitou a casa do oleiro.",
+    "tags": [
+      "profeta",
+      "oleiro",
+      "barro",
+      "juda"
+    ],
+    "reference": "Jeremias 18",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_jeroboao",
+    "word": "JEROBOÃO",
+    "normalized": "JEROBOAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Primeiro rei do reino do norte depois da divisão de Israel.",
+    "tags": [
+      "rei",
+      "israel",
+      "divisao",
+      "bezerros"
+    ],
+    "reference": "1 Reis 12",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_jerubaal",
+    "word": "JERUBAAL",
+    "normalized": "JERUBAAL",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Nome dado a Gideão depois de destruir o altar de Baal.",
+    "tags": [
+      "gideao",
+      "baal",
+      "altar",
+      "juiz"
+    ],
+    "reference": "Juízes 6",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_joaninha",
+    "word": "JOANINHA",
+    "normalized": "JOANINHA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Pequeno besouro arredondado, vermelho com pintas pretas, que come pulgões.",
+    "tags": [
+      "inseto",
+      "pintas",
+      "jardim",
+      "pulgoes"
+    ],
+    "reference": "Família Coccinellidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_joaobobo",
+    "word": "JOÃO-BOBO",
+    "normalized": "JOAOBOBO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Ave de aparência atarracada que fica parada em galhos por muito tempo.",
+    "tags": [
+      "ave",
+      "galho",
+      "parada",
+      "brasil"
+    ],
+    "reference": "Gênero Nystalus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_jonadabe",
+    "word": "JONADABE",
+    "normalized": "JONADABE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Primo de Amnom que lhe sugeriu o plano contra Tamar.",
+    "tags": [
+      "amnom",
+      "tamar",
+      "davi"
+    ],
+    "reference": "2 Samuel 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_juazeiro",
+    "word": "JUAZEIRO",
+    "normalized": "JUAZEIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore do sertão que mantém as folhas verdes mesmo na seca.",
+    "tags": [
+      "arvore",
+      "sertao",
+      "seca",
+      "caatinga"
+    ],
+    "reference": "Ziziphus joazeiro",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_kalahari",
+    "word": "KALAHARI",
+    "normalized": "KALAHARI",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Deserto do sul da África.",
+    "tags": [
+      "deserto",
+      "africa",
+      "seca"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_krakatoa",
+    "word": "KRAKATOA",
+    "normalized": "KRAKATOA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Vulcão indonésio cuja erupção em 1883 foi ouvida a milhares de quilômetros.",
+    "tags": [
+      "vulcao",
+      "indonesia",
+      "erupcao"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_laranjal",
+    "word": "LARANJAL",
+    "normalized": "LARANJAL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Plantação de laranjeiras.",
+    "tags": [
+      "laranja",
+      "lavoura",
+      "pomar"
+    ],
+    "reference": "Botânica geral",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_laterita",
+    "word": "LATERITA",
+    "normalized": "LATERITA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Solo avermelhado e rico em ferro, comum nos trópicos.",
+    "tags": [
+      "solo",
+      "vermelho",
+      "ferro",
+      "tropico"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_lavrador",
+    "word": "LAVRADOR",
+    "normalized": "LAVRADOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Ofício de Caim, que ofereceu a Deus do fruto da terra.",
+    "tags": [
+      "caim",
+      "abel",
+      "oferta",
+      "terra"
+    ],
+    "reference": "Gênesis 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_lentilha",
+    "word": "LENTILHA",
+    "normalized": "LENTILHA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Prato pelo qual Esaú vendeu a primogenitura a Jacó.",
+    "tags": [
+      "esau",
+      "jaco",
+      "primogenitura",
+      "prato"
+    ],
+    "reference": "Gênesis 25",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_leopardo",
+    "word": "LEOPARDO",
+    "normalized": "LEOPARDO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Felino de pelagem amarela com manchas em forma de rosetas, ótimo escalador.",
+    "tags": [
+      "felino",
+      "manchas",
+      "africa",
+      "arvore"
+    ],
+    "reference": "Panthera pardus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_libelula",
+    "word": "LIBÉLULA",
+    "normalized": "LIBELULA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Inseto de corpo fino e quatro asas transparentes que paira sobre a água.",
+    "tags": [
+      "inseto",
+      "asas",
+      "lago",
+      "agua"
+    ],
+    "reference": "Ordem Odonata",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_licaonia",
+    "word": "LICAÔNIA",
+    "normalized": "LICAONIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Região de Icônio, Listra e Derbe, visitada por Paulo e Barnabé.",
+    "tags": [
+      "paulo",
+      "barnabe",
+      "listra",
+      "derbe"
+    ],
+    "reference": "Atos 14",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_ligustro",
+    "word": "LIGUSTRO",
+    "normalized": "LIGUSTRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Arbusto muito usado em cercas vivas.",
+    "tags": [
+      "arbusto",
+      "cerca",
+      "jardim",
+      "verde"
+    ],
+    "reference": "Gênero Ligustrum",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_limoeiro",
+    "word": "LIMOEIRO",
+    "normalized": "LIMOEIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore que produz limões.",
+    "tags": [
+      "arvore",
+      "limao",
+      "citrico",
+      "pomar"
+    ],
+    "reference": "Citrus limon",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_limonita",
+    "word": "LIMONITA",
+    "normalized": "LIMONITA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Minério de ferro de cor amarelada ou marrom.",
+    "tags": [
+      "minerio",
+      "ferro",
+      "amarelo"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_linguado",
+    "word": "LINGUADO",
+    "normalized": "LINGUADO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Peixe achatado que vive no fundo do mar, com os dois olhos de um lado só.",
+    "tags": [
+      "peixe",
+      "achatado",
+      "fundo",
+      "mar"
+    ],
+    "reference": "Ordem Pleuronectiformes",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_lisanias",
+    "word": "LISÂNIAS",
+    "normalized": "LISANIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Tetrarca de Abilene, citado por Lucas no início do ministério de João Batista.",
+    "tags": [
+      "tetrarca",
+      "joaobatista",
+      "abilene"
+    ],
+    "reference": "Lucas 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_lisianto",
+    "word": "LISIANTO",
+    "normalized": "LISIANTO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Flor delicada, de pétalas em forma de taça, muito usada em arranjos.",
+    "tags": [
+      "flor",
+      "arranjo",
+      "petalas",
+      "taca"
+    ],
+    "reference": "Eustoma grandiflorum",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_loureiro",
+    "word": "LOUREIRO",
+    "normalized": "LOUREIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de folhas aromáticas usadas como tempero.",
+    "tags": [
+      "folhas",
+      "tempero",
+      "aroma"
+    ],
+    "reference": "Laurus nobilis",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_macarico",
+    "word": "MAÇARICO",
+    "normalized": "MACARICO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Ave pernalta de bico longo e curvo, que anda em praias e lamaçais.",
+    "tags": [
+      "ave",
+      "praia",
+      "bico",
+      "migratoria"
+    ],
+    "reference": "Gênero Numenius",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_macieira",
+    "word": "MACIEIRA",
+    "normalized": "MACIEIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore que produz maçãs.",
+    "tags": [
+      "arvore",
+      "maca",
+      "pomar",
+      "fruta"
+    ],
+    "reference": "Malus domestica",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_madalena",
+    "word": "MADALENA",
+    "normalized": "MADALENA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Mulher libertada de sete demônios que viu Jesus ressuscitado.",
+    "tags": [
+      "maria",
+      "ressurreicao",
+      "sepulcro",
+      "mulher"
+    ],
+    "reference": "João 20",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_magnesio",
+    "word": "MAGNÉSIO",
+    "normalized": "MAGNESIO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Metal leve que queima com luz branca intensa.",
+    "tags": [
+      "metal",
+      "leve",
+      "luz"
+    ],
+    "reference": "Química",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_magnolia",
+    "word": "MAGNÓLIA",
+    "normalized": "MAGNOLIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Árvore de flores grandes, perfumadas, brancas ou rosadas.",
+    "tags": [
+      "flor",
+      "arvore",
+      "perfume",
+      "jardim"
+    ],
+    "reference": "Gênero Magnolia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_maldicao",
+    "word": "MALDIÇÃO",
+    "normalized": "MALDICAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Consequência da desobediência anunciada por Moisés, em oposição à bênção.",
+    "tags": [
+      "moises",
+      "bencao",
+      "lei",
+      "israel"
+    ],
+    "reference": "Deuteronômio 28",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_malquias",
+    "word": "MALQUIAS",
+    "normalized": "MALQUIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Filho do rei em cuja cisterna Jeremias foi lançado.",
+    "tags": [
+      "jeremias",
+      "cisterna",
+      "prisao"
+    ],
+    "reference": "Jeremias 38",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_mamifero",
+    "word": "MAMÍFERO",
+    "normalized": "MAMIFERO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Animal que amamenta os filhotes.",
+    "tags": [
+      "leite",
+      "filhotes",
+      "pelos"
+    ],
+    "reference": "Classe Mammalia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_mamoeiro",
+    "word": "MAMOEIRO",
+    "normalized": "MAMOEIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore que produz o mamão.",
+    "tags": [
+      "arvore",
+      "mamao",
+      "fruta",
+      "tropical"
+    ],
+    "reference": "Carica papaya",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_manasses",
+    "word": "MANASSÉS",
+    "normalized": "MANASSES",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Primeiro filho de José no Egito.",
+    "tags": [
+      "jose",
+      "egito",
+      "jaco",
+      "tribo"
+    ],
+    "reference": "Gênesis 41",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_mandioca",
+    "word": "MANDIOCA",
+    "normalized": "MANDIOCA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Raiz brasileira da qual se fazem farinha, tapioca e polvilho.",
+    "tags": [
+      "raiz",
+      "brasil",
+      "farinha",
+      "lavoura"
+    ],
+    "reference": "Manihot esculenta",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_manganes",
+    "word": "MANGANÊS",
+    "normalized": "MANGANES",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Metal usado em ligas de aço.",
+    "tags": [
+      "metal",
+      "aco",
+      "liga"
+    ],
+    "reference": "Química",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_mangusto",
+    "word": "MANGUSTO",
+    "normalized": "MANGUSTO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Pequeno mamífero ágil que enfrenta cobras venenosas.",
+    "tags": [
+      "mamifero",
+      "cobra",
+      "africa",
+      "asia"
+    ],
+    "reference": "Família Herpestidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_mansidao",
+    "word": "MANSIDÃO",
+    "normalized": "MANSIDAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Qualidade dos mansos, que Jesus disse herdarão a terra.",
+    "tags": [
+      "bemaventurancas",
+      "jesus",
+      "sermao"
+    ],
+    "reference": "Mateus 5",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_maracaja",
+    "word": "MARACAJÁ",
+    "normalized": "MARACAJA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Pequeno felino brasileiro, ótimo escalador de árvores.",
+    "tags": [
+      "felino",
+      "brasil",
+      "arvore",
+      "mamifero"
+    ],
+    "reference": "Leopardus wiedii",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_maracuja",
+    "word": "MARACUJÁ",
+    "normalized": "MARACUJA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fruto",
+    "clue": "Fruta de polpa ácida e aromática, nascida de uma flor muito bonita.",
+    "tags": [
+      "fruta",
+      "tropical",
+      "acido",
+      "suco"
+    ],
+    "reference": "Passiflora edulis",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_maranata",
+    "word": "MARANATA",
+    "normalized": "MARANATA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Expressão aramaica que significa: vem, Senhor.",
+    "tags": [
+      "paulo",
+      "jesus",
+      "volta",
+      "corintios"
+    ],
+    "reference": "1 Coríntios 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_marejada",
+    "word": "MAREJADA",
+    "normalized": "MAREJADA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Ondas grandes e agitadas do mar.",
+    "tags": [
+      "mar",
+      "ondas",
+      "agitacao"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_maremoto",
+    "word": "MAREMOTO",
+    "normalized": "MAREMOTO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Ondas gigantes causadas por abalos no fundo do mar.",
+    "tags": [
+      "mar",
+      "onda",
+      "oceano",
+      "natureza"
+    ],
+    "reference": "Termo geral de ciências naturais",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_mariposa",
+    "word": "MARIPOSA",
+    "normalized": "MARIPOSA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Inseto de asas cobertas de escamas, geralmente de hábitos noturnos.",
+    "tags": [
+      "inseto",
+      "asas",
+      "noite",
+      "luz"
+    ],
+    "reference": "Ordem Lepidoptera",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_maritaca",
+    "word": "MARITACA",
+    "normalized": "MARITACA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Pequeno papagaio barulhento, de plumagem verde.",
+    "tags": [
+      "ave",
+      "papagaio",
+      "verde",
+      "barulho"
+    ],
+    "reference": "Gênero Psittacara",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_martirio",
+    "word": "MARTÍRIO",
+    "normalized": "MARTIRIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Sofrimento até a morte por causa da fé, como o de Estêvão.",
+    "tags": [
+      "estevao",
+      "fe",
+      "morte",
+      "igreja"
+    ],
+    "reference": "Atos 7",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_matanias",
+    "word": "MATANIAS",
+    "normalized": "MATANIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Nome original do rei Zedequias, antes de ser mudado pelo rei da Babilônia.",
+    "tags": [
+      "zedequias",
+      "babilonia",
+      "juda",
+      "rei"
+    ],
+    "reference": "2 Reis 24",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_matatias",
+    "word": "MATATIAS",
+    "normalized": "MATATIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Antepassado de Jesus citado na genealogia de Lucas.",
+    "tags": [
+      "genealogia",
+      "jesus",
+      "lucas",
+      "antepassado"
+    ],
+    "reference": "Lucas 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_mediador",
+    "word": "MEDIADOR",
+    "normalized": "MEDIADOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Título de Cristo entre Deus e os homens, segundo Paulo.",
+    "tags": [
+      "paulo",
+      "cristo",
+      "deus",
+      "homens"
+    ],
+    "reference": "1 Timóteo 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_melancia",
+    "word": "MELANCIA",
+    "normalized": "MELANCIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fruto",
+    "clue": "Fruta grande de casca verde e polpa vermelha e aquosa.",
+    "tags": [
+      "fruta",
+      "verao",
+      "vermelho",
+      "agua"
+    ],
+    "reference": "Citrullus lanatus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_mensagem",
+    "word": "MENSAGEM",
+    "normalized": "MENSAGEM",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Palavra de salvação anunciada por Paulo em Antioquia da Pisídia.",
+    "tags": [
+      "paulo",
+      "antioquia",
+      "sinagoga",
+      "palavra"
+    ],
+    "reference": "Atos 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_mercador",
+    "word": "MERCADOR",
+    "normalized": "MERCADOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Homem que procurava boas pérolas, na parábola de Jesus.",
+    "tags": [
+      "jesus",
+      "parabola",
+      "perola",
+      "reino"
+    ],
+    "reference": "Mateus 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_mercurio",
+    "word": "MERCÚRIO",
+    "normalized": "MERCURIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Nome pelo qual os de Listra chamaram Paulo, tomando-o por um deus.",
+    "tags": [
+      "listra",
+      "paulo",
+      "barnabe",
+      "deus"
+    ],
+    "reference": "Atos 14",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_mexerica",
+    "word": "MEXERICA",
+    "normalized": "MEXERICA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fruto",
+    "clue": "Fruta cítrica de casca solta, fácil de descascar, e gomos doces.",
+    "tags": [
+      "fruta",
+      "citrico",
+      "gomos",
+      "tangerina"
+    ],
+    "reference": "Citrus reticulata",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_mexilhao",
+    "word": "MEXILHÃO",
+    "normalized": "MEXILHAO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Molusco de concha escura que vive preso às rochas.",
+    "tags": [
+      "molusco",
+      "concha",
+      "rochas",
+      "mar"
+    ],
+    "reference": "Família Mytilidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_micoleao",
+    "word": "MICO-LEÃO",
+    "normalized": "MICOLEAO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Pequeno primata de juba dourada, símbolo da mata atlântica.",
+    "tags": [
+      "primata",
+      "dourado",
+      "mataatlantica",
+      "ameacado"
+    ],
+    "reference": "Leontopithecus rosalia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_milharal",
+    "word": "MILHARAL",
+    "normalized": "MILHARAL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Plantação de milho.",
+    "tags": [
+      "milho",
+      "lavoura",
+      "campo"
+    ],
+    "reference": "Botânica geral",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_ministro",
+    "word": "MINISTRO",
+    "normalized": "MINISTRO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Servo de Deus, título que Paulo dá às autoridades em Romanos.",
+    "tags": [
+      "paulo",
+      "romanos",
+      "autoridade",
+      "servo"
+    ],
+    "reference": "Romanos 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_miosotis",
+    "word": "MIOSÓTIS",
+    "normalized": "MIOSOTIS",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Pequena flor azul, também chamada não-me-esqueças.",
+    "tags": [
+      "flor",
+      "azul",
+      "pequena",
+      "jardim"
+    ],
+    "reference": "Gênero Myosotis",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_miqueias",
+    "word": "MIQUEIAS",
+    "normalized": "MIQUEIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Profeta que anunciou que o Messias nasceria em Belém.",
+    "tags": [
+      "profeta",
+      "belem",
+      "messias",
+      "juda"
+    ],
+    "reference": "Miqueias 5",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_misterio",
+    "word": "MISTÉRIO",
+    "normalized": "MISTERIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Verdade antes oculta e agora revelada, tema recorrente de Paulo.",
+    "tags": [
+      "paulo",
+      "revelacao",
+      "efesios",
+      "evangelho"
+    ],
+    "reference": "Efésios 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_mitilene",
+    "word": "MITILENE",
+    "normalized": "MITILENE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Cidade na ilha de Lesbos por onde Paulo passou a caminho de Jerusalém.",
+    "tags": [
+      "paulo",
+      "lesbos",
+      "viagem"
+    ],
+    "reference": "Atos 20",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_mocidade",
+    "word": "MOCIDADE",
+    "normalized": "MOCIDADE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Tempo em que o Pregador manda lembrar-se do Criador.",
+    "tags": [
+      "eclesiastes",
+      "juventude",
+      "criador"
+    ],
+    "reference": "Eclesiastes 12",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_montanha",
+    "word": "MONTANHA",
+    "normalized": "MONTANHA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Grande elevação natural do terreno, bem mais alta que um morro.",
+    "tags": [
+      "relevo",
+      "pico",
+      "altitude"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_mosquito",
+    "word": "MOSQUITO",
+    "normalized": "MOSQUITO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Inseto de picada coçante, transmissor de várias doenças.",
+    "tags": [
+      "inseto",
+      "picada",
+      "doenca",
+      "aguaparada"
+    ],
+    "reference": "Família Culicidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_mostarda",
+    "word": "MOSTARDA",
+    "normalized": "MOSTARDA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "planta",
+    "clue": "Pequena semente que Jesus usou para falar da fé e do reino.",
+    "tags": [
+      "jesus",
+      "fe",
+      "semente",
+      "parabola"
+    ],
+    "reference": "Mateus 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_mucurana",
+    "word": "MUÇURANA",
+    "normalized": "MUCURANA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Cobra preta não peçonhenta que caça outras serpentes.",
+    "tags": [
+      "cobra",
+      "preto",
+      "caca",
+      "serpente"
+    ],
+    "reference": "Boiruna maculata",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_murumuru",
+    "word": "MURUMURU",
+    "normalized": "MURUMURU",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Palmeira amazônica de cujas sementes se extrai uma manteiga usada em cosméticos.",
+    "tags": [
+      "palmeira",
+      "amazonia",
+      "manteiga"
+    ],
+    "reference": "Astrocaryum murumuru",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_namorado",
+    "word": "NAMORADO",
+    "normalized": "NAMORADO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Peixe marinho de carne branca, muito apreciado, típico do litoral brasileiro.",
+    "tags": [
+      "peixe",
+      "litoral",
+      "brasil",
+      "pesca"
+    ],
+    "reference": "Pseudopercis numida",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_nascente",
+    "word": "NASCENTE",
+    "normalized": "NASCENTE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Lugar onde brota a água de um rio.",
+    "tags": [
+      "agua",
+      "rio",
+      "fonte",
+      "terra"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_natanael",
+    "word": "NATANAEL",
+    "normalized": "NATANAEL",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Discípulo que perguntou se de Nazaré poderia sair algo bom.",
+    "tags": [
+      "filipe",
+      "nazare",
+      "figueira",
+      "discipulo"
+    ],
+    "reference": "João 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_natureza",
+    "word": "NATUREZA",
+    "normalized": "NATUREZA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Conjunto de todos os seres e elementos naturais do mundo.",
+    "tags": [
+      "mundo",
+      "vida",
+      "ambiente"
+    ],
+    "reference": "Ciências naturais",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_nazareno",
+    "word": "NAZARENO",
+    "normalized": "NAZARENO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Natural de Nazaré, como Jesus.",
+    "tags": [
+      "jesus",
+      "nazare",
+      "galileia"
+    ],
+    "reference": "Mateus 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_neapolis",
+    "word": "NEÁPOLIS",
+    "normalized": "NEAPOLIS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Porto da Macedônia onde Paulo desembarcou a caminho de Filipos.",
+    "tags": [
+      "paulo",
+      "macedonia",
+      "filipos",
+      "porto"
+    ],
+    "reference": "Atos 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_nebaiote",
+    "word": "NEBAIOTE",
+    "normalized": "NEBAIOTE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Filho mais velho de Ismael.",
+    "tags": [
+      "ismael",
+      "filho",
+      "genealogia"
+    ],
+    "reference": "Gênesis 25",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_nebulosa",
+    "word": "NEBULOSA",
+    "normalized": "NEBULOSA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Imensa nuvem de gás e poeira no espaço, onde nascem estrelas.",
+    "tags": [
+      "espaco",
+      "estrelas",
+      "gas"
+    ],
+    "reference": "Astronomia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_nevoeiro",
+    "word": "NEVOEIRO",
+    "normalized": "NEVOEIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Névoa espessa junto ao solo que reduz a visibilidade.",
+    "tags": [
+      "neblina",
+      "umidade",
+      "manha"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_nogueira",
+    "word": "NOGUEIRA",
+    "normalized": "NOGUEIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore que produz nozes.",
+    "tags": [
+      "arvore",
+      "noz",
+      "madeira",
+      "fruta"
+    ],
+    "reference": "Juglans regia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_ocidente",
+    "word": "OCIDENTE",
+    "normalized": "OCIDENTE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Ponto cardeal onde o Sol se põe.",
+    "tags": [
+      "sol",
+      "oeste",
+      "horizonte",
+      "direcao"
+    ],
+    "reference": "Astronomia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_oferenda",
+    "word": "OFERENDA",
+    "normalized": "OFERENDA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Dom entregue a Deus no altar.",
+    "tags": [
+      "altar",
+      "sacrificio",
+      "oferta"
+    ],
+    "reference": "Levítico 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_oiticica",
+    "word": "OITICICA",
+    "normalized": "OITICICA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore do sertão nordestino, de sombra densa.",
+    "tags": [
+      "arvore",
+      "sertao",
+      "sombra",
+      "nordeste"
+    ],
+    "reference": "Licania rigida",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_oliveira",
+    "word": "OLIVEIRA",
+    "normalized": "OLIVEIRA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "planta",
+    "clue": "Árvore cuja folha uma pomba levou a Noé.",
+    "tags": [
+      "noe",
+      "pomba",
+      "diluvio",
+      "paz"
+    ],
+    "reference": "Gênesis 8",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_ombreira",
+    "word": "OMBREIRA",
+    "normalized": "OMBREIRA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Lateral da porta onde se aplicou o sangue do cordeiro na primeira Páscoa.",
+    "tags": [
+      "pascoa",
+      "sangue",
+      "porta",
+      "egito"
+    ],
+    "reference": "Êxodo 12",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_oolibama",
+    "word": "OOLIBAMA",
+    "normalized": "OOLIBAMA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Filha de Aná e esposa de Esaú.",
+    "tags": [
+      "esau",
+      "esposa",
+      "edom",
+      "genealogia"
+    ],
+    "reference": "Gênesis 36",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_opressao",
+    "word": "OPRESSÃO",
+    "normalized": "OPRESSAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Sofrimento imposto aos israelitas no Egito, que Deus viu e ouviu.",
+    "tags": [
+      "egito",
+      "israelitas",
+      "farao",
+      "libertacao"
+    ],
+    "reference": "Êxodo 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_opressor",
+    "word": "OPRESSOR",
+    "normalized": "OPRESSOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Aquele que, segundo o salmista, o rei justo esmagaria.",
+    "tags": [
+      "salmos",
+      "rei",
+      "justica",
+      "povo"
+    ],
+    "reference": "Salmos 72",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_orquidea",
+    "word": "ORQUÍDEA",
+    "normalized": "ORQUIDEA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Flor delicada e exótica, de grande variedade de formas.",
+    "tags": [
+      "flor",
+      "jardim",
+      "exotica",
+      "vaso"
+    ],
+    "reference": "Família Orchidaceae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_oxigenio",
+    "word": "OXIGÊNIO",
+    "normalized": "OXIGENIO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Gás do ar indispensável à respiração dos seres vivos.",
+    "tags": [
+      "gas",
+      "ar",
+      "respiracao",
+      "vida"
+    ],
+    "reference": "Química",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_pacifico",
+    "word": "PACÍFICO",
+    "normalized": "PACIFICO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Maior oceano do mundo, entre a Ásia e as Américas.",
+    "tags": [
+      "oceano",
+      "mar",
+      "agua"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_paineira",
+    "word": "PAINEIRA",
+    "normalized": "PAINEIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de tronco com espinhos, que solta paina e floresce em rosa.",
+    "tags": [
+      "arvore",
+      "paina",
+      "espinhos",
+      "rosa"
+    ],
+    "reference": "Ceiba speciosa",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_paisagem",
+    "word": "PAISAGEM",
+    "normalized": "PAISAGEM",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Aspecto de um trecho de terreno visto de um só ponto.",
+    "tags": [
+      "vista",
+      "terreno",
+      "horizonte"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_palmeira",
+    "word": "PALMEIRA",
+    "normalized": "PALMEIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Planta de tronco alto e coroa de folhas grandes no topo.",
+    "tags": [
+      "palmeira",
+      "tropical",
+      "folhas",
+      "praia"
+    ],
+    "reference": "Família Arecaceae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_pandeiro",
+    "word": "PANDEIRO",
+    "normalized": "PANDEIRO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Instrumento que Miriã tocou ao cantar depois da travessia do mar.",
+    "tags": [
+      "miria",
+      "musica",
+      "marvermelho",
+      "danca"
+    ],
+    "reference": "Êxodo 15",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_panfilia",
+    "word": "PÂNFILIA",
+    "normalized": "PANFILIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Região da Ásia Menor onde João Marcos deixou Paulo e Barnabé.",
+    "tags": [
+      "paulo",
+      "barnabe",
+      "joaomarcos",
+      "viagem"
+    ],
+    "reference": "Atos 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_pantanal",
+    "word": "PANTANAL",
+    "normalized": "PANTANAL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Maior planície alagável do mundo, no centro da América do Sul.",
+    "tags": [
+      "brasil",
+      "planicie",
+      "agua",
+      "natureza"
+    ],
+    "reference": "Termo geral de ciências naturais",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_papagaio",
+    "word": "PAPAGAIO",
+    "normalized": "PAPAGAIO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Ave colorida capaz de imitar a voz humana.",
+    "tags": [
+      "ave",
+      "colorida",
+      "imitar",
+      "floresta"
+    ],
+    "reference": "Amazona aestiva",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_parabola",
+    "word": "PARÁBOLA",
+    "normalized": "PARABOLA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "História simples com um ensino, muito usada por Jesus.",
+    "tags": [
+      "jesus",
+      "ensino",
+      "historia",
+      "reino"
+    ],
+    "reference": "Mateus 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_paraguai",
+    "word": "PARAGUAI",
+    "normalized": "PARAGUAI",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Rio que atravessa o Pantanal.",
+    "tags": [
+      "rio",
+      "pantanal",
+      "brasil"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_parmenas",
+    "word": "PARMENAS",
+    "normalized": "PARMENAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Sexto nome na lista dos sete escolhidos para servir às mesas, em Atos 6.",
+    "tags": [
+      "igreja",
+      "diaconos",
+      "jerusalem",
+      "sete"
+    ],
+    "reference": "Atos 6",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_parnaiba",
+    "word": "PARNAÍBA",
+    "normalized": "PARNAIBA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Rio que separa o Piauí do Maranhão.",
+    "tags": [
+      "rio",
+      "nordeste",
+      "piaui"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_parreira",
+    "word": "PARREIRA",
+    "normalized": "PARREIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Videira conduzida sobre uma armação, que produz uvas.",
+    "tags": [
+      "uva",
+      "videira",
+      "jardim",
+      "fruta"
+    ],
+    "reference": "Vitis vinifera",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_pastagem",
+    "word": "PASTAGEM",
+    "normalized": "PASTAGEM",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Terreno coberto de capim para alimentar o gado.",
+    "tags": [
+      "capim",
+      "gado",
+      "fazenda"
+    ],
+    "reference": "Botânica geral",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_patativa",
+    "word": "PATATIVA",
+    "normalized": "PATATIVA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Pequena ave canora do sertão, símbolo da poesia popular nordestina.",
+    "tags": [
+      "ave",
+      "canto",
+      "sertao",
+      "nordeste"
+    ],
+    "reference": "Sporophila plumbea",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_patchuli",
+    "word": "PATCHULI",
+    "normalized": "PATCHULI",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Planta aromática da qual se extrai um óleo usado em perfumes.",
+    "tags": [
+      "aroma",
+      "oleo",
+      "perfume"
+    ],
+    "reference": "Pogostemon cablin",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_patoreal",
+    "word": "PATO-REAL",
+    "normalized": "PATOREAL",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Pato selvagem, ancestral do pato doméstico, de macho de cabeça verde.",
+    "tags": [
+      "pato",
+      "selvagem",
+      "verde"
+    ],
+    "reference": "Anas platyrhynchos",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_patrobas",
+    "word": "PATRÓBAS",
+    "normalized": "PATROBAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Quarto nome da lista saudada por Paulo em Romanos 16:14.",
+    "tags": [
+      "paulo",
+      "romanos",
+      "saudacao"
+    ],
+    "reference": "Romanos 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_pauferro",
+    "word": "PAU-FERRO",
+    "normalized": "PAUFERRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de madeira muito dura, de tronco manchado.",
+    "tags": [
+      "arvore",
+      "madeira",
+      "dura",
+      "caatinga"
+    ],
+    "reference": "Libidibia ferrea",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_pedregal",
+    "word": "PEDREGAL",
+    "normalized": "PEDREGAL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Terreno coberto de pedras.",
+    "tags": [
+      "pedras",
+      "terreno",
+      "aspero"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_peitoral",
+    "word": "PEITORAL",
+    "normalized": "PEITORAL",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Peça do sumo sacerdote com doze pedras, uma para cada tribo.",
+    "tags": [
+      "sacerdote",
+      "dozetribos",
+      "pedras",
+      "urim"
+    ],
+    "reference": "Êxodo 28",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_peixeboi",
+    "word": "PEIXE-BOI",
+    "normalized": "PEIXEBOI",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Mamífero aquático herbívoro de corpo arredondado e lábios móveis.",
+    "tags": [
+      "mamifero",
+      "herbivoro",
+      "mar",
+      "estuario"
+    ],
+    "reference": "Trichechus manatus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_peixelua",
+    "word": "PEIXE-LUA",
+    "normalized": "PEIXELUA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Peixe oceânico enorme e achatado, de corpo arredondado.",
+    "tags": [
+      "peixe",
+      "oceano",
+      "achatado",
+      "grande"
+    ],
+    "reference": "Mola mola",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_peixerei",
+    "word": "PEIXE-REI",
+    "normalized": "PEIXEREI",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Peixe prateado de corpo fino, comum no sul do Brasil.",
+    "tags": [
+      "peixe",
+      "prateado",
+      "sul",
+      "pesca"
+    ],
+    "reference": "Gênero Odontesthes",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_pelatias",
+    "word": "PELATIAS",
+    "normalized": "PELATIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Líder do povo que morreu enquanto Ezequiel profetizava.",
+    "tags": [
+      "ezequiel",
+      "profeta",
+      "visao",
+      "lider"
+    ],
+    "reference": "Ezequiel 11",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_peleteus",
+    "word": "PELETEUS",
+    "normalized": "PELETEUS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Guarda de Davi, junto com os queretitas.",
+    "tags": [
+      "davi",
+      "guarda",
+      "soldados",
+      "povo"
+    ],
+    "reference": "2 Samuel 8",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_pelicano",
+    "word": "PELICANO",
+    "normalized": "PELICANO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Ave aquática com uma grande bolsa sob o bico para guardar peixes.",
+    "tags": [
+      "ave",
+      "bico",
+      "mar",
+      "peixes"
+    ],
+    "reference": "Pelecanus onocrotalus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_penhasco",
+    "word": "PENHASCO",
+    "normalized": "PENHASCO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Rocha alta e íngreme, à beira de abismos.",
+    "tags": [
+      "rocha",
+      "abismo",
+      "montanha"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_perdicao",
+    "word": "PERDIÇÃO",
+    "normalized": "PERDICAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Destino do caminho largo, segundo Jesus.",
+    "tags": [
+      "jesus",
+      "sermao",
+      "caminho",
+      "portalarga"
+    ],
+    "reference": "Mateus 7",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_perdigao",
+    "word": "PERDIGÃO",
+    "normalized": "PERDIGAO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Macho da perdiz.",
+    "tags": [
+      "ave",
+      "perdiz",
+      "macho",
+      "campo"
+    ],
+    "reference": "Família Phasianidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_perereca",
+    "word": "PERERECA",
+    "normalized": "PERERECA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Anfíbio de dedos com ventosas, que vive em árvores.",
+    "tags": [
+      "anfibio",
+      "arvore",
+      "coaxar",
+      "chuva"
+    ],
+    "reference": "Família Hylidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_perfeito",
+    "word": "PERFEITO",
+    "normalized": "PERFEITO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Adjetivo que Jesus usou para o Pai do céu, a quem os discípulos devem imitar.",
+    "tags": [
+      "jesus",
+      "sermao",
+      "pai",
+      "ceu"
+    ],
+    "reference": "Mateus 5",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_perpetua",
+    "word": "PERPÉTUA",
+    "normalized": "PERPETUA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Flor que conserva a forma e a cor depois de seca.",
+    "tags": [
+      "flor",
+      "seca",
+      "duradoura"
+    ],
+    "reference": "Gomphrena globosa",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_pescador",
+    "word": "PESCADOR",
+    "normalized": "PESCADOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Ofício de Pedro, André, Tiago e João antes de seguirem Jesus.",
+    "tags": [
+      "pedro",
+      "andre",
+      "galileia",
+      "rede"
+    ],
+    "reference": "Mateus 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_petroleo",
+    "word": "PETRÓLEO",
+    "normalized": "PETROLEO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Líquido escuro e oleoso formado no subsolo, fonte de combustíveis.",
+    "tags": [
+      "combustivel",
+      "subsolo",
+      "oleo",
+      "energia"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_pimentao",
+    "word": "PIMENTÃO",
+    "normalized": "PIMENTAO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fruto",
+    "clue": "Fruto de casca lisa e brilhante, verde, amarelo ou vermelho, usado como legume.",
+    "tags": [
+      "legume",
+      "horta",
+      "colorido",
+      "tempero"
+    ],
+    "reference": "Capsicum annuum",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_pindaiba",
+    "word": "PINDAÍBA",
+    "normalized": "PINDAIBA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de varas flexíveis, usadas antigamente como varas de pescar.",
+    "tags": [
+      "arvore",
+      "varas",
+      "pesca"
+    ],
+    "reference": "Gênero Xylopia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_pinheiro",
+    "word": "PINHEIRO",
+    "normalized": "PINHEIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de folhas em forma de agulha e frutos chamados pinhas.",
+    "tags": [
+      "arvore",
+      "floresta",
+      "pinhas",
+      "madeira"
+    ],
+    "reference": "Gênero Pinus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_pirineus",
+    "word": "PIRINEUS",
+    "normalized": "PIRINEUS",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Cadeia de montanhas entre a França e a Espanha.",
+    "tags": [
+      "montanha",
+      "europa",
+      "fronteira"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_pistache",
+    "word": "PISTACHE",
+    "normalized": "PISTACHE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fruto",
+    "clue": "Semente verde de casca dura que se abre sozinha, comum em sorvetes.",
+    "tags": [
+      "semente",
+      "verde",
+      "noz",
+      "sorvete"
+    ],
+    "reference": "Pistacia vera",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_planalto",
+    "word": "PLANALTO",
+    "normalized": "PLANALTO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Terreno elevado e de topo relativamente plano.",
+    "tags": [
+      "relevo",
+      "terreno",
+      "altitude",
+      "natureza"
+    ],
+    "reference": "Termo geral de ciências naturais",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_planicie",
+    "word": "PLANÍCIE",
+    "normalized": "PLANICIE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Grande extensão de terreno plano e de pouca altitude.",
+    "tags": [
+      "relevo",
+      "plano",
+      "campo"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_pordosol",
+    "word": "PÔR-DO-SOL",
+    "normalized": "PORDOSOL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Momento em que o Sol desaparece no horizonte ao fim do dia.",
+    "tags": [
+      "sol",
+      "tarde",
+      "horizonte",
+      "crepusculo"
+    ],
+    "reference": "Astronomia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_porteira",
+    "word": "PORTEIRA",
+    "normalized": "PORTEIRA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Criada que guardava a porta e reconheceu Pedro na noite da negação.",
+    "tags": [
+      "pedro",
+      "negacao",
+      "criada",
+      "sumosacerdote"
+    ],
+    "reference": "João 18",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_porteiro",
+    "word": "PORTEIRO",
+    "normalized": "PORTEIRO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Quem abre a porta ao pastor, na imagem de Jesus.",
+    "tags": [
+      "jesus",
+      "pastor",
+      "ovelhas",
+      "porta"
+    ],
+    "reference": "João 10",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_potassio",
+    "word": "POTÁSSIO",
+    "normalized": "POTASSIO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Mineral presente em bananas e importante para os músculos.",
+    "tags": [
+      "mineral",
+      "banana",
+      "musculos"
+    ],
+    "reference": "Química",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_potifera",
+    "word": "POTIFERA",
+    "normalized": "POTIFERA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Sacerdote de Om e pai de Asenate.",
+    "tags": [
+      "jose",
+      "asenate",
+      "egito"
+    ],
+    "reference": "Gênesis 41",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_pradaria",
+    "word": "PRADARIA",
+    "normalized": "PRADARIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Vasta extensão de gramíneas, típica de climas temperados.",
+    "tags": [
+      "campo",
+      "capim",
+      "planicie"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_pregador",
+    "word": "PREGADOR",
+    "normalized": "PREGADOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Quem anuncia a mensagem, sem o qual, segundo Paulo, ninguém ouviria.",
+    "tags": [
+      "paulo",
+      "romanos",
+      "evangelho",
+      "mensagem"
+    ],
+    "reference": "Romanos 10",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_preguica",
+    "word": "PREGUIÇA",
+    "normalized": "PREGUICA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Mamífero de movimentos lentos que passa muito tempo pendurado em árvores.",
+    "tags": [
+      "mamifero",
+      "lento",
+      "arvore",
+      "floresta"
+    ],
+    "reference": "Bradypus variegatus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_presenca",
+    "word": "PRESENÇA",
+    "normalized": "PRESENCA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Aquilo de que ninguém pode fugir, segundo o salmista: a do Senhor.",
+    "tags": [
+      "salmos",
+      "deus",
+      "onipresenca"
+    ],
+    "reference": "Salmos 139",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_presente",
+    "word": "PRESENTE",
+    "normalized": "PRESENTE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Dom oferecido, como os trazidos pelos magos ao menino Jesus.",
+    "tags": [
+      "magos",
+      "jesus",
+      "ouro",
+      "mirra"
+    ],
+    "reference": "Mateus 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_pretorio",
+    "word": "PRETÓRIO",
+    "normalized": "PRETORIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Palácio do governador romano onde Jesus foi julgado e zombado.",
+    "tags": [
+      "jesus",
+      "pilatos",
+      "soldados",
+      "julgamento"
+    ],
+    "reference": "Mateus 27",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_primicia",
+    "word": "PRIMÍCIA",
+    "normalized": "PRIMICIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Primeiros frutos da colheita, oferecidos a Deus.",
+    "tags": [
+      "colheita",
+      "oferta",
+      "deus"
+    ],
+    "reference": "Êxodo 23",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_princesa",
+    "word": "PRINCESA",
+    "normalized": "PRINCESA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Filha de rei, como as muitas esposas de Salomão.",
+    "tags": [
+      "salomao",
+      "esposas",
+      "rei",
+      "corte"
+    ],
+    "reference": "1 Reis 11",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_principe",
+    "word": "PRÍNCIPE",
+    "normalized": "PRINCIPE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Título messiânico ligado à paz, na profecia de Isaías.",
+    "tags": [
+      "isaias",
+      "messias",
+      "paz",
+      "profecia"
+    ],
+    "reference": "Isaías 9",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_priscila",
+    "word": "PRISCILA",
+    "normalized": "PRISCILA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Esposa de Áquila e colaboradora de Paulo.",
+    "tags": [
+      "aquila",
+      "paulo",
+      "corinto",
+      "tendas"
+    ],
+    "reference": "Atos 18",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_prodigio",
+    "word": "PRODÍGIO",
+    "normalized": "PRODIGIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Fato extraordinário, como os feitos por Moisés diante do faraó.",
+    "tags": [
+      "moises",
+      "farao",
+      "milagre",
+      "sinal"
+    ],
+    "reference": "Êxodo 7",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_profecia",
+    "word": "PROFECIA",
+    "normalized": "PROFECIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Mensagem de Deus transmitida por seus porta-vozes.",
+    "tags": [
+      "profeta",
+      "isaias",
+      "mensagem",
+      "deus"
+    ],
+    "reference": "2 Pedro 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_promessa",
+    "word": "PROMESSA",
+    "normalized": "PROMESSA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Compromisso solene de Deus, como o feito a Abraão.",
+    "tags": [
+      "abraao",
+      "alianca",
+      "deus",
+      "descendentes"
+    ],
+    "reference": "Hebreus 6",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_prudente",
+    "word": "PRUDENTE",
+    "normalized": "PRUDENTE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Quem examina bem os seus passos, em contraste com o ingênuo.",
+    "tags": [
+      "proverbios",
+      "sabedoria",
+      "passos"
+    ],
+    "reference": "Provérbios 14",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_queixada",
+    "word": "QUEIXADA",
+    "normalized": "QUEIXADA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Arma improvisada com que Sansão matou mil filisteus.",
+    "tags": [
+      "sansao",
+      "filisteus",
+      "jumento",
+      "batalha"
+    ],
+    "reference": "Juízes 15",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_quelonio",
+    "word": "QUELÔNIO",
+    "normalized": "QUELONIO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Réptil de casco, como a tartaruga e o jabuti.",
+    "tags": [
+      "reptil",
+      "casco",
+      "tartaruga"
+    ],
+    "reference": "Ordem Testudines",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_querubim",
+    "word": "QUERUBIM",
+    "normalized": "QUERUBIM",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Ser celestial que guardou a entrada do Éden com uma espada de fogo.",
+    "tags": [
+      "eden",
+      "anjo",
+      "guarda",
+      "espada"
+    ],
+    "reference": "Gênesis 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_quirinio",
+    "word": "QUIRÍNIO",
+    "normalized": "QUIRINIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Governador da Síria no tempo do recenseamento em que Jesus nasceu.",
+    "tags": [
+      "recenseamento",
+      "natal",
+      "siria",
+      "cesar"
+    ],
+    "reference": "Lucas 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_rabanete",
+    "word": "RABANETE",
+    "normalized": "RABANETE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Raiz pequena, vermelha por fora e picante, comum em saladas.",
+    "tags": [
+      "raiz",
+      "horta",
+      "salada",
+      "picante"
+    ],
+    "reference": "Raphanus sativus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_rabsaque",
+    "word": "RABSAQUÉ",
+    "normalized": "RABSAQUE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Comandante assírio que desafiou Ezequias diante dos muros de Jerusalém.",
+    "tags": [
+      "ezequias",
+      "assiria",
+      "jerusalem",
+      "muros"
+    ],
+    "reference": "2 Reis 18",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_rabsaris",
+    "word": "RABSARIS",
+    "normalized": "RABSARIS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Alto oficial assírio enviado junto com o Rabsaqué contra Jerusalém.",
+    "tags": [
+      "ezequias",
+      "assiria",
+      "jerusalem"
+    ],
+    "reference": "2 Reis 18",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_ramesses",
+    "word": "RAMESSÉS",
+    "normalized": "RAMESSES",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Cidade-celeiro egípcia que depois deu nome a uma região onde Jacó e seus filhos foram morar.",
+    "tags": [
+      "egito",
+      "israelitas",
+      "escravidao",
+      "farao"
+    ],
+    "reference": "Êxodo 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_ratazana",
+    "word": "RATAZANA",
+    "normalized": "RATAZANA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Grande roedor de esgotos e porões.",
+    "tags": [
+      "roedor",
+      "esgoto",
+      "cidade",
+      "cauda"
+    ],
+    "reference": "Rattus norvegicus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_rebeldia",
+    "word": "REBELDIA",
+    "normalized": "REBELDIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Atitude de Saul que Samuel comparou ao pecado de feitiçaria.",
+    "tags": [
+      "saul",
+      "samuel",
+      "obediencia",
+      "pecado"
+    ],
+    "reference": "1 Samuel 15",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_rebeliao",
+    "word": "REBELIÃO",
+    "normalized": "REBELIAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "acontecimento",
+    "clue": "Levante de Coré, Datã e Abirão contra Moisés.",
+    "tags": [
+      "core",
+      "data",
+      "abirao",
+      "moises"
+    ],
+    "reference": "Números 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_recabita",
+    "word": "RECABITA",
+    "normalized": "RECABITA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Descendente de Recabe, que não bebia vinho por obediência ao pai.",
+    "tags": [
+      "recabe",
+      "vinho",
+      "obediencia",
+      "jeremias"
+    ],
+    "reference": "Jeremias 35",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_redencao",
+    "word": "REDENÇÃO",
+    "normalized": "REDENCAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Libertação por resgate que temos em Cristo, segundo Paulo.",
+    "tags": [
+      "paulo",
+      "cristo",
+      "resgate",
+      "efesios"
+    ],
+    "reference": "Efésios 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_redentor",
+    "word": "REDENTOR",
+    "normalized": "REDENTOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Aquele que resgata, e que Jó disse saber estar vivo.",
+    "tags": [
+      "jo",
+      "resgate",
+      "libertacao",
+      "jesus"
+    ],
+    "reference": "Jó 19",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_refaitas",
+    "word": "REFAÍTAS",
+    "normalized": "REFAITAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Antigos habitantes de grande estatura em terras a leste do Jordão.",
+    "tags": [
+      "gigantes",
+      "jordao",
+      "povo",
+      "basa"
+    ],
+    "reference": "Gênesis 14",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_resposta",
+    "word": "RESPOSTA",
+    "normalized": "RESPOSTA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Quando é branda, desvia o furor, segundo Provérbios.",
+    "tags": [
+      "proverbios",
+      "furor",
+      "palavra"
+    ],
+    "reference": "Provérbios 15",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_restinga",
+    "word": "RESTINGA",
+    "normalized": "RESTINGA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Vegetação litorânea de solo arenoso, típica do Brasil.",
+    "tags": [
+      "litoral",
+      "areia",
+      "mata",
+      "vegetacao"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_ribeirao",
+    "word": "RIBEIRÃO",
+    "normalized": "RIBEIRAO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Curso de água maior que um riacho e menor que um rio.",
+    "tags": [
+      "rio",
+      "agua",
+      "corrente"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_rochosas",
+    "word": "ROCHOSAS",
+    "normalized": "ROCHOSAS",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Cadeia de montanhas do oeste da América do Norte.",
+    "tags": [
+      "montanha",
+      "americadonorte"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_rouxinol",
+    "word": "ROUXINOL",
+    "normalized": "ROUXINOL",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Ave de canto muito celebrado, que costuma cantar à noite.",
+    "tags": [
+      "ave",
+      "canto",
+      "noite",
+      "poesia"
+    ],
+    "reference": "Luscinia megarhynchos",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_sadraque",
+    "word": "SADRAQUE",
+    "normalized": "SADRAQUE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Um dos três jovens lançados na fornalha ardente.",
+    "tags": [
+      "fornalha",
+      "babilonia",
+      "fe",
+      "jovens"
+    ],
+    "reference": "Daniel 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_salamina",
+    "word": "SALAMINA",
+    "normalized": "SALAMINA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Cidade de Chipre onde Paulo e Barnabé pregaram nas sinagogas.",
+    "tags": [
+      "paulo",
+      "barnabe",
+      "chipre",
+      "sinagoga"
+    ],
+    "reference": "Atos 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_salatiel",
+    "word": "SALATIEL",
+    "normalized": "SALATIEL",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Pai de Zorobabel, na genealogia de Jesus.",
+    "tags": [
+      "zorobabel",
+      "genealogia",
+      "jesus"
+    ],
+    "reference": "Mateus 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_salmoura",
+    "word": "SALMOURA",
+    "normalized": "SALMOURA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Água muito salgada, como a de salinas.",
+    "tags": [
+      "sal",
+      "agua",
+      "salina"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_salsinha",
+    "word": "SALSINHA",
+    "normalized": "SALSINHA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Erva de folhas verdes usada para temperar, junto com a cebolinha.",
+    "tags": [
+      "erva",
+      "tempero",
+      "horta",
+      "verde"
+    ],
+    "reference": "Petroselinum crispum",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_salterio",
+    "word": "SALTÉRIO",
+    "normalized": "SALTERIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Instrumento de cordas usado para louvar a Deus nos Salmos.",
+    "tags": [
+      "musica",
+      "louvor",
+      "salmos",
+      "instrumento"
+    ],
+    "reference": "Salmos 33",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_salvacao",
+    "word": "SALVAÇÃO",
+    "normalized": "SALVACAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Livramento que Deus concede mediante a fé.",
+    "tags": [
+      "fe",
+      "graca",
+      "jesus",
+      "redencao"
+    ],
+    "reference": "Efésios 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_salvador",
+    "word": "SALVADOR",
+    "normalized": "SALVADOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Título de Jesus anunciado aos pastores em Belém.",
+    "tags": [
+      "jesus",
+      "belem",
+      "pastores",
+      "natal"
+    ],
+    "reference": "Lucas 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_sandalia",
+    "word": "SANDÁLIA",
+    "normalized": "SANDALIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Calçado que Moisés tirou diante da sarça ardente.",
+    "tags": [
+      "moises",
+      "sarca",
+      "calcado",
+      "terrasanta"
+    ],
+    "reference": "Êxodo 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_sapucaia",
+    "word": "SAPUCAIA",
+    "normalized": "SAPUCAIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore cujo fruto lembra uma urna e guarda castanhas.",
+    "tags": [
+      "arvore",
+      "fruto",
+      "castanhas",
+      "mata"
+    ],
+    "reference": "Lecythis pisonis",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_sardenha",
+    "word": "SARDENHA",
+    "normalized": "SARDENHA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Ilha italiana do Mediterrâneo, perto da Córsega.",
+    "tags": [
+      "ilha",
+      "italia",
+      "mar"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_sardinha",
+    "word": "SARDINHA",
+    "normalized": "SARDINHA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "marinho",
+    "clue": "Pequeno peixe prateado que nada em grandes cardumes no mar.",
+    "tags": [
+      "peixe",
+      "cardume",
+      "mar",
+      "oceano"
+    ],
+    "reference": "Sardina pilchardus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_satelite",
+    "word": "SATÉLITE",
+    "normalized": "SATELITE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Astro que gira em torno de um planeta, como a Lua em torno da Terra.",
+    "tags": [
+      "lua",
+      "planeta",
+      "orbita"
+    ],
+    "reference": "Astronomia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_saudacao",
+    "word": "SAUDAÇÃO",
+    "normalized": "SAUDACAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "O que Maria ouviu de Gabriel e a deixou perturbada.",
+    "tags": [
+      "maria",
+      "gabriel",
+      "anjo",
+      "natal"
+    ],
+    "reference": "Lucas 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_seleucia",
+    "word": "SELÊUCIA",
+    "normalized": "SELEUCIA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Porto de onde Barnabé e Saulo zarparam para Chipre.",
+    "tags": [
+      "barnabe",
+      "saulo",
+      "chipre",
+      "porto"
+    ],
+    "reference": "Atos 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_selumiel",
+    "word": "SELUMIEL",
+    "normalized": "SELUMIEL",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Chefe da tribo de Simeão no recenseamento do deserto.",
+    "tags": [
+      "simeao",
+      "tribo",
+      "deserto",
+      "recenseamento"
+    ],
+    "reference": "Números 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_semeador",
+    "word": "SEMEADOR",
+    "normalized": "SEMEADOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Personagem de uma parábola que lançou sementes em vários tipos de terreno.",
+    "tags": [
+      "parabola",
+      "semente",
+      "jesus",
+      "terreno"
+    ],
+    "reference": "Mateus 13",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_sentenca",
+    "word": "SENTENÇA",
+    "normalized": "SENTENCA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Decisão do juiz, como a que Pilatos pronunciou contra Jesus.",
+    "tags": [
+      "pilatos",
+      "jesus",
+      "julgamento",
+      "condenacao"
+    ],
+    "reference": "João 19",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_sepulcro",
+    "word": "SEPULCRO",
+    "normalized": "SEPULCRO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Lugar onde o corpo de Jesus foi colocado, escavado na rocha.",
+    "tags": [
+      "jesus",
+      "josedearimateia",
+      "rocha",
+      "ressurreicao"
+    ],
+    "reference": "Mateus 27",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_serelepe",
+    "word": "SERELEPE",
+    "normalized": "SERELEPE",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Esquilo brasileiro de cauda felpuda.",
+    "tags": [
+      "esquilo",
+      "brasil",
+      "cauda",
+      "mata"
+    ],
+    "reference": "Guerlinguetus brasiliensis",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_seringal",
+    "word": "SERINGAL",
+    "normalized": "SERINGAL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Mata ou plantação de seringueiras.",
+    "tags": [
+      "seringueira",
+      "borracha",
+      "amazonia"
+    ],
+    "reference": "Botânica geral",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_serpente",
+    "word": "SERPENTE",
+    "normalized": "SERPENTE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Animal que enganou Eva no jardim.",
+    "tags": [
+      "eva",
+      "eden",
+      "tentacao",
+      "jardim"
+    ],
+    "reference": "Gênesis 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_serrania",
+    "word": "SERRANIA",
+    "normalized": "SERRANIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Conjunto de serras ligadas entre si.",
+    "tags": [
+      "serras",
+      "montanhas",
+      "relevo"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_servidao",
+    "word": "SERVIDÃO",
+    "normalized": "SERVIDAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Condição dos israelitas no Egito, sob o faraó.",
+    "tags": [
+      "egito",
+      "israelitas",
+      "escravidao",
+      "farao"
+    ],
+    "reference": "Êxodo 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_sesbazar",
+    "word": "SESBAZAR",
+    "normalized": "SESBAZAR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Príncipe de Judá a quem Ciro entregou os utensílios do templo.",
+    "tags": [
+      "ciro",
+      "templo",
+      "juda",
+      "retorno"
+    ],
+    "reference": "Esdras 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_sicomoro",
+    "word": "SICÔMORO",
+    "normalized": "SICOMORO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "planta",
+    "clue": "Árvore em que Zaqueu subiu para ver Jesus passar.",
+    "tags": [
+      "zaqueu",
+      "jerico",
+      "jesus",
+      "arvore"
+    ],
+    "reference": "Lucas 19",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_silicato",
+    "word": "SILICATO",
+    "normalized": "SILICATO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Mineral de silício e oxigênio, o mais comum da crosta terrestre.",
+    "tags": [
+      "mineral",
+      "silicio",
+      "crosta"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_sinagoga",
+    "word": "SINAGOGA",
+    "normalized": "SINAGOGA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Local de culto e leitura da Lei para os judeus.",
+    "tags": [
+      "lei",
+      "culto",
+      "jesus",
+      "judeus"
+    ],
+    "reference": "Lucas 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_sinedrio",
+    "word": "SINÉDRIO",
+    "normalized": "SINEDRIO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Conselho supremo dos judeus que condenou Jesus.",
+    "tags": [
+      "jesus",
+      "caifas",
+      "conselho",
+      "julgamento"
+    ],
+    "reference": "Mateus 26",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_sintique",
+    "word": "SÍNTIQUE",
+    "normalized": "SINTIQUE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Mulher de Filipos exortada por Paulo a viver em paz com Evódia.",
+    "tags": [
+      "paulo",
+      "filipos",
+      "paz",
+      "igreja"
+    ],
+    "reference": "Filipenses 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_siracusa",
+    "word": "SIRACUSA",
+    "normalized": "SIRACUSA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Cidade da Sicília onde o navio de Paulo ficou três dias.",
+    "tags": [
+      "paulo",
+      "roma",
+      "sicilia",
+      "viagem"
+    ],
+    "reference": "Atos 28",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_soberano",
+    "word": "SOBERANO",
+    "normalized": "SOBERANO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Título dado a Deus na oração dos discípulos, como Senhor do céu e da terra.",
+    "tags": [
+      "deus",
+      "oracao",
+      "discipulos",
+      "senhor"
+    ],
+    "reference": "Atos 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_sobreiro",
+    "word": "SOBREIRO",
+    "normalized": "SOBREIRO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de cuja casca se extrai a cortiça.",
+    "tags": [
+      "arvore",
+      "cortica",
+      "casca"
+    ],
+    "reference": "Quercus suber",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_sofonias",
+    "word": "SOFONIAS",
+    "normalized": "SOFONIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Profeta do tempo do rei Josias.",
+    "tags": [
+      "profeta",
+      "josias",
+      "juda",
+      "juizo"
+    ],
+    "reference": "Sofonias 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_solimoes",
+    "word": "SOLIMÕES",
+    "normalized": "SOLIMOES",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Nome do rio Amazonas antes do encontro com o rio Negro.",
+    "tags": [
+      "rio",
+      "amazonia",
+      "negro"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_sostenes",
+    "word": "SÓSTENES",
+    "normalized": "SOSTENES",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Chefe da sinagoga de Corinto, espancado diante de Gálio.",
+    "tags": [
+      "paulo",
+      "corinto",
+      "sinagoga",
+      "galio"
+    ],
+    "reference": "Atos 18",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_sucupira",
+    "word": "SUCUPIRA",
+    "normalized": "SUCUPIRA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de madeira muito dura e sementes usadas na medicina popular.",
+    "tags": [
+      "arvore",
+      "madeira",
+      "cerrado",
+      "medicinal"
+    ],
+    "reference": "Gênero Pterodon",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_sunamita",
+    "word": "SUNAMITA",
+    "normalized": "SUNAMITA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Mulher de Suném que hospedou Eliseu e teve o filho ressuscitado.",
+    "tags": [
+      "eliseu",
+      "sunem",
+      "milagre"
+    ],
+    "reference": "2 Reis 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_suricato",
+    "word": "SURICATO",
+    "normalized": "SURICATO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Pequeno mamífero africano que fica de pé para vigiar.",
+    "tags": [
+      "mamifero",
+      "africa",
+      "vigia",
+      "deserto"
+    ],
+    "reference": "Suricata suricatta",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_surucucu",
+    "word": "SURUCUCU",
+    "normalized": "SURUCUCU",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Maior serpente peçonhenta das Américas, de florestas úmidas.",
+    "tags": [
+      "cobra",
+      "veneno",
+      "floresta",
+      "serpente"
+    ],
+    "reference": "Lachesis muta",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_taanaque",
+    "word": "TAANAQUE",
+    "normalized": "TAANAQUE",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Cidade de Canaã junto às águas de Megido, citada na canção de Débora.",
+    "tags": [
+      "debora",
+      "megido",
+      "canto"
+    ],
+    "reference": "Juízes 5",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_talvegue",
+    "word": "TALVEGUE",
+    "normalized": "TALVEGUE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Linha mais funda de um vale ou do leito de um rio.",
+    "tags": [
+      "vale",
+      "rio",
+      "relevo"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_tamandua",
+    "word": "TAMANDUÁ",
+    "normalized": "TAMANDUA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Mamífero de focinho longo e língua fina que se alimenta de formigas e cupins.",
+    "tags": [
+      "mamifero",
+      "formigas",
+      "cerrado",
+      "brasil"
+    ],
+    "reference": "Myrmecophaga tridactyla",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_tamboril",
+    "word": "TAMBORIL",
+    "normalized": "TAMBORIL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "arvore",
+    "clue": "Árvore de copa larga e vagem em forma de orelha.",
+    "tags": [
+      "arvore",
+      "copa",
+      "vagem",
+      "sombra"
+    ],
+    "reference": "Enterolobium contortisiliquum",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_tansagem",
+    "word": "TANSAGEM",
+    "normalized": "TANSAGEM",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "planta",
+    "clue": "Erva de folhas largas usada em remédios caseiros.",
+    "tags": [
+      "erva",
+      "folhas",
+      "medicinal"
+    ],
+    "reference": "Plantago major",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_tapereba",
+    "word": "TAPEREBÁ",
+    "normalized": "TAPEREBA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fruto",
+    "clue": "Nome amazônico do cajá, fruto amarelo e aromático.",
+    "tags": [
+      "fruta",
+      "amazonia",
+      "amarelo",
+      "aroma"
+    ],
+    "reference": "Spondias mombin",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_tatubola",
+    "word": "TATU-BOLA",
+    "normalized": "TATUBOLA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Tatu que se enrola como uma bola para se defender.",
+    "tags": [
+      "tatu",
+      "bola",
+      "defesa",
+      "caatinga"
+    ],
+    "reference": "Tolypeutes tricinctus",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_taturana",
+    "word": "TATURANA",
+    "normalized": "TATURANA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Lagarta peluda cujo contato provoca queimação.",
+    "tags": [
+      "lagarta",
+      "pelos",
+      "queimadura",
+      "mariposa"
+    ],
+    "reference": "Gênero Lonomia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_temanita",
+    "word": "TEMANITA",
+    "normalized": "TEMANITA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "povo",
+    "clue": "Natural de Temã, como Elifaz, amigo de Jó.",
+    "tags": [
+      "elifaz",
+      "jo",
+      "amigos",
+      "povo"
+    ],
+    "reference": "Jó 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_temporal",
+    "word": "TEMPORAL",
+    "normalized": "TEMPORAL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Tempestade forte com chuva, vento e trovões.",
+    "tags": [
+      "tempestade",
+      "chuva",
+      "vento",
+      "raio"
+    ],
+    "reference": "Termo geral de ciências naturais",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_tentacao",
+    "word": "TENTAÇÃO",
+    "normalized": "TENTACAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Prova que atrai ao mal, mencionada no Pai-Nosso.",
+    "tags": [
+      "painosso",
+      "jesus",
+      "deserto",
+      "mal"
+    ],
+    "reference": "Mateus 6",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_tentador",
+    "word": "TENTADOR",
+    "normalized": "TENTADOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Título do diabo quando se aproximou de Jesus no deserto.",
+    "tags": [
+      "diabo",
+      "jesus",
+      "deserto",
+      "tentacao"
+    ],
+    "reference": "Mateus 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_tetrarca",
+    "word": "TETRARCA",
+    "normalized": "TETRARCA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Governador de uma quarta parte de um território, como Herodes e Filipe.",
+    "tags": [
+      "herodes",
+      "filipe",
+      "lisanias",
+      "governo"
+    ],
+    "reference": "Lucas 3",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_ticotico",
+    "word": "TICO-TICO",
+    "normalized": "TICOTICO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Pequena ave de topete e papo claro, muito comum em quintais.",
+    "tags": [
+      "ave",
+      "pequena",
+      "topete",
+      "quintal"
+    ],
+    "reference": "Zonotrichia capensis",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_tormenta",
+    "word": "TORMENTA",
+    "normalized": "TORMENTA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Tempestade violenta, com vento forte e chuva.",
+    "tags": [
+      "tempestade",
+      "vento",
+      "chuva"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_tormento",
+    "word": "TORMENTO",
+    "normalized": "TORMENTO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Sofrimento do rico no Hades, na parábola de Lázaro.",
+    "tags": [
+      "rico",
+      "lazaro",
+      "hades",
+      "parabola"
+    ],
+    "reference": "Lucas 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_torrente",
+    "word": "TORRENTE",
+    "normalized": "TORRENTE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Corrente de água rápida e impetuosa.",
+    "tags": [
+      "agua",
+      "rio",
+      "correnteza",
+      "forca"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_toupeira",
+    "word": "TOUPEIRA",
+    "normalized": "TOUPEIRA",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Pequeno mamífero que vive em galerias subterrâneas.",
+    "tags": [
+      "mamifero",
+      "subterraneo",
+      "tuneis",
+      "solo"
+    ],
+    "reference": "Família Talpidae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_tradicao",
+    "word": "TRADIÇÃO",
+    "normalized": "TRADICAO",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Prática dos anciãos que Jesus criticou por anular a Palavra de Deus.",
+    "tags": [
+      "jesus",
+      "fariseus",
+      "anciaos",
+      "lei"
+    ],
+    "reference": "Marcos 7",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_tribunal",
+    "word": "TRIBUNAL",
+    "normalized": "TRIBUNAL",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "lugar",
+    "clue": "Local onde o procônsul Gálio recusou julgar Paulo, em Corinto.",
+    "tags": [
+      "paulo",
+      "galio",
+      "corinto",
+      "julgamento"
+    ],
+    "reference": "Atos 18",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_tristeza",
+    "word": "TRISTEZA",
+    "normalized": "TRISTEZA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Sentimento que Jesus disse que se converteria em alegria para os discípulos.",
+    "tags": [
+      "jesus",
+      "discipulos",
+      "alegria"
+    ],
+    "reference": "João 16",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_trombeta",
+    "word": "TROMBETA",
+    "normalized": "TROMBETA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "objeto",
+    "clue": "Instrumento que convocava o povo e anunciava a guerra e as festas.",
+    "tags": [
+      "israel",
+      "guerra",
+      "festas",
+      "jerico"
+    ],
+    "reference": "Números 10",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_trovoada",
+    "word": "TROVOADA",
+    "normalized": "TROVOADA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Série de trovões e relâmpagos durante a tempestade.",
+    "tags": [
+      "trovao",
+      "raio",
+      "tempestade"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_tuberosa",
+    "word": "TUBEROSA",
+    "normalized": "TUBEROSA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "flor",
+    "clue": "Flor branca de perfume muito intenso, que se abre à noite.",
+    "tags": [
+      "flor",
+      "branca",
+      "perfume",
+      "noite"
+    ],
+    "reference": "Polianthes tuberosa",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_tucanucu",
+    "word": "TUCANUÇU",
+    "normalized": "TUCANUCU",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Maior tucano do Brasil, de grande bico alaranjado.",
+    "tags": [
+      "ave",
+      "bico",
+      "tucano",
+      "pantanal"
+    ],
+    "reference": "Ramphastos toco",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_turquesa",
+    "word": "TURQUESA",
+    "normalized": "TURQUESA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Pedra azul-esverdeada usada em joias.",
+    "tags": [
+      "pedra",
+      "azul",
+      "joia"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_uirapuru",
+    "word": "UIRAPURU",
+    "normalized": "UIRAPURU",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Pequena ave amazônica cujo canto é cercado de lendas.",
+    "tags": [
+      "ave",
+      "canto",
+      "amazonia",
+      "lenda"
+    ],
+    "reference": "Cyphorhinus arada",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_universo",
+    "word": "UNIVERSO",
+    "normalized": "UNIVERSO",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Conjunto de tudo o que existe no espaço, com astros e galáxias.",
+    "tags": [
+      "espaco",
+      "estrelas",
+      "galaxias"
+    ],
+    "reference": "Astronomia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_vagalume",
+    "word": "VAGALUME",
+    "normalized": "VAGALUME",
+    "length": 8,
+    "category": "animais",
+    "subtype": "aereo",
+    "clue": "Inseto que emite luz própria à noite.",
+    "tags": [
+      "inseto",
+      "luz",
+      "noite",
+      "besouro"
+    ],
+    "reference": "Família Lampyridae",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_vencedor",
+    "word": "VENCEDOR",
+    "normalized": "VENCEDOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Aquele a quem Cristo promete dar de comer da árvore da vida, no Apocalipse.",
+    "tags": [
+      "apocalipse",
+      "arvoredavida",
+      "promessa"
+    ],
+    "reference": "Apocalipse 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_vendaval",
+    "word": "VENDAVAL",
+    "normalized": "VENDAVAL",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Vento muito forte e violento.",
+    "tags": [
+      "vento",
+      "tempestade",
+      "forca"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_ventania",
+    "word": "VENTANIA",
+    "normalized": "VENTANIA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "fenomeno",
+    "clue": "Vento forte e contínuo.",
+    "tags": [
+      "vento",
+      "forca",
+      "tempestade"
+    ],
+    "reference": "Meteorologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_vergonha",
+    "word": "VERGONHA",
+    "normalized": "VERGONHA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Sentimento que Adão e Eva não tinham antes da queda.",
+    "tags": [
+      "adao",
+      "eva",
+      "eden",
+      "nudez"
+    ],
+    "reference": "Gênesis 2",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_vertente",
+    "word": "VERTENTE",
+    "normalized": "VERTENTE",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Declive de uma montanha por onde correm as águas.",
+    "tags": [
+      "montanha",
+      "agua",
+      "encosta"
+    ],
+    "reference": "Geografia física",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_vingador",
+    "word": "VINGADOR",
+    "normalized": "VINGADOR",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Título de Deus contra quem prejudica o irmão, segundo Paulo.",
+    "tags": [
+      "paulo",
+      "deus",
+      "justica",
+      "tessalonicenses"
+    ],
+    "reference": "1 Tessalonicenses 4",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_vinganca",
+    "word": "VINGANÇA",
+    "normalized": "VINGANCA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Retribuição que, segundo Paulo, pertence ao Senhor e não aos homens.",
+    "tags": [
+      "paulo",
+      "romanos",
+      "justica",
+      "senhor"
+    ],
+    "reference": "Romanos 12",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_virtuosa",
+    "word": "VIRTUOSA",
+    "normalized": "VIRTUOSA",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "conceito",
+    "clue": "Adjetivo da mulher cujo valor, segundo Provérbios, excede o de rubis.",
+    "tags": [
+      "proverbios",
+      "mulher",
+      "valor",
+      "rubis"
+    ],
+    "reference": "Provérbios 31",
+    "sourceUrl": ""
+  },
+  {
+    "id": "pla_vocoroca",
+    "word": "VOÇOROCA",
+    "normalized": "VOCOROCA",
+    "length": 8,
+    "category": "plantas_natureza",
+    "subtype": "elemento",
+    "clue": "Grande buraco aberto no solo pela erosão.",
+    "tags": [
+      "erosao",
+      "solo",
+      "buraco",
+      "chuva"
+    ],
+    "reference": "Geologia",
+    "sourceUrl": ""
+  },
+  {
+    "id": "bib_zacarias",
+    "word": "ZACARIAS",
+    "normalized": "ZACARIAS",
+    "length": 8,
+    "category": "biblicas",
+    "subtype": "personagem",
+    "clue": "Sacerdote, pai de João Batista.",
+    "tags": [
+      "sacerdote",
+      "joaobatista",
+      "isabel",
+      "templo"
+    ],
+    "reference": "Lucas 1",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ani_zorrilho",
+    "word": "ZORRILHO",
+    "normalized": "ZORRILHO",
+    "length": 8,
+    "category": "animais",
+    "subtype": "terrestre",
+    "clue": "Mamífero que libera líquido malcheiroso para se defender.",
+    "tags": [
+      "mamifero",
+      "cheiro",
+      "defesa"
+    ],
+    "reference": "Família Mephitidae",
+    "sourceUrl": ""
+  }
+]

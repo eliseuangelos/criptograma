@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "4": {
+      "total": 269,
+      "biblicas": 167,
+      "animais": 34,
+      "plantas_natureza": 68
+    },
+    "5": {
+      "total": 558,
+      "biblicas": 331,
+      "animais": 73,
+      "plantas_natureza": 154
+    },
+    "6": {
+      "total": 547,
+      "biblicas": 306,
+      "animais": 90,
+      "plantas_natureza": 151
+    },
+    "7": {
+      "total": 548,
+      "biblicas": 301,
+      "animais": 65,
+      "plantas_natureza": 182
+    },
+    "8": {
+      "total": 501,
+      "biblicas": 235,
+      "animais": 75,
+      "plantas_natureza": 191
+    }
+  },
+  "shortfalls": [],
+  "errors": 0
+}

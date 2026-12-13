@@ -1,0 +1,28 @@
+#category=animais
+word;subtype;clue;tags;reference;sourceUrl
+MAÇARICO;aereo;Ave pernalta de bico longo e curvo, que anda em praias e lamaçais.;ave,praia,bico,migratoria;Gênero Numenius
+BATUÍRA;aereo;Pequena ave de praia de patas finas, que corre à beira d'água.;ave,praia,pequena,corrida;Gênero Charadrius
+PETREL;marinho;Ave marinha que raramente chega à costa.;ave,mar,oceano,voo;Família Procellariidae
+ANHUMA;aereo;Ave de grande porte com esporões nas asas, comum em brejos.;ave,brejo,esporao,brasil;Anhima cornuta
+JAPIIM;aereo;Ave preta e amarela que faz ninhos pendurados em árvores.;ave,ninho,amarelo,preto;Família Icteridae
+JABURU;aereo;Grande ave pernalta de bico longo, parente do tuiuiú.;ave,pernalta,bico,pantanal;Mycteria americana
+IRERÊ;aereo;Pato de voz assobiada, comum em lagoas.;pato,lagoa,assobio;Dendrocygna viduata
+ALIGÁTOR;terrestre;Réptil da família do jacaré, de focinho largo, da América do Norte e da China.;reptil,jacare,america do norte;Gênero Alligator
+ANACONDA;terrestre;Grande serpente aquática sul-americana, também chamada sucuri.;cobra,sucuri,rio,constritora;Eunectes murinus
+NOVILHO;terrestre;Boi jovem, ainda não adulto.;boi,gado,jovem,fazenda;Bos taurus
+BORREGO;terrestre;Cordeiro de menos de um ano.;ovelha,cordeiro,jovem,fazenda;Ovis aries
+GARROTE;terrestre;Boi jovem de dois a três anos.;boi,gado,jovem,fazenda;Bos taurus
+ARAPUÁ;aereo;Abelha sem ferrão que faz grandes ninhos escuros em árvores.;abelha,ninho,arvore,inseto;Trigona spinipes
+ARATU;terrestre;Caranguejo de manguezal de patas vermelhas.;caranguejo,mangue,vermelho;Goniopsis cruentata
+MICO-LEÃO;terrestre;Pequeno primata de juba dourada, símbolo da mata atlântica.;primata,dourado,mata atlantica,ameacado;Leontopithecus rosalia
+TATU-BOLA;terrestre;Tatu que se enrola como uma bola para se defender.;tatu,bola,defesa,caatinga;Tolypeutes tricinctus
+PEIXE-BOI;marinho;Mamífero aquático herbívoro de corpo arredondado e lábios móveis.;mamifero,herbivoro,mar,estuario;Trichechus manatus
+ÁGUA-VIVA;marinho;Animal marinho de corpo gelatinoso e tentáculos que queimam.;medusa,tentaculos,mar,queimadura;Filo Cnidaria
+TICO-TICO;aereo;Pequena ave de topete e papo claro, muito comum em quintais.;ave,pequena,topete,quintal;Zonotrichia capensis
+PATO-REAL;aereo;Pato selvagem, ancestral do pato doméstico, de macho de cabeça verde.;pato,selvagem,verde;Anas platyrhynchos
+JOÃO-BOBO;aereo;Ave de aparência atarracada que fica parada em galhos por muito tempo.;ave,galho,parada,brasil;Gênero Nystalus
+ANU-PRETO;aereo;Ave preta de bando, de bico alto e voo desajeitado.;ave,bando,preto,bico;Crotophaga ani
+PEIXE-LUA;marinho;Peixe oceânico enorme e achatado, de corpo arredondado.;peixe,oceano,achatado,grande;Mola mola
+PEIXE-REI;marinho;Peixe prateado de corpo fino, comum no sul do Brasil.;peixe,prateado,sul,pesca;Gênero Odontesthes
+BEM-TE-VI;aereo;Ave de peito amarelo cujo canto parece dizer seu nome.;ave,canto,amarelo,quintal;Pitangus sulphuratus
+PICA-PAU;aereo;Ave de bico forte que bica troncos em busca de insetos.;ave,bico,tronco,insetos;Família Picidae

@@ -1,0 +1,30 @@
+#category=plantas_natureza
+word;subtype;clue;tags;reference;sourceUrl
+CIDREIRA;planta;Planta de cheiro cítrico muito usada em chás caseiros para acalmar e ajudar a dormir.;erva,cha,calmante,cheiro;Lippia alba
+GERGELIM;planta;Planta de cujas sementes se extrai óleo e se faz pasta.;sementes,oleo,pasta;Sesamum indicum
+PATCHULI;planta;Planta aromática da qual se extrai um óleo usado em perfumes.;aroma,oleo,perfume;Pogostemon cablin
+LOUREIRO;arvore;Árvore de folhas aromáticas usadas como tempero.;folhas,tempero,aroma;Laurus nobilis
+JAMBEIRO;arvore;Árvore que produz o jambo.;arvore,jambo,fruta,tropical;Syzygium malaccense
+MAMOEIRO;arvore;Árvore que produz o mamão.;arvore,mamao,fruta,tropical;Carica papaya
+FRUTEIRA;arvore;Árvore que dá frutos comestíveis.;arvore,frutos,pomar;Botânica geral
+ARVOREDO;elemento;Conjunto de árvores, bosque.;arvores,bosque,mata;Botânica geral
+DELFÍNIO;flor;Planta de flores azuis ou roxas em espigas altas.;flor,azul,espigas,jardim;Gênero Delphinium
+ALFAZEMA;flor;Outro nome da lavanda, erva de perfume suave.;lavanda,perfume,roxo;Lavandula angustifolia
+LATERITA;elemento;Solo avermelhado e rico em ferro, comum nos trópicos.;solo,vermelho,ferro,tropico;Geologia
+SATÉLITE;elemento;Astro que gira em torno de um planeta, como a Lua em torno da Terra.;lua,planeta,orbita;Astronomia
+CONFREI;planta;Planta medicinal de folhas largas e ásperas.;medicinal,folhas,erva;Symphytum officinale
+LINHAÇA;planta;Semente do linho, rica em fibras.;semente,linho,fibras;Linum usitatissimum
+CÂNHAMO;planta;Planta de fibras resistentes usadas em cordas e tecidos.;fibra,corda,tecido;Cannabis sativa
+PALMITO;planta;Miolo tenro de certas palmeiras, comestível.;palmeira,miolo,comestivel;Família Arecaceae
+MACELA;planta;Planta de flores amarelas usadas em chá.;erva,cha,amarela,flor;Achyrocline satureioides
+URTIGA;planta;Planta cujas folhas têm pelos que queimam ao toque.;folhas,pelos,queimar;Gênero Urtica
+ZIMBRO;arvore;Arbusto de frutinhos azulados usados para dar sabor ao gim.;arbusto,fruto azul,sabor;Gênero Juniperus
+CANOLA;planta;Planta de flores amarelas da qual se extrai óleo de cozinha.;flor amarela,oleo,lavoura;Brassica napus
+MAMONA;planta;Planta de cujas sementes se extrai o óleo de rícino.;semente,oleo,ricino;Ricinus communis
+PAPIRO;planta;Planta aquática de cujo caule os egípcios faziam um tipo de papel.;egito,agua,papel,caule;Cyperus papyrus
+ACELGA;planta;Hortaliça de folhas largas e talos brancos ou coloridos.;horta,folhas,talos,verde;Beta vulgaris
+ÁLAMO;arvore;Árvore alta de folhas trêmulas, parente do choupo.;arvore,alta,folhas,choupo;Gênero Populus
+LARIÇO;arvore;Conífera cujas folhas em forma de agulha caem no outono.;conifera,agulhas,outono;Gênero Larix
+BORDO;arvore;Árvore cujas folhas ficam vermelhas no outono e cuja seiva dá xarope.;arvore,vermelho,outono,xarope;Gênero Acer
+ÉBANO;arvore;Árvore de madeira negra, dura e valiosa.;arvore,madeira,negra,valiosa;Diospyros ebenum
+JUTA;planta;Planta de cujas fibras se fazem sacos e cordas.;fibra,saco,corda;Corchorus capsularis

@@ -1,0 +1,48 @@
+#category=plantas_natureza
+word;subtype;clue;tags;reference;sourceUrl
+TAPEREBÁ;fruto;Nome amazônico do cajá, fruto amarelo e aromático.;fruta,amazonia,amarelo,aroma;Spondias mombin
+PATAUÁ;arvore;Palmeira amazônica de frutos roxos que dão um suco gorduroso.;palmeira,amazonia,fruto,roxo;Oenocarpus bataua
+INAJÁ;arvore;Palmeira amazônica de cachos de frutos comestíveis.;palmeira,amazonia,cacho;Attalea maripa
+MURUMURU;arvore;Palmeira amazônica de cujas sementes se extrai uma manteiga usada em cosméticos.;palmeira,amazonia,manteiga;Astrocaryum murumuru
+ANDIROBA;arvore;Árvore amazônica de cujas sementes se extrai um óleo repelente de insetos.;arvore,amazonia,oleo,repelente;Carapa guianensis
+SERINGAL;planta;Mata ou plantação de seringueiras.;seringueira,borracha,amazonia;Botânica geral
+BABAÇUAL;planta;Mata de palmeiras de babaçu.;palmeira,babacu,maranhao;Botânica geral
+ALGODOAL;planta;Plantação de algodão.;algodao,lavoura,fibra;Botânica geral
+FEIJOAL;planta;Plantação de feijão.;feijao,lavoura,horta;Botânica geral
+PINDAÍBA;arvore;Árvore de varas flexíveis, usadas antigamente como varas de pescar.;arvore,varas,pesca;Gênero Xylopia
+SILICATO;elemento;Mineral de silício e oxigênio, o mais comum da crosta terrestre.;mineral,silicio,crosta;Geologia
+MINERAL;elemento;Substância natural sólida e inorgânica que forma as rochas.;rocha,natural,solido;Geologia
+MINÉRIO;elemento;Rocha de onde se extrai um metal.;rocha,metal,mina;Geologia
+PACÍFICO;elemento;Maior oceano do mundo, entre a Ásia e as Américas.;oceano,mar,agua;Geografia física
+ÍNDICO;elemento;Oceano entre a África e a Austrália, de águas quentes.;oceano,mar,agua quente;Geografia física
+ÁRTICO;elemento;Oceano gelado do polo norte.;oceano,gelo,polo;Geografia física
+CARIBE;elemento;Mar de águas quentes e cristalinas entre as Américas.;mar,agua quente,ilhas;Geografia física
+AMAZONAS;elemento;Maior rio do mundo em volume de água, que cruza o norte do Brasil.;rio,amazonia,brasil;Geografia física
+SOLIMÕES;elemento;Nome do rio Amazonas antes do encontro com o rio Negro.;rio,amazonia,negro;Geografia física
+PARAGUAI;elemento;Rio que atravessa o Pantanal.;rio,pantanal,brasil;Geografia física
+PARNAÍBA;elemento;Rio que separa o Piauí do Maranhão.;rio,nordeste,piaui;Geografia física
+ARAGUAIA;elemento;Grande rio do Brasil central, que divide estados e se une ao Tocantins.;rio,brasil central,tocantins;Geografia física
+XINGU;elemento;Rio da Amazônia que abriga um parque indígena famoso.;rio,amazonia,indigena;Geografia física
+TAPAJÓS;elemento;Rio da Amazônia de águas verde-azuladas e praias de areia clara.;rio,amazonia,praia;Geografia física
+URUGUAI;elemento;Rio da região Sul do Brasil, na fronteira com a Argentina.;rio,sul,fronteira;Geografia física
+PARANÁ;elemento;Rio que dá nome a um estado brasileiro e banha o sul do país.;rio,sul,brasil;Geografia física
+IGUAÇU;elemento;Rio famoso por suas cataratas, no Paraná.;rio,cataratas,parana;Geografia física
+TIETÊ;elemento;Rio paulista que atravessa a capital do estado.;rio,sao paulo,brasil;Geografia física
+HIMALAIA;elemento;Cordilheira mais alta do mundo, na Ásia.;montanha,asia,gelo;Geografia física
+EVEREST;elemento;Pico mais alto do mundo.;montanha,pico,himalaia;Geografia física
+ALPES;elemento;Cadeia de montanhas da Europa central.;montanha,europa,neve;Geografia física
+ANDES;elemento;Cordilheira que acompanha a costa oeste da América do Sul.;montanha,america do sul,cordilheira;Geografia física
+PIRINEUS;elemento;Cadeia de montanhas entre a França e a Espanha.;montanha,europa,fronteira;Geografia física
+CÁUCASO;elemento;Cordilheira entre o mar Negro e o mar Cáspio.;montanha,europa,asia;Geografia física
+ROCHOSAS;elemento;Cadeia de montanhas do oeste da América do Norte.;montanha,america do norte;Geografia física
+VESÚVIO;elemento;Vulcão italiano que destruiu Pompeia.;vulcao,italia,erupcao;Geografia física
+ETNA;elemento;Vulcão ativo da Sicília.;vulcao,sicilia,italia;Geografia física
+KRAKATOA;elemento;Vulcão indonésio cuja erupção em 1883 foi ouvida a milhares de quilômetros.;vulcao,indonesia,erupcao;Geografia física
+SAARA;elemento;Maior deserto quente do mundo, na África.;deserto,africa,areia;Geografia física
+GOBI;elemento;Deserto frio da Mongólia e do norte da China.;deserto,asia,frio;Geografia física
+ATACAMA;elemento;Deserto do Chile, um dos mais secos do mundo.;deserto,chile,seco;Geografia física
+KALAHARI;elemento;Deserto do sul da África.;deserto,africa,seca;Geografia física
+SARDENHA;elemento;Ilha italiana do Mediterrâneo, perto da Córsega.;ilha,italia,mar;Geografia física
+ISLÂNDIA;elemento;Ilha vulcânica do Atlântico Norte, de geleiras e gêiseres.;ilha,vulcao,gelo;Geografia física
+SICÍLIA;elemento;Maior ilha do Mediterrâneo, onde fica um vulcão ativo.;ilha,vulcao,mediterraneo;Geografia física
+MARAJÓ;elemento;Imensa ilha na foz do rio Amazonas.;ilha,amazonas,para;Geografia física

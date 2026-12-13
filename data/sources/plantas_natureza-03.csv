@@ -1,0 +1,158 @@
+#category=plantas_natureza
+word;subtype;clue;tags;reference;sourceUrl
+FIGO;fruto;Fruta de polpa doce e muitas sementinhas, que nasce da figueira.;fruta,figueira,doce,pomar;Ficus carica
+LIMA;fruto;Fruta cítrica de sabor suave, parente do limão.;fruta,citrico,limao,suco;Citrus limetta
+KIWI;fruto;Fruta de casca peluda e polpa verde cheia de sementes pretas.;fruta,verde,peluda,vitamina;Actinidia deliciosa
+UMBU;fruto;Fruta do sertão nordestino, de polpa ácida e suculenta.;fruta,sertao,nordeste,acida;Spondias tuberosa
+CAJÁ;fruto;Fruta amarela de aroma forte, usada em sucos e sorvetes no Nordeste.;fruta,nordeste,amarelo,suco;Spondias mombin
+INGÁ;fruto;Vagem cuja polpa branca e doce parece algodão.;fruta,vagem,algodao,arvore;Gênero Inga
+AVELÃ;fruto;Semente comestível de casca marrom, usada em chocolates.;semente,chocolate,noz,casca;Corylus avellana
+ARAÇÁ;fruto;Fruta parecida com a goiaba, de polpa ácida e aromática.;fruta,goiaba,acida,brasil;Gênero Psidium
+PEQUI;fruto;Fruto do cerrado de aroma forte, típico de Goiás e Minas Gerais.;fruta,cerrado,goias,aroma;Caryocar brasiliense
+SAPOTI;fruto;Fruta de casca marrom e polpa macia e muito doce.;fruta,doce,marrom,tropical;Manilkara zapota
+POMELO;fruto;Maior das frutas cítricas, de casca grossa e gomos suculentos.;fruta,citrico,grande,gomos;Citrus maxima
+AMÊNDOA;fruto;Semente oval de uma árvore, comum em doces e bolos.;semente,doce,noz,arvore;Prunus dulcis
+PISTACHE;fruto;Semente verde de casca dura que se abre sozinha, comum em sorvetes.;semente,verde,noz,sorvete;Pistacia vera
+JAMELÃO;fruto;Árvore de frutos roxos que mancham a boca e as calçadas.;fruta,roxo,arvore,mancha;Syzygium cumini
+CAMBUCÁ;fruto;Fruto pequeno e amarelo da mata atlântica, de sabor ácido.;fruta,mata atlantica,amarelo;Plinia edulis
+BERTALHA;planta;Hortaliça de folhas carnudas e caule trepador.;horta,folhas,trepadeira,verde;Anredera cordifolia
+CARURU;planta;Hortaliça de folhas escuras usada em pratos tradicionais.;horta,folhas,verde,prato;Gênero Amaranthus
+JAMBU;planta;Erva amazônica que causa formigamento na boca.;erva,amazonia,formigamento,tempero;Acmella oleracea
+TAIOBA;planta;Planta de grandes folhas comestíveis, comum no Brasil.;horta,folhas,tubérculo,brasil;Gênero Xanthosoma
+CHUCHU;fruto;Fruto verde de polpa macia, muito usado em cozidos.;legume,horta,verde,cozido;Sechium edule
+RABANETE;planta;Raiz pequena, vermelha por fora e picante, comum em saladas.;raiz,horta,salada,picante;Raphanus sativus
+SALSÃO;planta;Hortaliça de talos crocantes e aromáticos.;horta,talos,salada,aroma;Apium graveolens
+ESCAROLA;planta;Hortaliça de folhas crespas e levemente amargas.;horta,folhas,salada,amargo;Cichorium endivia
+ENDRO;planta;Erva aromática de folhas finas, usada em conservas e peixes.;erva,tempero,aroma,horta;Anethum graveolens
+FUNCHO;planta;Erva aromática de sabor parecido com o do anis.;erva,anis,aroma,horta;Foeniculum vulgare
+ANIS;planta;Erva de sementes aromáticas usadas em chás e licores.;erva,sementes,cha,aroma;Pimpinella anisum
+CÚRCUMA;planta;Raiz de cor alaranjada usada como tempero e corante.;raiz,tempero,laranja,especiaria;Curcuma longa
+COMINHO;planta;Semente aromática usada como tempero em muitos pratos.;semente,tempero,aroma,especiaria;Cuminum cyminum
+ALFAVACA;planta;Erva aromática da família do manjericão.;erva,aroma,tempero,horta;Gênero Ocimum
+MELISSA;planta;Erva de cheiro de limão cujo nome grego significa abelha, usada em chás calmantes.;erva,cha,calmante,aroma;Melissa officinalis
+BABOSA;planta;Planta de folhas carnudas cujo gel é usado para queimaduras.;gel,folhas,queimadura,medicinal;Aloe vera
+ARNICA;planta;Planta de flores amarelas usada em pomadas para dores e contusões.;medicinal,flor,pomada,amarela;Arnica montana
+ALOE;planta;Planta de folhas carnudas com gel usado em cuidados com a pele.;gel,folhas,pele,medicinal;Aloe vera
+GUACO;planta;Trepadeira de folhas usadas em xaropes caseiros.;trepadeira,xarope,medicinal;Gênero Mikania
+PICÃO;planta;Erva de sementes com pontas que grudam na roupa.;erva,sementes,campo,daninha;Bidens pilosa
+MATO;planta;Vegetação rasteira e fechada que cresce sem cuidado.;vegetacao,campo,verde;Botânica geral
+RAIZ;planta;Parte da planta que fica sob a terra e absorve água e sais.;planta,terra,agua,absorcao;Botânica geral
+RAMO;planta;Pequeno galho de onde saem folhas e flores.;galho,folhas,arvore;Botânica geral
+TALO;planta;Haste que sustenta folhas e flores de uma planta.;haste,folhas,caule;Botânica geral
+CAULE;planta;Parte da planta que sustenta as folhas e leva a seiva.;haste,seiva,sustentacao;Botânica geral
+SEIVA;planta;Líquido que circula pelo interior das plantas, levando nutrientes.;planta,liquido,nutrientes;Botânica geral
+FRUTO;planta;Parte da planta que protege as sementes, depois da flor.;semente,flor,planta,colheita;Botânica geral
+BROTO;planta;Início de uma nova planta ou ramo, que acaba de nascer.;nascimento,planta,verde,primavera;Botânica geral
+CASCA;planta;Revestimento externo de troncos, frutos e sementes.;tronco,fruto,protecao;Botânica geral
+HASTE;planta;Parte alongada que sustenta uma flor ou uma folha.;flor,caule,sustentacao;Botânica geral
+COPA;planta;Parte alta da árvore, formada pelos galhos e folhas.;arvore,sombra,folhas,galhos;Botânica geral
+PÓLEN;planta;Pó fino produzido pelas flores, levado pelas abelhas e pelo vento.;flor,abelhas,vento,polinizacao;Botânica geral
+NÉCTAR;planta;Líquido doce que as flores produzem e de que as abelhas fazem mel.;flor,abelhas,mel,doce;Botânica geral
+ESTAME;planta;Parte masculina da flor, que produz o pólen.;flor,polen,reproducao;Botânica geral
+PISTILO;planta;Parte feminina da flor, onde se formam as sementes.;flor,sementes,reproducao;Botânica geral
+SÉPALA;planta;Pequena folha verde que protege o botão da flor.;flor,botao,protecao;Botânica geral
+OVÁRIO;planta;Parte da flor que se transforma em fruto.;flor,fruto,reproducao;Botânica geral
+POLPA;planta;Parte macia e suculenta de um fruto.;fruta,macia,suco;Botânica geral
+CAROÇO;planta;Semente dura e grande no interior de certos frutos.;fruta,semente,dura;Botânica geral
+CACHO;planta;Conjunto de frutos ou flores presos ao mesmo talo.;uva,banana,flores;Botânica geral
+BAGO;planta;Cada fruto pequeno e redondo de um cacho de uva.;uva,cacho,vinho;Botânica geral
+GRÃO;planta;Semente pequena e dura de cereais e leguminosas.;cereal,semente,lavoura;Botânica geral
+LIANA;planta;Trepadeira de caule lenhoso das florestas tropicais.;floresta,trepadeira,cipo;Botânica geral
+CIPÓ;planta;Planta trepadeira de caule longo e flexível.;floresta,trepadeira,flexivel;Botânica geral
+HERA;planta;Trepadeira que se agarra a muros e troncos.;trepadeira,muro,verde;Hedera helix
+AVENCA;planta;Samambaia delicada de folhas em leque, comum em vasos.;samambaia,vaso,folhas;Gênero Adiantum
+XAXIM;planta;Samambaiaçu de tronco fibroso, usado em vasos.;samambaia,tronco,vaso;Gênero Dicksonia
+AGAVE;planta;Planta de folhas carnudas e pontudas, da qual se faz a tequila.;folhas,tequila,deserto;Gênero Agave
+ANGELIM;arvore;Árvore da mata de madeira resistente.;arvore,mata,madeira;Gênero Andira
+ARARIBÁ;arvore;Árvore da mata atlântica de madeira nobre.;arvore,mata,madeira;Gênero Centrolobium
+BRAÚNA;arvore;Árvore de madeira escura e muito dura.;arvore,madeira,escura,dura;Melanoxylon brauna
+CAROBA;arvore;Árvore de flores roxas, usada na medicina popular.;arvore,flores,roxo,medicinal;Gênero Jacaranda
+CUMARU;arvore;Árvore amazônica de sementes aromáticas.;arvore,amazonia,aroma,sementes;Dipteryx odorata
+EMBAÚBA;arvore;Árvore de folhas largas, abrigo preferido das preguiças.;arvore,folhas,preguica,mata;Gênero Cecropia
+FAVEIRA;arvore;Grande árvore de vagens compridas e copa ampla.;arvore,vagens,copa,amazonia;Gênero Parkia
+MARUPÁ;arvore;Árvore amazônica de madeira leve e clara.;arvore,amazonia,madeira,leve;Simarouba amara
+MUNGUBA;arvore;Árvore de flores grandes e sementes comestíveis, de beira de rio.;arvore,flores,rio,sementes;Pachira aquatica
+SAPUCAIA;arvore;Árvore cujo fruto lembra uma urna e guarda castanhas.;arvore,fruto,castanhas,mata;Lecythis pisonis
+SUCUPIRA;arvore;Árvore de madeira muito dura e sementes usadas na medicina popular.;arvore,madeira,cerrado,medicinal;Gênero Pterodon
+JERIVÁ;arvore;Palmeira comum em jardins e matas, de frutos alaranjados.;palmeira,jardim,mata,fruto;Syagrus romanzoffiana
+LIGUSTRO;arvore;Arbusto muito usado em cercas vivas.;arbusto,cerca,jardim,verde;Gênero Ligustrum
+MULUNGU;arvore;Árvore de flores vermelhas, usada na medicina popular.;arvore,flores,vermelho,medicinal;Gênero Erythrina
+TAMBORIL;arvore;Árvore de copa larga e vagem em forma de orelha.;arvore,copa,vagem,sombra;Enterolobium contortisiliquum
+CINAMOMO;arvore;Árvore de flores lilases e frutos amarelos, comum em ruas e quintais.;arvore,flores,lilas,quintal;Melia azedarach
+JAQUEIRA;arvore;Árvore que produz a jaca.;arvore,jaca,fruta,tropical;Artocarpus heterophyllus
+BACUPARI;arvore;Árvore de frutinhos amarelo-alaranjados, de sabor agridoce.;arvore,fruta,mata atlantica;Garcinia gardneriana
+AGAPANTO;flor;Flor azul-arroxeada em grandes bolas, cultivada em jardins.;flor,azul,jardim,esferica;Gênero Agapanthus
+FREESIA;flor;Flor perfumada em hastes, de cores variadas.;flor,perfume,haste,jardim;Gênero Freesia
+GERBERA;flor;Flor parecida com a margarida, de cores vivas.;flor,margarida,colorida,vaso;Gerbera jamesonii
+GLADÍOLO;flor;Flor em haste alta, com várias flores em espiga.;flor,haste,espiga,jardim;Gênero Gladiolus
+LISIANTO;flor;Flor delicada, de pétalas em forma de taça, muito usada em arranjos.;flor,arranjo,petalas,taca;Eustoma grandiflorum
+PRÍMULA;flor;Pequena flor de jardim que anuncia a primavera.;flor,primavera,jardim,pequena;Gênero Primula
+TAGETE;flor;Flor de pétalas amarelas ou laranja, cravo-de-defunto.;flor,amarelo,laranja,jardim;Gênero Tagetes
+TUBEROSA;flor;Flor branca de perfume muito intenso, que se abre à noite.;flor,branca,perfume,noite;Polianthes tuberosa
+OXIGÊNIO;elemento;Gás do ar indispensável à respiração dos seres vivos.;gas,ar,respiracao,vida;Química
+CARBONO;elemento;Elemento presente em todos os seres vivos, base do diamante e do grafite.;elemento,vida,diamante,grafite;Química
+HÉLIO;elemento;Gás leve, mais leve que o ar, usado em balões.;gas,leve,balao;Química
+SÓDIO;elemento;Metal macio que, junto com o cloro, forma o sal de cozinha.;metal,sal,mineral;Química
+CÁLCIO;elemento;Mineral presente nos ossos, nos dentes e na casca do ovo.;mineral,ossos,leite;Química
+POTÁSSIO;elemento;Mineral presente em bananas e importante para os músculos.;mineral,banana,musculos;Química
+MAGNÉSIO;elemento;Metal leve que queima com luz branca intensa.;metal,leve,luz;Química
+ALUMÍNIO;elemento;Metal leve e prateado, muito usado em latas e panelas.;metal,leve,lata,panela;Química
+FÓSFORO;elemento;Elemento que dá nome aos palitos usados para acender fogo.;elemento,fogo,palito;Química
+SILÍCIO;elemento;Elemento muito presente na areia e no vidro.;elemento,areia,vidro;Química
+URÂNIO;elemento;Metal radioativo usado como combustível em usinas nucleares.;metal,radioativo,energia;Química
+IODO;elemento;Elemento usado em antissépticos e importante para a tireoide.;elemento,antisseptico,sal;Química
+CLORO;elemento;Gás de cheiro forte usado para tratar a água de piscinas.;gas,piscina,agua;Química
+ZEFIR;fenomeno;Vento suave e agradável do poente.;vento,brisa,poente;Meteorologia
+MISTRAL;fenomeno;Vento frio e seco que sopra no sul da França.;vento,frio,franca;Meteorologia
+SIROCO;fenomeno;Vento quente e seco que sopra do deserto do Saara.;vento,deserto,quente;Meteorologia
+ALÍSIO;fenomeno;Vento regular das regiões tropicais, usado pelos navegantes.;vento,tropical,navegacao;Meteorologia
+TUFÃO;fenomeno;Tempestade tropical violenta que se forma no oceano Pacífico.;tempestade,oceano,vento,pacifico;Meteorologia
+FURACÃO;fenomeno;Tempestade tropical de ventos fortíssimos, em forma de espiral.;tempestade,vento,espiral,oceano;Meteorologia
+TORNADO;fenomeno;Coluna de ar em rotação violenta que se forma sob tempestades.;vento,coluna,tempestade;Meteorologia
+CICLONE;fenomeno;Grande sistema de ventos que giram ao redor de um centro de baixa pressão.;vento,tempestade,pressao;Meteorologia
+VENTANIA;fenomeno;Vento forte e contínuo.;vento,forca,tempestade;Meteorologia
+UMIDADE;fenomeno;Quantidade de vapor de água presente no ar.;ar,vapor,agua,clima;Meteorologia
+CERRAÇÃO;fenomeno;Nevoeiro muito denso que quase impede de enxergar.;nevoeiro,neblina,visibilidade;Meteorologia
+BRUMA;fenomeno;Névoa leve sobre o mar ou os campos.;nevoa,mar,leve;Meteorologia
+CLARÃO;fenomeno;Luz forte e súbita, como a de um relâmpago.;luz,relampago,brilho;Meteorologia
+LUAR;fenomeno;Luz da Lua que ilumina a noite.;lua,noite,luz;Astronomia
+HALO;fenomeno;Círculo luminoso em volta do Sol ou da Lua.;sol,lua,circulo,luz;Astronomia
+ZÊNITE;fenomeno;Ponto do céu exatamente acima da nossa cabeça.;ceu,altura,sol;Astronomia
+ABÓBADA;fenomeno;Aparência curva do céu visto da Terra.;ceu,curva,horizonte;Astronomia
+CHEIA;fenomeno;Fase da Lua em que ela aparece inteira e brilhante.;lua,fase,brilho;Astronomia
+ASTRO;fenomeno;Corpo celeste, como o Sol, a Lua e as estrelas.;ceu,sol,lua,espaco;Astronomia
+ÓRBITA;fenomeno;Caminho que um astro percorre ao redor de outro.;planeta,sol,caminho;Astronomia
+MARTE;elemento;Planeta vermelho, vizinho da Terra.;planeta,vermelho,espaco;Astronomia
+VÊNUS;elemento;Segundo planeta a partir do Sol, o astro mais brilhante do céu depois da Lua.;planeta,brilho,espaco;Astronomia
+NETUNO;elemento;Planeta mais distante do Sol, de cor azul.;planeta,azul,espaco;Astronomia
+URANO;elemento;Planeta gelado que gira deitado sobre o seu eixo.;planeta,gelo,espaco;Astronomia
+PLUTÃO;elemento;Pequeno corpo gelado nos confins do sistema solar.;planeta,anao,gelo,espaco;Astronomia
+SATURNO;elemento;Planeta famoso por seus grandes anéis.;planeta,aneis,espaco;Astronomia
+ICEBERG;elemento;Enorme bloco de gelo flutuante que se desprendeu de uma geleira.;gelo,mar,polar,geleira;Geografia física
+ERUPÇÃO;fenomeno;Saída violenta de lava, gases e cinzas de um vulcão.;vulcao,lava,cinzas;Geologia
+FÓSSIL;elemento;Resto ou marca de um ser vivo muito antigo, preservado na rocha.;rocha,antigo,vida,pre historia;Geologia
+TREMOR;fenomeno;Pequeno abalo da terra, menos forte que um terremoto.;terra,abalo,sismo;Geologia
+ABALO;fenomeno;Movimento brusco da crosta terrestre.;terra,sismo,tremor;Geologia
+ESPUMA;fenomeno;Bolhas brancas que se formam na crista das ondas.;mar,ondas,bolhas;Geografia física
+SALINA;elemento;Terreno onde a água do mar evapora e deixa o sal.;sal,mar,evaporacao;Geografia física
+ALGA;planta;Planta aquática simples, sem raiz, caule nem flores.;mar,agua,verde,simples;Botânica geral
+LIMO;elemento;Lodo fino depositado no fundo de rios e lagos.;lodo,rio,lago,sedimento;Geografia física
+LODO;elemento;Mistura de terra e água no fundo de brejos e rios.;lama,brejo,rio;Geografia física
+AREAL;elemento;Grande extensão de areia.;areia,praia,deserto;Geografia física
+BAÍA;elemento;Grande entrada do mar na terra, de águas calmas.;mar,porto,costa;Geografia física
+BARRA;elemento;Lugar onde um rio encontra o mar.;rio,mar,foz;Geografia física
+ESTREITO;elemento;Faixa estreita de mar entre duas terras.;mar,passagem,terra;Geografia física
+GOLFO;elemento;Grande entrada do mar na costa, maior que uma baía.;mar,costa,entrada;Geografia física
+CABO;elemento;Ponta de terra que avança pelo mar.;mar,costa,ponta;Geografia física
+PONTAL;elemento;Pequena ponta de terra que avança pelo mar ou pelo rio.;mar,rio,ponta;Geografia física
+ATOL;elemento;Ilha de coral em forma de anel.;ilha,coral,anel,pacifico;Geografia física
+ISTMO;elemento;Faixa estreita de terra que liga duas terras maiores.;terra,faixa,continente;Geografia física
+FALÉSIA;elemento;Costa de penhascos altos à beira-mar.;costa,penhasco,mar;Geografia física
+BOSQUETE;elemento;Pequeno bosque de árvores.;arvores,mata,parque;Geografia física
+GRAMADO;elemento;Terreno coberto de grama.;grama,jardim,campo;Geografia física
+MATAGAL;elemento;Terreno coberto de mato fechado e espesso.;mato,vegetacao,fechado;Geografia física
+SERRANIA;elemento;Conjunto de serras ligadas entre si.;serras,montanhas,relevo;Geografia física
+TALVEGUE;elemento;Linha mais funda de um vale ou do leito de um rio.;vale,rio,relevo;Geografia física
+LAMA;elemento;Mistura espessa de terra e água, escorregadia.;terra,agua,barro;Geografia física
+PAÚL;elemento;Terreno baixo e alagadiço.;brejo,alagado,terreno;Geografia física
+ANGÉLICA;flor;Planta aromática de talos grossos e flores em umbela.;erva,aroma,flor;Angelica archangelica

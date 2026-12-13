@@ -1,0 +1,184 @@
+#category=biblicas
+word;subtype;clue;tags;reference;sourceUrl
+CASTIÇAL;objeto;Peça de ouro de sete braços que iluminava o tabernáculo.;tabernaculo,luz,ouro,lampada;Êxodo 25
+PEITORAL;objeto;Peça do sumo sacerdote com doze pedras, uma para cada tribo.;sacerdote,doze tribos,pedras,urim;Êxodo 28
+URIM;objeto;Objeto guardado no peitoral do sumo sacerdote, usado para consultar a Deus.;peitoral,tumim,sacerdote,consulta;Êxodo 28
+TUMIM;objeto;Objeto guardado no peitoral do sumo sacerdote, junto com o Urim.;peitoral,urim,sacerdote,consulta;Êxodo 28
+MITRA;objeto;Turbante do sumo sacerdote, com uma lâmina de ouro na frente.;sacerdote,arao,turbante,ouro;Êxodo 28
+TÚNICA;objeto;Veste cuja sorte os soldados lançaram junto à cruz de Jesus.;sacerdote,jesus,sortes,veste;João 19
+BACIA;objeto;Recipiente com água que Jesus usou para lavar os pés dos discípulos.;jesus,discipulos,lavar,servico;João 13
+TROMBETA;objeto;Instrumento que convocava o povo e anunciava a guerra e as festas.;israel,guerra,festas,jerico;Números 10
+FLAUTA;objeto;Instrumento de sopro cujos tocadores tiveram como pai Jubal.;musica,jubal,instrumento;Gênesis 4
+LIRA;objeto;Instrumento de cordas usado no louvor, nos tempos de Davi.;musica,louvor,levitas,instrumento;1 Crônicas 15
+SALTÉRIO;objeto;Instrumento de cordas usado para louvar a Deus nos Salmos.;musica,louvor,salmos,instrumento;Salmos 33
+PANDEIRO;objeto;Instrumento que Miriã tocou ao cantar depois da travessia do mar.;miria,musica,mar vermelho,danca;Êxodo 15
+CÍMBALO;objeto;Instrumento de percussão tocado no louvor a Deus nos tempos de Davi.;musica,davi,louvor,percussao;1 Crônicas 13
+CORNETA;objeto;Instrumento de sopro usado quando a arca foi levada para Jerusalém.;musica,arca,davi,jerusalem;1 Crônicas 15
+SANDÁLIA;objeto;Calçado que Moisés tirou diante da sarça ardente.;moises,sarca,calcado,terra santa;Êxodo 3
+CINTO;objeto;Faixa da cintura, que na armadura de Deus representa a verdade.;armadura,verdade,paulo,efesios;Efésios 6
+CAPACETE;objeto;Peça da armadura de Deus que representa a salvação.;armadura,salvacao,paulo,efesios;Efésios 6
+COURAÇA;objeto;Peça de proteção do peito, símbolo da justiça na armadura de Deus.;armadura,justica,paulo,efesios;Efésios 6
+FLECHA;objeto;Projétil que Jônatas atirou como sinal para avisar Davi.;jonatas,davi,arco,sinal;1 Samuel 20
+ARCO;objeto;Sinal da aliança de Deus com Noé, visto nas nuvens depois do dilúvio.;noe,alianca,diluvio,ceu;Gênesis 9
+CARRO;objeto;Veículo de guerra do faraó, engolido pelas águas do mar Vermelho.;farao,egito,mar vermelho,guerra;Êxodo 14
+COVADO;objeto;Medida antiga baseada no antebraço, usada nas dimensões da arca.;medida,noe,arca,antebraco;Gênesis 6
+PALMO;objeto;Medida antiga de comprimento, usada nas dimensões do peitoral.;medida,mao,peitoral;Êxodo 28
+ÔMER;objeto;Medida de maná recolhida por pessoa no deserto.;mana,medida,deserto,israel;Êxodo 16
+MILHA;objeto;Distância que Jesus disse para andar com quem pedisse a primeira.;jesus,sermao,distancia,medida;Mateus 5
+ESTÁDIO;objeto;Medida de distância citada na caminhada para Emaús.;emaus,medida,distancia;Lucas 24
+VIGÍLIA;acontecimento;Divisão da noite, e na quarta delas Jesus andou sobre o mar.;noite,jesus,mar,agua;Mateus 14
+DRACMA;objeto;Moeda de prata que uma mulher perdeu e procurou até achar.;moeda,parabola,mulher,lucas;Lucas 15
+MINA;objeto;Moeda de grande valor da parábola em que cada servo recebeu dez.;parabola,servos,moeda,jesus;Lucas 19
+BALANÇA;objeto;Instrumento de pesar cuja falsidade o Senhor aborrece, segundo Provérbios.;pesos,justica,comercio,proverbios;Provérbios 11
+FOICE;objeto;Instrumento de colheita que aparece na visão do Apocalipse.;colheita,apocalipse,visao;Apocalipse 14
+ARADO;objeto;Ferramenta do lavrador que, segundo Jesus, não permite olhar para trás.;jesus,lavrador,seguimento;Lucas 9
+JUGO;objeto;Canga que Jesus disse ser suave.;jesus,descanso,fardo,boi;Mateus 11
+REDE;objeto;Instrumento de pesca de Pedro e André, que deixaram para seguir Jesus.;pedro,andre,pesca,discipulos;Mateus 4
+BARCO;objeto;Embarcação em que Jesus acalmou a tempestade.;jesus,tempestade,mar,discipulos;Mateus 8
+ÂNCORA;objeto;Imagem da esperança firme e segura da alma.;esperanca,hebreus,navio,seguranca;Hebreus 6
+LEME;objeto;Pequena peça que dirige um grande navio, imagem usada por Tiago para a língua.;tiago,lingua,navio;Tiago 3
+BORDÃO;objeto;Vara de pastor que, no Salmo 23, consola o fiel.;pastor,salmo,vara,ovelhas;Salmos 23
+CORTINA;objeto;Tecido de linho que formava as paredes do tabernáculo.;tabernaculo,linho,tenda;Êxodo 26
+MESA;objeto;Peça de madeira de acácia onde ficavam os pães da proposição.;tabernaculo,paes,acacia;Êxodo 25
+MURALHA;objeto;Estrutura de Jericó que caiu ao som das trombetas.;jerico,josue,trombetas,cerco;Josué 6
+PORTA;objeto;Título que Jesus deu a si mesmo, a entrada das ovelhas.;jesus,ovelhas,pastor,caminho;João 10
+SELO;objeto;Lacre do rolo que só o Cordeiro foi digno de abrir.;apocalipse,cordeiro,rolo,trono;Apocalipse 5
+LEITE;objeto;Alimento que, junto com o mel, descreve a terra prometida.;canaa,mel,promessa,terra;Êxodo 3
+FERMENTO;objeto;Elemento que leveda toda a massa, imagem que Jesus usou para o reino.;jesus,reino,massa,parabola;Mateus 13
+LENTILHA;objeto;Prato pelo qual Esaú vendeu a primogenitura a Jacó.;esau,jaco,primogenitura,prato;Gênesis 25
+COLHEITA;acontecimento;Tempo em que Jesus disse ser grande e poucos os operários.;jesus,operarios,seara,missao;Mateus 9
+SEARA;objeto;Campo de cereais pronto para a ceifa, usado por Jesus como imagem do mundo.;jesus,ceifa,missao,mundo;Mateus 9
+JOIO;planta;Erva daninha semeada pelo inimigo no meio do trigo, na parábola de Jesus.;parabola,trigo,inimigo,jesus;Mateus 13
+CIZÂNIA;planta;Erva daninha da parábola, semeada entre o trigo enquanto os homens dormiam.;parabola,trigo,inimigo,jesus;Mateus 13
+VINHA;planta;Plantação de uvas, tema de várias parábolas de Jesus.;parabola,uvas,lavradores,jesus;Mateus 20
+VIDEIRA;planta;Planta que Jesus usou para dizer que o Pai é o lavrador e nós, os ramos.;jesus,ramos,pai,fruto;João 15
+SARÇA;planta;Arbusto que ardia sem se consumir diante de Moisés.;moises,fogo,horebe,chamado;Êxodo 3
+OLIVEIRA;planta;Árvore cuja folha uma pomba levou a Noé.;noe,pomba,diluvio,paz;Gênesis 8
+SICÔMORO;planta;Árvore em que Zaqueu subiu para ver Jesus passar.;zaqueu,jerico,jesus,arvore;Lucas 19
+CARDO;planta;Planta espinhosa que a terra produziria depois da queda.;adao,queda,espinhos,terra;Gênesis 3
+ABROLHO;planta;Planta espinhosa citada na maldição da terra depois do pecado de Adão.;adao,queda,espinhos,terra;Gênesis 3
+MOSTARDA;planta;Pequena semente que Jesus usou para falar da fé e do reino.;jesus,fe,semente,parabola;Mateus 13
+ESPIGA;planta;Parte do trigo que cresce depois da erva, na parábola do crescimento.;jesus,parabola,trigo,semente;Marcos 4
+CEVADA;planta;Cereal da colheita em que Rute respigou nos campos de Boaz.;rute,boaz,colheita,cereal;Rute 1
+JUNCO;planta;Planta aquática com que se fez o cesto em que Moisés foi colocado.;moises,cesto,nilo,egito;Êxodo 2
+ALOÉS;planta;Perfume usado, com mirra, no sepultamento de Jesus.;jesus,mirra,sepultamento,nicodemos;João 19
+CÁSSIA;planta;Especiaria usada no óleo santo da unção.;oleo,uncao,tabernaculo,especiaria;Êxodo 30
+CÁLAMO;planta;Planta aromática usada no óleo santo da unção.;oleo,uncao,tabernaculo,especiaria;Êxodo 30
+GÁLBANO;planta;Resina aromática usada na composição do incenso do santuário.;incenso,tabernaculo,especiaria;Êxodo 30
+PEPINO;planta;Fruto longo, verde e fresco, lembrado entre os alimentos do Egito.;egito,deserto,murmuracao,alimento;Números 11
+CEBOLA;planta;Bulbo de camadas que faz chorar ao ser cortado, lembrado entre os alimentos do Egito.;egito,deserto,murmuracao,alimento;Números 11
+ALHO;planta;Bulbo de cheiro forte, dividido em dentes, lembrado entre os alimentos do Egito.;egito,deserto,murmuracao,alimento;Números 11
+FAVA;planta;Alimento levado a Davi em Maanaim, entre trigo, cevada e lentilhas.;davi,maanaim,alimento,sustento;2 Samuel 17
+POMBA;animal;Ave que Noé soltou da arca e que voltou com um ramo de oliveira.;noe,arca,oliveira,paz;Gênesis 8
+CODORNIZ;animal;Ave que Deus enviou ao acampamento de Israel no deserto para servir de alimento.;deserto,mana,alimento,israel;Êxodo 16
+JUMENTA;animal;Animal que viu o anjo do Senhor e falou com Balaão.;balaao,anjo,balaque,moabe;Números 22
+BEZERRO;animal;Imagem de ouro que o povo pediu a Arão no Sinai.;arao,ouro,sinai,idolatria;Êxodo 32
+CABRITO;animal;Filhote de cabra que o irmão mais velho da parábola disse nunca ter ganho.;parabola,filho pródigo,festa,irmao;Lucas 15
+ASNO;animal;Animal de carga em que Jesus entrou em Jerusalém, filho de jumenta.;jesus,jerusalem,entrada,jumentinho;Mateus 21
+JUMENTO;animal;Animal de carga que Jesus mandou buscar em Betfagé.;jesus,betfage,entrada,jerusalem;Mateus 21
+PÁSSARO;animal;Ave que, segundo o salmista, encontrou casa junto aos altares do Senhor.;salmos,casa,altar,ninho;Salmos 84
+VÍBORA;animal;Serpente que picou Paulo em Malta sem lhe fazer mal.;paulo,malta,naufragio,fogueira;Atos 28
+GALINHA;animal;Ave que Jesus usou como imagem ao querer ajuntar os filhos de Jerusalém.;jesus,jerusalem,pintinhos,compaixao;Mateus 23
+PERDIZ;animal;Ave que Davi comparou a si mesmo, caçado por Saul nos montes.;davi,saul,montes,ca;1 Samuel 26
+ROLA;animal;Ave oferecida em sacrifício pelos pobres, junto com pombos.;sacrificio,pobres,oferta,ave;Levítico 12
+TRAÇA;animal;Inseto que destrói roupas, citado por Jesus ao falar de tesouros na terra.;jesus,tesouro,ferrugem,sermao;Mateus 6
+PEIXE;animal;Animal que engoliu Jonas e que Jesus multiplicou com os pães.;jonas,jesus,paes,pescador;Jonas 1
+CERVA;animal;Animal cuja sede por águas correntes o salmista usa para falar da alma que busca a Deus.;salmos,agua,sede,alma;Salmos 42
+GAZELA;animal;Animal ligeiro com que a velocidade de Asael foi comparada.;asael,joabe,velocidade;2 Samuel 2
+MULA;animal;Animal em que os filhos do rei Davi fugiram quando se espalhou a falsa notícia.;davi,filhos,fuga,absalao;2 Samuel 13
+LEBRE;animal;Animal considerado impuro pela Lei, por ruminar sem ter o casco fendido.;lei,impuro,alimento,levitico;Levítico 11
+TEXUGO;animal;Animal cuja pele era usada para cobrir o tabernáculo.;tabernaculo,pele,cobertura;Êxodo 25
+CEGONHA;animal;Ave que, segundo Jeremias, conhece o tempo das suas migrações.;jeremias,migracao,ave,ceu;Jeremias 8
+ABUTRE;animal;Ave de rapina considerada impura pela Lei.;lei,impuro,ave,levitico;Levítico 11
+PIOLHO;animal;Inseto da terceira praga que atingiu homens e animais no Egito.;egito,pragas,moises,farao;Êxodo 8
+PULGA;animal;Pequeno inseto com que Davi se comparou diante de Saul.;davi,saul,humildade,caverna;1 Samuel 24
+ESCRAVO;personagem;Condição de Onésimo, por quem Paulo pediu a Filemom que o recebesse como irmão.;onesimo,filemom,paulo,liberdade;Filemom 1
+SERVO;personagem;Título do escolhido de Deus, retratado no capítulo 53 de Isaías.;isaias,messias,sofrimento;Isaías 42
+BISPO;personagem;Supervisor da igreja, cujos requisitos Paulo lista a Timóteo.;paulo,timoteo,igreja,lideranca;1 Timóteo 3
+DIÁCONO;personagem;Servo da igreja, cujos requisitos Paulo lista a Timóteo.;paulo,timoteo,igreja,servico;1 Timóteo 3
+ANCIÃO;personagem;Líder de igreja que Tito devia nomear em cada cidade de Creta.;tito,creta,igreja,lideranca;Tito 1
+TETRARCA;personagem;Governador de uma quarta parte de um território, como Herodes e Filipe.;herodes,filipe,lisanias,governo;Lucas 3
+SOLDADO;personagem;Exemplo de dedicação ao comandante usado por Paulo com Timóteo.;paulo,timoteo,disciplina,servico;2 Timóteo 2
+PESCADOR;personagem;Ofício de Pedro, André, Tiago e João antes de seguirem Jesus.;pedro,andre,galileia,rede;Mateus 4
+LAVRADOR;personagem;Ofício de Caim, que ofereceu a Deus do fruto da terra.;caim,abel,oferta,terra;Gênesis 4
+OLEIRO;personagem;Artesão que Deus mostrou a Jeremias trabalhando o barro numa roda.;jeremias,barro,roda,vaso;Jeremias 18
+FERREIRO;personagem;Artesão que não havia em Israel no tempo da opressão filisteia.;filisteus,israel,armas,saul;1 Samuel 13
+LADRÃO;personagem;Condenado ao lado de Jesus que pediu para ser lembrado em seu reino.;cruz,jesus,paraiso,arrependimento;Lucas 23
+VIÚVA;personagem;Mulher pobre que ofereceu no templo mais do que todos, segundo Jesus.;jesus,oferta,templo,moedas;Lucas 21
+ÓRFÃO;personagem;Pessoa sem pai, que a religião pura visita em sua aflição.;tiago,religiao,aflicao,viuva;Tiago 1
+MENDIGO;personagem;Condição de Bartimeu, que clamou por Jesus à beira do caminho.;bartimeu,jerico,jesus,cegueira;Marcos 10
+COXO;personagem;Homem curado por Pedro e João na porta Formosa do templo.;pedro,joao,templo,milagre;Atos 3
+LEPROSO;personagem;Doente de lepra, como os dez que Jesus curou e dos quais só um voltou para agradecer.;jesus,lepra,gratidao,samaritano;Lucas 17
+SURDO;personagem;Homem que Jesus curou ao tocar seus ouvidos e dizer: abre-te.;jesus,milagre,decapole,fala;Marcos 7
+CRIANÇA;personagem;Jesus disse que o reino de Deus pertence a quem se parece com ela.;jesus,reino,humildade,bencao;Marcos 10
+MENINO;personagem;Jesus recém-nascido, envolto em panos e deitado numa manjedoura.;jesus,natal,manjedoura,belem;Lucas 2
+VIRGEM;personagem;Jovem que, segundo Isaías, conceberia e daria à luz um filho.;isaias,emanuel,profecia,maria;Isaías 7
+HERDEIRO;personagem;Filho que, por meio de Cristo, recebe a herança de Deus, segundo Paulo.;paulo,filho,heranca,galatas;Gálatas 4
+HERANÇA;conceito;Posse que as filhas de Zelofeade pediram a Moisés.;zelofeade,filhas,terra,moises;Números 27
+VINGANÇA;conceito;Retribuição que, segundo Paulo, pertence ao Senhor e não aos homens.;paulo,romanos,justica,senhor;Romanos 12
+JUÍZO;conceito;O que, segundo Hebreus, vem depois da morte.;hebreus,morte,deus,sentenca;Hebreus 9
+CASTIGO;conceito;O que, segundo Isaías, trouxe a paz e recaiu sobre o Servo.;isaias,servo,paz,sofrimento;Isaías 53
+SARAIVA;acontecimento;Praga de gelo e fogo que destruiu as lavouras do Egito.;egito,pragas,moises,farao;Êxodo 9
+FOME;acontecimento;Calamidade que levou Abrão e, depois, os irmãos de José ao Egito.;abrao,jose,egito,escassez;Gênesis 12
+SECA;acontecimento;Período sem chuva de três anos e meio, anunciado por Elias.;elias,acabe,chuva,oracao;1 Reis 17
+PESTE;acontecimento;Doença que atingiu o gado dos egípcios, na quinta praga.;egito,pragas,gado,moises;Êxodo 9
+FERRUGEM;conceito;O que, com a traça, destrói os tesouros da terra, segundo Jesus.;jesus,tesouro,traca,sermao;Mateus 6
+ALEGRIA;conceito;Fruto do Espírito citado depois do amor, na lista de Paulo.;fruto do espirito,paulo,galatas;Gálatas 5
+BONDADE;conceito;Fruto do Espírito que Paulo lista na carta aos gálatas.;fruto do espirito,paulo,galatas;Gálatas 5
+MANSIDÃO;conceito;Qualidade dos mansos, que Jesus disse herdarão a terra.;bem aventurancas,jesus,sermao;Mateus 5
+HUMILDE;conceito;Jesus disse ser manso e assim de coração.;jesus,coracao,mansidao,orgulho;Mateus 11
+JUSTO;conceito;Aquele que anda em retidão diante de Deus, como Noé.;noe,retidao,salmo,juizo;Gênesis 6
+ÍMPIO;conceito;Quem vive sem temor a Deus, em contraste com o justo no primeiro salmo.;salmo,justo,caminho;Salmos 1
+SÁBIO;conceito;Quem ouve conselhos e teme ao Senhor, segundo Provérbios.;proverbios,conselho,sabedoria;Provérbios 1
+PRUDENTE;conceito;Quem examina bem os seus passos, em contraste com o ingênuo.;proverbios,sabedoria,passos;Provérbios 14
+ORGULHO;conceito;Pecado que, segundo Provérbios, vem antes da ruína.;proverbios,queda,soberba;Provérbios 16
+INVEJA;conceito;Sentimento que Provérbios compara à podridão dos ossos.;proverbios,ossos,ciume;Provérbios 14
+AVAREZA;conceito;Pecado de querer sempre mais, contra o qual Jesus advertiu.;jesus,riqueza,lucas;Lucas 12
+MENTIRA;conceito;Falsidade que o Senhor aborrece, segundo Provérbios.;proverbios,verdade,falsidade;Provérbios 12
+CALÚNIA;conceito;Acusação falsa que Provérbios diz que o insensato espalha.;proverbios,falso testemunho,proximo;Provérbios 10
+GLÓRIA;conceito;Esplendor de Deus que os anjos proclamaram aos pastores.;anjos,pastores,natal,louvor;Lucas 2
+LOUVOR;conceito;Expressão de adoração a Deus, tema central dos Salmos.;salmos,adoracao,musica;Salmos 100
+ADORAÇÃO;conceito;Reverência devida somente a Deus, como Jesus disse ao tentador.;jesus,deserto,tentacao,louvor;Mateus 4
+CONSOLO;conceito;Alívio que Deus dá em toda tribulação, segundo Paulo.;paulo,tribulacao,deus,conforto;2 Coríntios 1
+CONSELHO;conceito;Orientação dos ímpios que o bem-aventurado do primeiro salmo não segue.;salmo,impios,caminho;Salmos 1
+REDENÇÃO;conceito;Libertação por resgate que temos em Cristo, segundo Paulo.;paulo,cristo,resgate,efesios;Efésios 1
+EXPIAÇÃO;conceito;Reconciliação com Deus mediante sacrifício, celebrada num dia santo do ano.;sacrificio,sumo sacerdote,pecado,reconciliacao;Levítico 16
+SANTO;conceito;Palavra que os serafins repetiram três vezes sobre o Senhor, na visão de Isaías.;serafins,isaias,adoracao,deus;Isaías 6
+SENHOR;conceito;Título de Deus e de Jesus, usado como confissão de fé.;deus,jesus,confissao,fe;Filipenses 2
+MESTRE;conceito;Título que muitos davam a Jesus, também chamado rabi.;jesus,rabi,discipulos,ensino;João 13
+REINO;conceito;Governo de Deus, tema central da pregação de Jesus.;jesus,ceu,pai nosso,pregacao;Mateus 6
+INFERNO;conceito;Lugar de castigo de que Jesus advertiu.;jesus,castigo,juizo,fogo;Mateus 5
+ABISMO;conceito;Profundeza para onde os demônios pediram a Jesus que não os mandasse.;demonios,jesus,gadareno,porcos;Lucas 8
+PARAÍSO;conceito;Lugar que Jesus prometeu ao ladrão arrependido na cruz.;cruz,ladrao,jesus,ceu;Lucas 23
+CORAÇÃO;conceito;Centro da vida que, segundo Provérbios, deve ser guardado acima de tudo.;proverbios,vida,sabedoria;Provérbios 4
+ALMA;conceito;Parte do ser que, segundo o salmista, o Senhor refrigera.;salmo,pastor,restauracao;Salmos 23
+CARNE;conceito;Substância em que, segundo Gênesis, marido e mulher se tornam uma só.;genesis,casamento,adao;Gênesis 2
+SANGUE;conceito;Símbolo da vida, aplicado nas portas na primeira Páscoa.;pascoa,portas,cordeiro,egito;Êxodo 12
+TREVAS;conceito;Escuridão sobre o abismo antes de Deus dizer: haja luz.;criacao,luz,genesis;Gênesis 1
+MORTE;conceito;Salário do pecado, segundo Paulo.;paulo,pecado,romanos;Romanos 6
+SEPULCRO;objeto;Lugar onde o corpo de Jesus foi colocado, escavado na rocha.;jesus,jose de arimateia,rocha,ressurreicao;Mateus 27
+NOIVO;personagem;Título que Jesus usou para si mesmo na parábola das dez virgens.;jesus,virgens,parabola,casamento;Mateus 25
+NOIVA;personagem;Imagem da igreja no Apocalipse, adornada para o seu marido.;igreja,apocalipse,casamento;Apocalipse 21
+BANQUETE;acontecimento;Festa de sete dias que o rei Assuero ofereceu em Susã.;assuero,susa,festa,rei;Ester 1
+FESTA;acontecimento;Celebração anual a que Jesus subiu a Jerusalém, como a dos tabernáculos.;jesus,jerusalem,tabernaculos,peregrinacao;João 7
+PURIM;acontecimento;Festa judaica que lembra o livramento do povo por meio de Ester.;ester,mardoqueu,hama,festa;Ester 9
+HOSANA;conceito;Grito da multidão na entrada de Jesus em Jerusalém.;jesus,jerusalem,ramos,entrada;Mateus 21
+MARANATA;conceito;Expressão aramaica que significa: vem, Senhor.;paulo,jesus,volta,corintios;1 Coríntios 16
+EMANUEL;personagem;Nome que significa Deus conosco.;jesus,natal,isaias,profecia;Mateus 1
+PROFECIA;conceito;Mensagem de Deus transmitida por seus porta-vozes.;profeta,isaias,mensagem,deus;2 Pedro 1
+VISÃO;conceito;Revelação divina recebida em sonho ou êxtase, como a de Daniel.;daniel,revelacao,sonho,profeta;Daniel 7
+SONHO;conceito;Meio pelo qual Deus falou a José, filho de Jacó, sobre o seu futuro.;jose,jaco,irmaos,covas;Gênesis 37
+DEMÔNIO;personagem;Espírito maligno que Jesus expulsava das pessoas.;jesus,expulsao,espirito,mal;Mateus 8
+DIABO;personagem;Tentador de Jesus no deserto, também chamado Satanás.;tentacao,deserto,satanas,jesus;Mateus 4
+DRAGÃO;personagem;Grande serpente vermelha do Apocalipse, símbolo do inimigo.;apocalipse,serpente,satanas,miguel;Apocalipse 12
+BESTA;personagem;Criatura que no Apocalipse sobe do mar com dez chifres.;apocalipse,mar,chifres,inimigo;Apocalipse 13
+ÍDOLO;conceito;Imagem adorada no lugar de Deus, proibida pelo segundo mandamento.;mandamentos,idolatria,imagem;Êxodo 20
+BAAL;personagem;Deus cananeu cujos profetas Elias desafiou no Carmelo.;elias,carmelo,idolatria,profetas;1 Reis 18
+MOLOQUE;personagem;Deus pagão a quem alguns israelitas ofereciam seus filhos.;idolatria,hinom,tofete,filhos;Levítico 18
+DAGOM;personagem;Deus dos filisteus cuja imagem caiu diante da arca.;filisteus,arca,idolo,ecrom;1 Samuel 5
+CAMOS;personagem;Deus dos moabitas a quem Salomão ergueu um altar.;moabe,salomao,idolatria;1 Reis 11
+RIMOM;personagem;Deus sírio em cujo templo Naamã pediu perdão por se curvar.;naama,siria,templo,idolo;2 Reis 5
+DIANA;personagem;Deusa venerada em Éfeso, cujo templo causou tumulto contra Paulo.;efeso,paulo,demetrio,templo;Atos 19
+JÚPITER;personagem;Nome pelo qual os de Listra chamaram Barnabé, tomando-o por um deus.;listra,barnabe,paulo,deus;Atos 14
+MERCÚRIO;personagem;Nome pelo qual os de Listra chamaram Paulo, tomando-o por um deus.;listra,paulo,barnabe,deus;Atos 14
+GOGUE;personagem;Príncipe da terra de Magogue, em profecias de Ezequiel.;ezequiel,magogue,profecia,guerra;Ezequiel 38

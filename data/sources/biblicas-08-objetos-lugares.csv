@@ -1,0 +1,53 @@
+#category=biblicas
+word;subtype;clue;tags;reference;sourceUrl
+JEDIDIAS;personagem;Nome dado a Salomão pelo profeta Natã, que significa amado do Senhor.;salomao,nata,davi,nome;2 Samuel 12
+MALQUIAS;personagem;Filho do rei em cuja cisterna Jeremias foi lançado.;jeremias,cisterna,prisao;Jeremias 38
+SALATIEL;personagem;Pai de Zorobabel, na genealogia de Jesus.;zorobabel,genealogia,jesus;Mateus 1
+ARQUELAU;personagem;Filho de Herodes que reinava na Judeia quando José voltou do Egito com Jesus.;herodes,jose,egito,judeia;Mateus 2
+BELZEBU;personagem;Nome com que os fariseus chamaram o príncipe dos demônios.;demonios,fariseus,jesus,expulsao;Mateus 12
+HERODIÃO;personagem;Parente de Paulo, saudado na lista de Romanos 16.;paulo,romanos,saudacao,parente;Romanos 16
+PÔNCIO;personagem;Nome que acompanha Pilatos, governador romano da Judeia.;pilatos,jesus,governador;Lucas 3
+CANANEIA;personagem;Mulher que pediu a Jesus a cura da filha e mostrou grande fé.;jesus,fe,filha,milagre;Mateus 15
+PRETÓRIO;lugar;Palácio do governador romano onde Jesus foi julgado e zombado.;jesus,pilatos,soldados,julgamento;Mateus 27
+SINÉDRIO;lugar;Conselho supremo dos judeus que condenou Jesus.;jesus,caifas,conselho,julgamento;Mateus 26
+TRIBUNAL;lugar;Local onde o procônsul Gálio recusou julgar Paulo, em Corinto.;paulo,galio,corinto,julgamento;Atos 18
+PRISÃO;lugar;Lugar onde Paulo e Silas oraram à meia-noite e houve um terremoto.;paulo,silas,filipos,terremoto;Atos 16
+CÁRCERE;lugar;Parte mais interna da prisão onde Paulo e Silas foram colocados em Filipos.;paulo,silas,filipos,prisao;Atos 16
+ÁTRIO;lugar;Pátio ao redor do tabernáculo e do templo.;tabernaculo,templo,patio,altar;Êxodo 27
+PÓRTICO;lugar;Galeria coberta do templo onde Jesus andava no inverno.;templo,jesus,salomao,galeria;João 10
+PÁTIO;lugar;Lugar onde Pedro se aqueceu ao fogo na noite em que negou Jesus.;pedro,negacao,fogo,noite;Lucas 22
+ALDEIA;lugar;Pequeno povoado, como os que Jesus percorria ensinando.;jesus,ensino,povoado;Marcos 6
+FOGUEIRA;objeto;Fogo junto ao qual Pedro se aqueceu na noite da negação.;pedro,negacao,noite,fogo;João 18
+FORNO;objeto;Peça onde se assava o pão, citada na Lei sobre as ofertas de manjares.;pao,oferta,lei;Levítico 2
+TOCHA;objeto;Luz que os homens de Gideão levaram escondida dentro de jarros.;gideao,jarros,noite,batalha;Juízes 7
+TALHA;objeto;Vaso de pedra em que Jesus mandou colocar água, em Caná.;jesus,cana,vinho,milagre;João 2
+REDOMA;objeto;Vaso de alabastro com perfume derramado sobre a cabeça de Jesus.;jesus,perfume,betania,mulher;Marcos 14
+BOLSA;objeto;Recipiente onde Judas guardava o dinheiro das ofertas.;judas,dinheiro,discipulos,ofertas;João 12
+CESTO;objeto;Cesta em que Paulo foi descido pela muralha de Damasco.;paulo,damasco,fuga,muralha;Atos 9
+CORDA;objeto;Fio com que Raabe desceu os espias pela janela.;raabe,espias,jerico,janela;Josué 2
+ESCADA;objeto;Estrutura que Jacó viu em sonho entre a terra e o céu.;jaco,betel,sonho,anjos;Gênesis 28
+LEITO;objeto;Cama do paralítico que foi baixado pelo telhado diante de Jesus.;paralitico,jesus,cafarnaum,casa;Marcos 2
+TELHADO;objeto;Parte da casa que abriram para baixar o paralítico diante de Jesus.;paralitico,jesus,casa,milagre;Marcos 2
+LENHA;objeto;Madeira que Isaque carregou no caminho para o monte Moriá.;isaque,abraao,moria,sacrificio;Gênesis 22
+PALHA;objeto;Material que o faraó mandou os hebreus buscar sozinhos para fazer tijolos.;farao,tijolos,egito,escravidao;Êxodo 5
+NAVIO;objeto;Embarcação em que Paulo viajou rumo a Roma, até naufragar.;paulo,roma,tempestade,naufragio;Atos 27
+ANEL;objeto;Joia que o pai colocou no dedo do filho que voltou para casa.;filho prodigo,pai,festa,parabola;Lucas 15
+ESTÁTUA;objeto;Imagem de ouro que Nabucodonosor mandou adorar, e que três jovens recusaram.;nabucodonosor,fornalha,adoracao,daniel;Daniel 3
+ALFORJE;objeto;Bolsa de viagem que Jesus mandou os discípulos não levarem.;jesus,discipulos,missao,viagem;Mateus 10
+CORREIA;objeto;Tira de couro da sandália, que João Batista disse não ser digno de desatar.;joao batista,jesus,sandalia;Marcos 1
+VINAGRE;objeto;Bebida azeda oferecida a Jesus na cruz.;jesus,cruz,esponja,sede;Mateus 27
+SUDÁRIO;objeto;Pano que cobriu o rosto de Jesus no sepulcro.;jesus,sepulcro,ressurreicao,pano;João 20
+LIBAÇÃO;conceito;Líquido derramado diante de Deus junto com o sacrifício.;sacrificio,vinho,altar;Êxodo 29
+PRIMÍCIA;conceito;Primeiros frutos da colheita, oferecidos a Deus.;colheita,oferta,deus;Êxodo 23
+OFERENDA;conceito;Dom entregue a Deus no altar.;altar,sacrificio,oferta;Levítico 2
+PRESENTE;objeto;Dom oferecido, como os trazidos pelos magos ao menino Jesus.;magos,jesus,ouro,mirra;Mateus 2
+DÁDIVA;conceito;Dom perfeito que, segundo Tiago, vem do alto, do Pai das luzes.;tiago,pai,dom;Tiago 1
+PRODÍGIO;conceito;Fato extraordinário, como os feitos por Moisés diante do faraó.;moises,farao,milagre,sinal;Êxodo 7
+SINAL;conceito;O arco-íris foi dado como este da aliança de Deus com Noé.;noe,alianca,arco,diluvio;Gênesis 9
+PODER;conceito;Virtude que, segundo Jesus, os discípulos receberiam ao vir sobre eles o Espírito Santo.;jesus,espirito santo,discipulos,pentecostes;Atos 1
+COMUNHÃO;conceito;União dos primeiros cristãos, citada junto ao partir do pão.;igreja primitiva,pao,jerusalem;Atos 2
+MARTÍRIO;conceito;Sofrimento até a morte por causa da fé, como o de Estêvão.;estevao,fe,morte,igreja;Atos 7
+CHAMADO;conceito;Vocação divina, como a de Samuel ou a de Paulo.;samuel,paulo,vocacao;Romanos 8
+AMADO;conceito;Como o Pai chamou o Filho na voz do céu, no batismo de Jesus.;jesus,batismo,pai,voz;Mateus 3
+ELEITO;conceito;Escolhido de Deus, como o Servo descrito por Isaías.;isaias,servo,escolha;Isaías 42
+REMIDO;conceito;Aquele que foi resgatado, como os que voltam a Sião cantando.;resgate,libertacao,siao;Isaías 35

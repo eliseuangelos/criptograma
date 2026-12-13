@@ -1,0 +1,62 @@
+#category=plantas_natureza
+word;subtype;clue;tags;reference;sourceUrl
+BANANAL;planta;Plantação de bananeiras.;banana,lavoura,tropical;Botânica geral
+CACAUAL;planta;Plantação de cacaueiros.;cacau,lavoura,bahia;Botânica geral
+CAFEZAL;planta;Plantação de cafeeiros.;cafe,lavoura,fazenda;Botânica geral
+LARANJAL;planta;Plantação de laranjeiras.;laranja,lavoura,pomar;Botânica geral
+ARROZAL;planta;Plantação de arroz, geralmente alagada.;arroz,lavoura,alagado;Botânica geral
+VINHEDO;planta;Plantação de videiras para produção de uvas.;uva,videira,vinho;Botânica geral
+OLIVAL;planta;Plantação de oliveiras.;oliveira,azeite,lavoura;Botânica geral
+PASTAGEM;planta;Terreno coberto de capim para alimentar o gado.;capim,gado,fazenda;Botânica geral
+FLORAÇÃO;planta;Período em que as plantas se cobrem de flores.;flores,primavera,planta;Botânica geral
+CEREAL;planta;Planta de grãos usados na alimentação, como o trigo e o arroz.;graos,lavoura,alimento;Família Poaceae
+BULBO;planta;Caule subterrâneo em forma de bola, como o da cebola e o da tulipa.;caule,subterraneo,cebola;Botânica geral
+RIZOMA;planta;Caule que cresce sob a terra, como o do gengibre.;caule,subterraneo,gengibre;Botânica geral
+ESTOLÃO;planta;Caule rasteiro que dá origem a novas plantas, como no morangueiro.;caule,rasteiro,morango;Botânica geral
+FRUTA;planta;Fruto comestível e doce de uma planta.;fruto,doce,pomar;Botânica geral
+LÁTEX;planta;Líquido branco que escorre de certas plantas, como a seringueira.;seringueira,borracha,liquido;Botânica geral
+RESINA;planta;Substância pegajosa que escorre de certas árvores.;arvore,pegajosa,aroma;Botânica geral
+BÁLSAMO;planta;Resina aromática de certas árvores, usada em perfumes e remédios.;resina,aroma,perfume,remedio;Botânica geral
+CORTIÇA;planta;Casca leve e porosa do sobreiro, usada em rolhas.;casca,rolha,sobreiro;Quercus suber
+SOBREIRO;arvore;Árvore de cuja casca se extrai a cortiça.;arvore,cortica,casca;Quercus suber
+ARARUTA;planta;Planta de cujas raízes se extrai um amido fino.;raiz,amido,tropical;Maranta arundinacea
+BIRIBA;fruto;Fruta de casca amarela com saliências e polpa branca e doce.;fruta,amarela,doce,polpa;Annona mucosa
+BAUHÍNIA;arvore;Árvore de flores rosadas e folhas em forma de pata.;arvore,flores,rosa,pata de vaca;Gênero Bauhinia
+FÚCSIA;flor;Planta de flores pendentes em duas cores, parecidas com brincos.;flor,pendente,colorida,jardim;Gênero Fuchsia
+MIMOSA;flor;Planta cujas folhas se fecham ao serem tocadas.;folhas,toque,sensitiva,jardim;Mimosa pudica
+ÍRIS;flor;Flor de três pétalas grandes e três menores, de várias cores.;flor,petalas,jardim;Gênero Iris
+HUMUS;elemento;Matéria orgânica escura que enriquece o solo.;solo,materia organica,terra;Geologia
+AQUÍFERO;elemento;Camada subterrânea de rocha que guarda água.;agua,subsolo,reserva;Geologia
+FONTE;elemento;Lugar de onde brota água da terra.;agua,nascente,terra;Geografia física
+BORRASCA;fenomeno;Tempestade súbita de vento e chuva.;tempestade,vento,chuva;Meteorologia
+BONANÇA;fenomeno;Calmaria do mar depois da tempestade.;mar,calma,tempestade;Meteorologia
+CALMARIA;fenomeno;Ausência total de vento sobre o mar.;vento,mar,calma;Meteorologia
+BARRANCA;elemento;Margem alta e íngreme de um rio.;rio,margem,ribanceira;Geografia física
+GARGANTA;elemento;Passagem estreita entre montanhas.;montanha,passagem,vale;Geografia física
+CÂNION;elemento;Vale profundo e estreito escavado por um rio.;vale,rio,rocha,profundo;Geografia física
+BAIXADA;elemento;Terreno plano e baixo, próximo ao mar ou a rios.;planicie,litoral,rio;Geografia física
+ESPIGÃO;elemento;Cume alongado de uma serra.;serra,cume,montanha;Geografia física
+COXILHA;elemento;Longa colina suave coberta de campo, típica do Rio Grande do Sul.;colina,campo,sul,pampa;Geografia física
+GRAFITE;elemento;Mineral escuro e macio de carbono, usado em lápis.;mineral,carbono,lapis;Geologia
+TALCO;elemento;Mineral muito macio, base do pó de mesmo nome.;mineral,macio,po;Geologia
+AMETISTA;elemento;Variedade roxa de quartzo, usada em joias.;pedra,roxo,quartzo,joia;Geologia
+TURQUESA;elemento;Pedra azul-esverdeada usada em joias.;pedra,azul,joia;Geologia
+OPALA;elemento;Pedra de reflexos multicoloridos.;pedra,reflexos,joia;Geologia
+JADE;elemento;Pedra verde muito apreciada na arte e na joalheria orientais.;pedra,verde,joia,asia;Geologia
+ÔNIX;elemento;Pedra de faixas pretas e brancas, usada em joias e esculturas.;pedra,preta,joia;Geologia
+JASPE;elemento;Variedade opaca de quartzo, de várias cores.;pedra,quartzo,opaca;Geologia
+ÁGATA;elemento;Variedade de quartzo de camadas coloridas.;pedra,quartzo,camadas;Geologia
+CORÍNDON;elemento;Mineral muito duro, de que são variedades o rubi e a safira.;mineral,rubi,safira,dureza;Geologia
+PIRITA;elemento;Mineral dourado conhecido como ouro dos tolos.;mineral,dourado,ferro;Geologia
+HEMATITA;elemento;Mineral escuro de ferro, de pó vermelho.;mineral,ferro,vermelho;Geologia
+BAUXITA;elemento;Minério de que se extrai o alumínio.;minerio,aluminio,vermelho;Geologia
+GALENA;elemento;Minério do qual se extrai o chumbo.;minerio,chumbo,metal;Geologia
+CAULIM;elemento;Argila branca usada em porcelana e papel.;argila,branca,porcelana;Geologia
+TURFA;elemento;Combustível formado por restos de plantas em brejos.;combustivel,brejo,plantas;Geologia
+NÍQUEL;elemento;Metal prateado resistente, usado em moedas e ligas.;metal,moeda,liga;Química
+CROMO;elemento;Metal brilhante usado para revestir peças e dar brilho a superfícies.;metal,brilho,revestimento;Química
+PLATINA;elemento;Metal precioso, branco e raro, usado em joias.;metal,precioso,joia;Química
+TITÂNIO;elemento;Metal leve e muito resistente, usado em próteses e aviões.;metal,leve,resistente;Química
+MANGANÊS;elemento;Metal usado em ligas de aço.;metal,aco,liga;Química
+COBALTO;elemento;Metal azulado usado em ligas e para dar cor azul ao vidro.;metal,azul,vidro;Química
+LÍTIO;elemento;Metal muito leve usado em baterias.;metal,leve,bateria;Química

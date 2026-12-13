@@ -1,0 +1,19 @@
+#category=animais
+word;subtype;clue;tags;reference;sourceUrl
+VIEIRA;marinho;Molusco de concha em forma de leque, com duas valvas.;molusco,concha,leque,mar;Família Pectinidae
+BÚZIO;marinho;Molusco marinho de concha em espiral, também usada como instrumento de sopro.;molusco,concha,espiral,praia;Classe Gastropoda
+CRACA;marinho;Pequeno crustáceo que se fixa em rochas e cascos de navios.;crustaceo,rocha,navio,mar;Subclasse Cirripedia
+SARGO;marinho;Peixe marinho de corpo achatado e listras escuras, comum em costões rochosos.;peixe,costao,mar,pesca;Gênero Diplodus
+XARÉU;marinho;Peixe marinho de corpo prateado e fusiforme, comum em cardumes.;peixe,cardume,mar,pesca;Gênero Caranx
+BAIACU;marinho;Peixe que incha o corpo quando ameaçado e é venenoso.;peixe,veneno,inchar,mar;Família Tetraodontidae
+CHERNE;marinho;Grande peixe de recife da família da garoupa.;peixe,recife,grande,mar;Gênero Epinephelus
+AGULHA;marinho;Peixe marinho de corpo e bico finos e alongados.;peixe,bico,fino,mar;Família Belonidae
+MOREIA;marinho;Peixe de corpo de cobra que vive em tocas de recifes.;peixe,recife,toca,mar;Família Muraenidae
+SURURU;marinho;Molusco de manguezal parecido com o mexilhão, típico do Nordeste.;molusco,mangue,nordeste;Mytella charruana
+PESCADA;marinho;Peixe marinho de carne branca e macia, comum no Brasil.;peixe,mar,pesca,carne branca;Gênero Cynoscion
+GUAIÚBA;marinho;Peixe marinho de cauda amarela, típico de recifes.;peixe,recife,amarelo,mar;Ocyurus chrysurus
+NAMORADO;marinho;Peixe marinho de carne branca, muito apreciado, típico do litoral brasileiro.;peixe,litoral,brasil,pesca;Pseudopercis numida
+ALBACORA;marinho;Tipo de atum de nadadeiras amarelas.;atum,peixe,amarelo,mar;Thunnus albacares
+BIJUPIRÁ;marinho;Grande peixe marinho de corpo alongado e carne apreciada.;peixe,grande,mar,pesca;Rachycentron canadum
+BERBIGÃO;marinho;Molusco de concha comum em manguezais, também chamado vôngole.;molusco,mangue,concha;Anomalocardia flexuosa
+CARAMURU;marinho;Nome popular de uma moreia, peixe que vive em tocas de recifes.;peixe,moreia,recife;Família Muraenidae

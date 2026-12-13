@@ -1,0 +1,42 @@
+#category=biblicas
+word;subtype;clue;tags;reference;sourceUrl
+ASQUENAZ;personagem;Filho de Gômer e neto de Jafé, citado na tabela das nações.;jafe,gomer,nacoes,genealogia;Gênesis 10
+DODANIM;personagem;Filho de Javã, citado na tabela das nações.;java,jafe,nacoes;Gênesis 10
+SABTECÁ;personagem;Filho de Cuxe, citado na tabela das nações.;cuxe,cam,nacoes;Gênesis 10
+NEBAIOTE;personagem;Filho mais velho de Ismael.;ismael,filho,genealogia;Gênesis 25
+QUEDAR;personagem;Filho de Ismael, antepassado de tribos nômades.;ismael,genealogia,nomades;Gênesis 25
+MAALATE;personagem;Filha de Ismael que se casou com Esaú.;esau,ismael,esposa;Gênesis 28
+ELISEBA;personagem;Esposa de Arão, irmã de Naassom.;arao,esposa,naassom;Êxodo 6
+PUTIEL;personagem;Sogro de Eleazar, filho de Arão.;eleazar,arao,fineias,genealogia;Êxodo 6
+AZAZEL;conceito;Nome ligado ao bode enviado ao deserto no dia da expiação.;bode,deserto,expiacao,levitico;Levítico 16
+JESURUM;conceito;Nome poético de Israel usado por Moisés em seu cântico.;israel,moises,cantico,deuteronomio;Deuteronômio 32
+SELUMIEL;personagem;Chefe da tribo de Simeão no recenseamento do deserto.;simeao,tribo,deserto,recenseamento;Números 1
+ELIASAFE;personagem;Chefe da tribo de Gade no recenseamento do deserto.;gade,tribo,deserto,recenseamento;Números 1
+ELIZUR;personagem;Chefe da tribo de Rúben no recenseamento do deserto.;rubem,tribo,deserto,recenseamento;Números 1
+ABIDÃ;personagem;Chefe da tribo de Benjamim no recenseamento do deserto.;benjamim,tribo,deserto,recenseamento;Números 1
+AIEZER;personagem;Chefe da tribo de Dã no recenseamento do deserto.;da,tribo,deserto,recenseamento;Números 1
+PAGIEL;personagem;Chefe da tribo de Aser no recenseamento do deserto.;aser,tribo,deserto,recenseamento;Números 1
+AÍRA;personagem;Chefe da tribo de Naftali no recenseamento do deserto.;naftali,tribo,deserto,recenseamento;Números 1
+OREBE;personagem;Príncipe de Midiã morto na rocha que recebeu o seu nome, na batalha de Gideão.;gideao,midia,principe,batalha;Juízes 7
+ZEEBE;personagem;Príncipe de Midiã morto no lagar que recebeu o seu nome, na batalha de Gideão.;gideao,midia,principe,batalha;Juízes 7
+ZEBA;personagem;Rei de Midiã cujo nome vem primeiro, na dupla de reis capturados por Gideão.;gideao,midia,rei;Juízes 8
+ZALMUNA;personagem;Rei de Midiã cujo nome vem depois, na dupla de reis capturados por Gideão.;gideao,midia,rei;Juízes 8
+ZEBUL;personagem;Governador de Siquém que avisou Abimeleque da rebelião de Gaal.;abimeleque,siquem,gaal;Juízes 9
+HANUM;personagem;Rei dos amonitas que humilhou os mensageiros de Davi.;davi,amonitas,mensageiros;2 Samuel 10
+SOBAQUE;personagem;Chefe do exército sírio derrotado por Davi.;davi,siria,exercito,batalha;2 Samuel 10
+TALMAI;personagem;Rei de Gesur, avô materno de Absalão.;absalao,gesur,rei;2 Samuel 3
+HADADE;personagem;Príncipe edomita que se opôs a Salomão.;salomao,edom,oposicao;1 Reis 11
+REZOM;personagem;Chefe sírio que reinou em Damasco e se opôs a Salomão.;salomao,damasco,siria,oposicao;1 Reis 11
+TIBNI;personagem;Rival de Onri pelo trono de Israel depois de Zinri.;onri,israel,trono,zinri;1 Reis 16
+ETBAAL;personagem;Rei dos sidônios, pai de Jezabel.;jezabel,sidom,rei;1 Reis 16
+SAFATE;personagem;Pai do profeta Eliseu, de Abel-Meolá.;eliseu,profeta,pai;1 Reis 19
+MESSA;personagem;Rei de Moabe que se rebelou contra Israel depois da morte de Acabe.;moabe,rei,acabe,rebeliao;2 Reis 3
+BIGTÃ;personagem;Eunuco que tramou contra o rei Assuero, denunciado por Mardoqueu.;assuero,mardoqueu,eunuco,conspiracao;Ester 2
+TERES;personagem;Eunuco que tramou contra o rei Assuero, junto com Bigtã.;assuero,mardoqueu,eunuco,conspiracao;Ester 2
+HEGAI;personagem;Eunuco do rei Assuero, responsável pelas mulheres, que cuidou de Ester.;ester,assuero,eunuco,mulheres;Ester 2
+BARAQUEL;personagem;Pai de Eliú, o buzita, que falou depois dos amigos de Jó.;eliu,jo,buzita;Jó 32
+JEMIMA;personagem;Primeira das três filhas de Jó nascidas depois da restauração.;jo,filhas,restauracao;Jó 42
+QUEZIA;personagem;Segunda das três filhas de Jó nascidas depois da restauração.;jo,filhas,restauracao;Jó 42
+CLÓPAS;personagem;Marido de uma das Marias que estavam junto à cruz de Jesus.;maria,cruz,jesus,mulheres;João 19
+ESCEVA;personagem;Sacerdote judeu cujos filhos tentaram expulsar demônios em nome de Jesus e Paulo.;paulo,efeso,demonios,filhos;Atos 19
+SILVANO;personagem;Colaborador de Pedro e de Paulo, também chamado Silas.;silas,pedro,paulo,carta;1 Pedro 5

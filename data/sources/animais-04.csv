@@ -1,0 +1,27 @@
+#category=animais
+word;subtype;clue;tags;reference;sourceUrl
+ARARAÚNA;aereo;Arara de peito amarelo e dorso azul.;ave,arara,azul,amarelo;Ara ararauna
+GARANHÃO;terrestre;Cavalo macho usado para reprodução.;cavalo,macho,fazenda;Equus caballus
+PERDIGÃO;aereo;Macho da perdiz.;ave,perdiz,macho,campo;Família Phasianidae
+QUELÔNIO;terrestre;Réptil de casco, como a tartaruga e o jabuti.;reptil,casco,tartaruga;Ordem Testudines
+MAMÍFERO;terrestre;Animal que amamenta os filhotes.;leite,filhotes,pelos;Classe Mammalia
+PRIMATA;terrestre;Mamífero de mãos que seguram, como o macaco.;macaco,maos,mamifero;Ordem Primates
+ROEDOR;terrestre;Mamífero de dentes incisivos que não param de crescer, como o rato.;rato,dentes,mamifero;Ordem Rodentia
+FELINO;terrestre;Mamífero carnívoro de garras retráteis, como o gato e o leão.;gato,leao,garras;Família Felidae
+CANÍDEO;terrestre;Mamífero da família do cão, como o lobo e a raposa.;lobo,raposa,cao;Família Canidae
+BOVINO;terrestre;Animal da família do boi, da vaca e do búfalo.;boi,vaca,gado;Subfamília Bovinae
+EQUINO;terrestre;Animal da família do cavalo, do burro e da zebra.;cavalo,burro,zebra;Família Equidae
+OVINO;terrestre;Animal da família da ovelha e do carneiro.;ovelha,carneiro,la;Ovis aries
+CAPRINO;terrestre;Animal da família da cabra e do bode.;cabra,bode,chifres;Capra hircus
+SUÍNO;terrestre;Animal da família do porco.;porco,fazenda;Família Suidae
+RÉPTIL;terrestre;Animal de pele escamosa, como a cobra e o lagarto.;cobra,lagarto,escamas;Classe Reptilia
+ANFÍBIO;terrestre;Animal como o sapo e a rã, que vive na água e na terra.;sapo,ra,agua;Classe Amphibia
+INSETO;terrestre;Animal de seis patas, como a formiga e a abelha.;formiga,abelha,patas;Classe Insecta
+MOLUSCO;marinho;Animal de corpo mole, como o caracol, a lula e a ostra.;caracol,lula,ostra;Filo Mollusca
+CETÁCEO;marinho;Mamífero marinho como a baleia e o golfinho.;baleia,golfinho,mar;Ordem Cetacea
+PINTO;terrestre;Filhote recém-nascido da galinha.;galinha,filhote,fazenda;Gallus gallus domesticus
+NAJA;terrestre;Cobra venenosa que abre o capelo, da Ásia e da África.;cobra,veneno,capelo;Gênero Naja
+URUTU;terrestre;Serpente peçonhenta do sul do Brasil.;cobra,veneno,sul,brasil;Bothrops alternatus
+SOCÓ;aereo;Ave pernalta de hábitos noturnos, parente da garça.;ave,garca,noite,brejo;Família Ardeidae
+ARACARI;aereo;Pequeno tucano de bico listrado.;ave,tucano,bico,floresta;Gênero Pteroglossus
+BICUDO;aereo;Pequena ave canora de bico forte, ameaçada de extinção.;ave,canto,bico,ameacada;Sporophila maximiliani

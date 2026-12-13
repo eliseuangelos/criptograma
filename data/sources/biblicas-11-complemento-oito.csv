@@ -1,0 +1,49 @@
+#category=biblicas
+word;subtype;clue;tags;reference;sourceUrl
+MATANIAS;personagem;Nome original do rei Zedequias, antes de ser mudado pelo rei da Babilônia.;zedequias,babilonia,juda,rei;2 Reis 24
+MATATIAS;personagem;Antepassado de Jesus citado na genealogia de Lucas.;genealogia,jesus,lucas,antepassado;Lucas 3
+SESBAZAR;personagem;Príncipe de Judá a quem Ciro entregou os utensílios do templo.;ciro,templo,juda,retorno;Esdras 1
+OOLIBAMA;personagem;Filha de Aná e esposa de Esaú.;esau,esposa,edom,genealogia;Gênesis 36
+ZIBEÃO;personagem;Heveu cuja neta Oolibama se casou com Esaú.;esau,oolibama,heveu;Gênesis 36
+JOBABE;personagem;Rei de Edom, filho de Zera, de Bozra.;edom,rei,genealogia;Gênesis 36
+MAGDIEL;personagem;Chefe edomita citado quase no fim da lista de Esaú, em Gênesis 36.;esau,edom,chefe;Gênesis 36
+JERUBAAL;personagem;Nome dado a Gideão depois de destruir o altar de Baal.;gideao,baal,altar,juiz;Juízes 6
+ABEDNEGO;personagem;Nome babilônico de Azarias, lançado na fornalha com seus amigos.;azarias,fornalha,babilonia,daniel;Daniel 3
+BARJESUS;personagem;Mago judeu e falso profeta que se opôs a Paulo em Pafos.;paulo,pafos,mago,elimas;Atos 13
+BANDEIRA;objeto;Estandarte que dá nome ao altar Jeová-Nissi, erguido por Moisés depois da vitória sobre Amaleque.;moises,amaleque,altar,vitoria;Êxodo 17
+FRAQUEZA;conceito;Condição em que, segundo Paulo, o poder de Cristo se aperfeiçoa.;paulo,cristo,poder,graca;2 Coríntios 12
+GRANDEZA;conceito;Atributo de Deus louvado por Davi, junto com o poder, a glória e a majestade.;davi,louvor,deus,poder;1 Crônicas 29
+CEGUEIRA;conceito;Condição de Saulo depois do encontro com Cristo no caminho de Damasco.;saulo,damasco,paulo,conversao;Atos 9
+CABRESTO;objeto;Peça do dono que o jumento reconhece, segundo Isaías, ao contrário de Israel.;isaias,jumento,israel,dono;Isaías 1
+CONTENDA;conceito;Briga que Provérbios compara ao rompimento de uma represa de águas.;proverbios,briga,agua;Provérbios 17
+DOUTRINA;conceito;Ensino que Paulo mandou Timóteo guardar com cuidado.;paulo,timoteo,ensino,igreja;1 Timóteo 4
+MEDIADOR;conceito;Título de Cristo entre Deus e os homens, segundo Paulo.;paulo,cristo,deus,homens;1 Timóteo 2
+MOCIDADE;conceito;Tempo em que o Pregador manda lembrar-se do Criador.;eclesiastes,juventude,criador;Eclesiastes 12
+OPRESSOR;personagem;Aquele que, segundo o salmista, o rei justo esmagaria.;salmos,rei,justica,povo;Salmos 72
+RESPOSTA;conceito;Quando é branda, desvia o furor, segundo Provérbios.;proverbios,furor,palavra;Provérbios 15
+TENTADOR;personagem;Título do diabo quando se aproximou de Jesus no deserto.;diabo,jesus,deserto,tentacao;Mateus 4
+TORMENTO;conceito;Sofrimento do rico no Hades, na parábola de Lázaro.;rico,lazaro,hades,parabola;Lucas 16
+VENCEDOR;personagem;Aquele a quem Cristo promete dar de comer da árvore da vida, no Apocalipse.;apocalipse,arvore da vida,promessa;Apocalipse 2
+VINGADOR;personagem;Título de Deus contra quem prejudica o irmão, segundo Paulo.;paulo,deus,justica,tessalonicenses;1 Tessalonicenses 4
+VIRTUOSA;conceito;Adjetivo da mulher cujo valor, segundo Provérbios, excede o de rubis.;proverbios,mulher,valor,rubis;Provérbios 31
+MANJAR;conceito;Comida fina do rei que Daniel recusou comer.;daniel,rei,comida,babilonia;Daniel 1
+FARDO;conceito;O que Jesus disse ser leve, ao convidar os cansados.;jesus,cansados,jugo,descanso;Mateus 11
+GOVERNO;conceito;O que, segundo Isaías, estará sobre os ombros do Menino que nos nasceu.;isaias,messias,menino,profecia;Isaías 9
+OUSADIA;conceito;Coragem que o Sinédrio notou em Pedro e João.;pedro,joao,sinedrio,atos;Atos 4
+REINADO;conceito;Período de governo de um rei, como o de Tibério citado por Lucas.;tiberio,lucas,rei,governo;Lucas 3
+REPOUSO;conceito;Descanso prometido ao povo de Deus, segundo Hebreus.;hebreus,sabado,descanso,promessa;Hebreus 4
+VONTADE;conceito;O que, no Pai-Nosso, pedimos que seja feita na terra como no céu.;pai nosso,jesus,ceu,oracao;Mateus 6
+POBREZA;conceito;O que Cristo assumiu para nos enriquecer, segundo Paulo.;paulo,cristo,riqueza,corintios;2 Coríntios 8
+NUDEZ;conceito;O que Cam viu do pai Noé e que Sem e Jafé cobriram.;noe,cam,sem,jafe;Gênesis 9
+ENGANO;conceito;Artimanha de Jacó, com a ajuda de Rebeca, para receber a bênção de Isaque.;jaco,rebeca,isaque,bencao;Gênesis 27
+OFENSA;conceito;O que, no Pai-Nosso, pedimos que Deus perdoe.;pai nosso,perdao,jesus,oracao;Mateus 6
+BAINHA;objeto;Estojo onde Pedro devia guardar a espada, por ordem de Jesus.;pedro,espada,jesus,getsemani;João 18
+ESTACA;objeto;O que Jael cravou na têmpora de Sísera.;jael,sisera,tenda,juizes;Juízes 4
+MARTELO;objeto;Ferramenta com que Jael cravou a estaca em Sísera.;jael,sisera,tenda,juizes;Juízes 4
+ODRE;objeto;Recipiente de couro para leite ou vinho, como o que Jael abriu para Sísera.;jael,sisera,leite,couro;Juízes 4
+POTE;objeto;Recipiente de farinha da viúva de Sarepta, que não se esvaziou.;elias,sarepta,viuva,farinha;1 Reis 17
+MOINHO;objeto;Onde, segundo Jesus, duas mulheres moerão, e uma será tomada.;jesus,volta,mulheres,ceu;Mateus 24
+TIJOLO;objeto;Material com que se construiu a torre de Babel.;babel,torre,sinar;Gênesis 11
+BETUME;objeto;Substância usada como argamassa na torre de Babel.;babel,torre,argamassa;Gênesis 11
+PRUMO;objeto;Instrumento que Deus mostrou a Amós, numa visão de um muro.;amos,visao,muro,profeta;Amós 7
+CORDEL;objeto;Fio de medir que um homem tinha na mão, na visão de Zacarias.;zacarias,visao,jerusalem,medida;Zacarias 2

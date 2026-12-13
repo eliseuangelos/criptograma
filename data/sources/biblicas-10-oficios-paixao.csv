@@ -1,0 +1,59 @@
+#category=biblicas
+word;subtype;clue;tags;reference;sourceUrl
+ELDADE;personagem;Homem que profetizou no arraial com Medade, quando o Espírito veio sobre os anciãos.;medade,moises,profecia,deserto;Números 11
+MEDADE;personagem;Homem que profetizou no arraial com Eldade, quando o Espírito veio sobre os anciãos.;eldade,moises,profecia,deserto;Números 11
+CALCOL;personagem;Terceiro dos sábios citados em 1 Reis 4, cuja fama Salomão superou.;salomao,sabedoria,sabios;1 Reis 4
+DARDA;personagem;Último dos sábios citados em 1 Reis 4, cuja fama Salomão superou.;salomao,sabedoria,sabios;1 Reis 4
+JERAMEEL;personagem;Filho do rei que recebeu ordem de prender Baruque e Jeremias.;jeremias,baruque,rei,prisao;Jeremias 36
+ALFEU;personagem;Pai do apóstolo Tiago, citado na lista dos doze.;apostolo,tiago,pai;Mateus 10
+BERILO;objeto;Pedra preciosa citada entre os alicerces da muralha da cidade santa.;apocalipse,pedra preciosa,cidade,muralha;Apocalipse 21
+CÂNTARO;objeto;Vaso de água que a mulher samaritana deixou ao correr para a cidade.;samaritana,jesus,poco,agua;João 4
+CANDEIA;objeto;Pequena lâmpada que ninguém acende para pôr debaixo do alqueire.;jesus,luz,lampada,sermao;Mateus 5
+PERFUME;objeto;Líquido caro derramado por Maria sobre os pés de Jesus.;maria,jesus,betania,nardo;João 12
+CARIDADE;conceito;Palavra que a versão ARC usa para o amor, a maior das três virtudes.;paulo,amor,fe,esperanca;1 Coríntios 13
+MISTÉRIO;conceito;Verdade antes oculta e agora revelada, tema recorrente de Paulo.;paulo,revelacao,efesios,evangelho;Efésios 3
+TRADIÇÃO;conceito;Prática dos anciãos que Jesus criticou por anular a Palavra de Deus.;jesus,fariseus,anciaos,lei;Marcos 7
+COSTUME;conceito;Hábito de Jesus de ir à sinagoga no sábado.;jesus,sinagoga,sabado,nazare;Lucas 4
+SEGREDO;conceito;Intimidade com o Senhor que, segundo o salmista, ele concede aos que o temem.;salmos,temor,senhor,intimidade;Salmos 25
+SALÁRIO;conceito;O que o pecado paga, segundo Paulo: a morte.;paulo,pecado,morte,romanos;Romanos 6
+SENTENÇA;conceito;Decisão do juiz, como a que Pilatos pronunciou contra Jesus.;pilatos,jesus,julgamento,condenacao;João 19
+ACUSAÇÃO;conceito;O que Pilatos perguntou aos judeus que lhe trouxeram Jesus.;pilatos,jesus,judeus,julgamento;João 18
+TRAIÇÃO;conceito;Ato de Judas ao entregar Jesus com um beijo.;judas,jesus,beijo,getsemani;Lucas 22
+NEGAÇÃO;conceito;Ato de Pedro ao dizer três vezes que não conhecia Jesus.;pedro,jesus,galo,patio;Mateus 26
+AGONIA;conceito;Angústia de Jesus no Getsêmani, quando o suor se tornou como gotas de sangue.;jesus,getsemani,oracao,suor;Lucas 22
+ABANDONO;conceito;Sentimento expresso por Jesus na cruz: por que me desamparaste?;jesus,cruz,clamor,salmo 22;Mateus 27
+SEDE;conceito;Necessidade que Jesus disse ter na cruz, ao pedir de beber.;jesus,cruz,esponja,vinagre;João 19
+SUOR;conceito;Gotas como de sangue que Jesus derramou no Getsêmani.;jesus,getsemani,angustia,oracao;Lucas 22
+LÁGRIMA;conceito;O que a mulher pecadora usou para molhar os pés de Jesus.;jesus,mulher,fariseu,perfume;Lucas 7
+CHORO;conceito;Reação de Jesus diante do túmulo de Lázaro.;jesus,lazaro,betania,tumulo;João 11
+DANÇA;conceito;O que Miriã e as mulheres fizeram com pandeiros, depois da travessia do mar.;miria,pandeiro,mar vermelho,louvor;Êxodo 15
+CÂNTICO;conceito;Canto de louvor, como o de Moisés depois da travessia do mar.;moises,louvor,mar vermelho,musica;Êxodo 15
+HINO;conceito;Canto que Jesus e os discípulos entoaram antes de sair para o monte das Oliveiras.;jesus,discipulos,ceia,oliveiras;Mateus 26
+MÚSICA;conceito;Som que o irmão mais velho ouviu ao voltar do campo, na casa do pai.;filho prodigo,festa,irmao,parabola;Lucas 15
+ALAÚDE;objeto;Instrumento de cordas citado no último salmo.;salmos,louvor,instrumento,cordas;Salmos 150
+UNÇÃO;conceito;Derramamento de óleo sobre alguém separado para um serviço.;oleo,sacerdote,rei,separacao;1 João 2
+NAÇÃO;conceito;Povo que Deus prometeu fazer de Abraão.;abraao,promessa,povo,israel;Gênesis 12
+OPRESSÃO;conceito;Sofrimento imposto aos israelitas no Egito, que Deus viu e ouviu.;egito,israelitas,farao,libertacao;Êxodo 3
+REBELIÃO;acontecimento;Levante de Coré, Datã e Abirão contra Moisés.;core,data,abirao,moises;Números 16
+DIVISÃO;conceito;O que Jesus disse que viria à terra no lugar da paz, entre familiares.;jesus,familia,paz,lucas;Lucas 12
+ADIVINHO;personagem;Pessoa condenada pela Lei por tentar prever o futuro por meios ocultos.;lei,magia,deuteronomio,proibicao;Deuteronômio 18
+MÁGICO;personagem;Homem do Egito que imitou os sinais de Moisés diante do faraó.;egito,farao,moises,sinais;Êxodo 7
+ESCRIVÃO;personagem;Cargo de Safã, que leu a Lei ao rei Josias.;safa,josias,lei,rei;2 Reis 22
+COPEIRO;personagem;Cargo de Neemias junto ao rei da Pérsia.;neemias,persia,rei,vinho;Neemias 1
+PADEIRO;personagem;Prisioneiro do faraó cujo sonho José interpretou: aves comiam o pão da cesta.;jose,farao,prisao,sonho;Gênesis 40
+EUNUCO;personagem;Oficial etíope da rainha Candace, batizado por Filipe.;candace,filipe,batismo,etiopia;Atos 8
+TRIBUNO;personagem;Comandante romano que prendeu Paulo em Jerusalém.;paulo,jerusalem,templo,romanos;Atos 21
+ATALAIA;personagem;Vigia que Deus fez de Ezequiel para advertir Israel.;ezequiel,vigia,advertencia,israel;Ezequiel 3
+ARQUEIRO;personagem;Soldado com arco, como os que feriram Saul no monte Gilboa.;saul,gilboa,arco,filisteus;1 Samuel 31
+FUNDEIRO;personagem;Soldado benjamita que acertava a pedra num fio de cabelo.;benjamim,funda,pedra,guerra;Juízes 20
+PORTEIRA;personagem;Criada que guardava a porta e reconheceu Pedro na noite da negação.;pedro,negacao,criada,sumo sacerdote;João 18
+CRIADA;personagem;Mulher que perguntou a Pedro se ele era discípulo de Jesus.;pedro,jesus,negacao,patio;João 18
+SERVA;personagem;Mulher que servia numa casa, como Agar a Sara.;agar,sara,abraao,ismael;Gênesis 16
+ESCRAVA;personagem;Moça de Filipos que adivinhava e foi libertada do espírito por Paulo.;paulo,filipos,espirito,adivinhacao;Atos 16
+PRINCESA;personagem;Filha de rei, como as muitas esposas de Salomão.;salomao,esposas,rei,corte;1 Reis 11
+RAINHA;personagem;Título de Ester, de Vasti e da visitante de Salomão vinda de Sabá.;ester,vasti,saba,salomao;Ester 2
+CURTIDOR;personagem;Ofício de Simão, em cuja casa em Jope Pedro se hospedou.;simao,pedro,jope,visao;Atos 9
+OURIVES;personagem;Artesão de metais preciosos, como Demétrio, de Éfeso.;demetrio,efeso,paulo,diana;Atos 19
+MERCADOR;personagem;Homem que procurava boas pérolas, na parábola de Jesus.;jesus,parabola,perola,reino;Mateus 13
+CAMBISTA;personagem;Quem trocava moedas no templo, cujas mesas Jesus derrubou.;jesus,templo,mesas,moedas;Mateus 21
+CEIFEIRO;personagem;Trabalhador da colheita, de que Jesus disse serem poucos.;jesus,colheita,seara,missao;Mateus 9

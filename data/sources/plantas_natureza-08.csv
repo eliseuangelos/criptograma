@@ -1,0 +1,29 @@
+#category=plantas_natureza
+word;subtype;clue;tags;reference;sourceUrl
+ARCO-ÍRIS;fenomeno;Arco de sete cores que aparece no céu quando a chuva e o sol se encontram.;chuva,sol,cores,ceu;Meteorologia
+PÔR-DO-SOL;fenomeno;Momento em que o Sol desaparece no horizonte ao fim do dia.;sol,tarde,horizonte,crepusculo;Astronomia
+ERVA-DOCE;planta;Erva de sementes aromáticas e sabor suave, usada em chás e doces.;erva,aroma,cha,doce;Família Apiaceae
+ERVA-MATE;planta;Árvore de cujas folhas se faz o chimarrão e o tereré.;chimarrao,sul,folhas;Ilex paraguariensis
+PAU-FERRO;arvore;Árvore de madeira muito dura, de tronco manchado.;arvore,madeira,dura,caatinga;Libidibia ferrea
+AZEDINHA;planta;Erva de folhas ácidas usadas em saladas e sopas.;erva,acida,folhas,salada;Rumex acetosa
+CAFEEIRO;arvore;Arbusto que produz o café.;arbusto,cafe,fazenda,grao;Coffea arabica
+CARQUEJA;planta;Erva amarga usada em chás para o estômago e o fígado.;erva,cha,amargo,medicinal;Baccharis trimera
+TANSAGEM;planta;Erva de folhas largas usada em remédios caseiros.;erva,folhas,medicinal;Plantago major
+ESTRAGÃO;planta;Erva aromática de sabor anisado, usada na culinária.;erva,tempero,aroma,anis;Artemisia dracunculus
+ALMEIRÃO;planta;Hortaliça de folhas amargas, da mesma família da chicória.;horta,folhas,amargo,salada;Cichorium intybus
+JACATUPÉ;planta;Raiz suculenta e doce, de casca fina, comida crua.;raiz,doce,crua,horta;Pachyrhizus erosus
+MIOSÓTIS;flor;Pequena flor azul, também chamada não-me-esqueças.;flor,azul,pequena,jardim;Gênero Myosotis
+SALMOURA;elemento;Água muito salgada, como a de salinas.;sal,agua,salina;Geologia
+ARGILITO;elemento;Rocha sedimentar formada de argila endurecida.;rocha,argila,sedimentar;Geologia
+LIMONITA;elemento;Minério de ferro de cor amarelada ou marrom.;minerio,ferro,amarelo;Geologia
+JUREMA;arvore;Árvore espinhosa do sertão, de casca usada em remédios e rituais.;arvore,sertao,espinhos,medicinal;Mimosa tenuiflora
+SENE;planta;Planta de folhas usadas como laxante natural.;folhas,medicinal,cha;Gênero Senna
+BARDANA;planta;Planta de folhas grandes e frutos cheios de ganchos que grudam na roupa.;folhas,ganchos,medicinal;Arctium lappa
+MENTA;planta;Erva de óleo refrescante usada em balas, chicletes e pastas de dente.;erva,aroma,cha,doce;Gênero Mentha
+AIPO;planta;Outro nome do salsão, de talos crocantes e aromáticos.;horta,talos,aroma;Apium graveolens
+CARÁ;planta;Tubérculo de casca escura, comido cozido.;tuberculo,horta,cozido;Gênero Dioscorea
+AIPIM;planta;Outro nome da mandioca mansa.;raiz,mandioca,cozido;Manihot esculenta
+CITRINO;elemento;Quartzo amarelo usado em joias.;quartzo,amarelo,joia;Geologia
+GIPSITA;elemento;Mineral de sulfato de cálcio, de que se obtém o gesso.;mineral,calcio,gesso;Geologia
+HALITA;elemento;Nome mineral do sal de cozinha.;sal,mineral,cristal;Geologia
+SÍLEX;elemento;Pedra muito dura, usada na pré-história para fazer ferramentas e acender fogo.;pedra,dura,pre historia;Geologia

@@ -1,0 +1,27 @@
+#category=plantas_natureza
+word;subtype;clue;tags;reference;sourceUrl
+FLOR;flor;Parte da planta que dá origem ao fruto, de cores e perfumes variados.;planta,perfume,cores,jardim;Botânica geral
+JACA;fruto;Grande fruto de casca com espinhos moles e gomos amarelos adocicados.;fruta,tropical,gomos,arvore;Artocarpus heterophyllus
+JILÓ;fruto;Fruto verde de sabor amargo, usado como legume.;legume,amargo,verde,horta;Solanum gilo
+MURTA;planta;Arbusto de folhas aromáticas e flores brancas, comum em cercas vivas.;arbusto,aroma,cerca,flores;Myrtus communis
+COCAL;planta;Terreno com muitos coqueiros ou palmeiras.;coqueiros,palmeiras,litoral;Botânica geral
+LAJEDO;elemento;Grande rocha lisa e plana, comum no Nordeste.;rocha,nordeste,lisa;Geologia
+MANGAL;elemento;Terreno de mangue, alagado pela maré.;mangue,mare,lama;Geografia física
+NÉVOA;fenomeno;Neblina leve que paira sobre campos e rios.;neblina,umidade,manha;Meteorologia
+RESSACA;fenomeno;Agitação violenta do mar, com ondas que invadem a praia.;mar,ondas,praia;Meteorologia
+TALUDE;elemento;Terreno inclinado de uma encosta ou aterro.;encosta,declive,terra;Geografia física
+DOLINA;elemento;Depressão circular em terreno calcário.;calcario,depressao,terreno;Geologia
+FLUORITA;elemento;Mineral de cores variadas que brilha sob luz ultravioleta.;mineral,cores,brilho;Geologia
+DOLOMITA;elemento;Rocha parecida com o calcário, rica em magnésio.;rocha,calcario,magnesio;Geologia
+CALCITA;elemento;Mineral formado de carbonato de cálcio, base do calcário.;mineral,calcario,calcio;Geologia
+XISTO;elemento;Rocha que se separa em lâminas.;rocha,laminas,metamorfica;Geologia
+GNAISSE;elemento;Rocha metamórfica de faixas claras e escuras.;rocha,faixas,metamorfica;Geologia
+PÔMICE;elemento;Rocha vulcânica leve e porosa, também chamada pedra-pomes.;rocha,vulcao,leve,porosa;Geologia
+CHAMA;fenomeno;Língua de fogo produzida pela queima de gases.;fogo,luz,calor;Ciências naturais
+FAÍSCA;fenomeno;Pequena partícula incandescente que salta do fogo.;fogo,brasa,luz;Ciências naturais
+FUMAÇA;fenomeno;Gases e partículas que sobem de um fogo.;fogo,gases,ar;Ciências naturais
+CINZA;elemento;Resto do que foi queimado.;fogo,po,cinzento;Ciências naturais
+VAPOR;fenomeno;Estado gasoso da água.;agua,gas,calor,nuvem;Ciências naturais
+POEIRA;elemento;Terra fina e seca que o vento levanta.;terra,vento,seca;Ciências naturais
+SEIXO;elemento;Pedra arredondada e lisa de leito de rio.;pedra,rio,lisa;Geologia
+GRAVETO;planta;Pequeno galho seco.;galho,seco,lenha;Botânica geral

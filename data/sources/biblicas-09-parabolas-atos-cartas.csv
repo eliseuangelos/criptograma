@@ -1,0 +1,85 @@
+#category=biblicas
+word;subtype;clue;tags;reference;sourceUrl
+VARA;objeto;O que Moisés tinha na mão e se transformou em serpente diante do faraó.;moises,serpente,farao,milagre;Êxodo 4
+VOTO;conceito;Promessa solene feita por Jefté antes de lutar contra os amonitas.;jefte,promessa,batalha;Juízes 11
+MURO;objeto;Estrutura que Neemias reconstruiu em cinquenta e dois dias.;neemias,jerusalem,reconstrucao;Neemias 6
+ROLO;objeto;Escrito enrolado, como o que Jeremias ditou a Baruque.;jeremias,baruque,escrita;Jeremias 36
+CACO;objeto;Fragmento de barro com que Jó raspava as feridas.;jo,ferida,sofrimento,barro;Jó 2
+FAVO;objeto;Doçura de mel que o salmista compara à palavra do Senhor.;salmos,mel,palavra,docura;Salmos 19
+COVA;lugar;Lugar onde Daniel foi lançado entre os leões.;daniel,leoes,dario,noite;Daniel 6
+SINO;objeto;Instrumento de som vazio, imagem de quem fala sem amor.;paulo,amor,corintios,som;1 Coríntios 13
+TAÇA;objeto;Vaso de beber, usado nas pragas derramadas no Apocalipse.;apocalipse,anjos,pragas;Apocalipse 16
+BOTE;objeto;Pequena embarcação que os marinheiros baixaram ao mar na viagem de Paulo.;paulo,navio,tempestade,marinheiros;Atos 27
+TÁBUA;objeto;Placa de pedra em que Deus escreveu os mandamentos.;mandamentos,sinai,moises,pedra;Êxodo 24
+LIMPO;conceito;Palavra que a Lei usava para os animais que se podia comer.;lei,animais,alimento,levitico;Levítico 11
+SORTE;conceito;Meio usado para repartir a terra de Canaã entre as tribos.;josue,tribos,terra,divisao;Josué 18
+CETRO;objeto;Bastão de ouro que o rei estendeu a Ester.;ester,assuero,rei,ouro;Ester 5
+LIVRO;objeto;Escrito da Lei que Esdras leu ao povo diante da Porta das Águas.;esdras,lei,povo,leitura;Neemias 8
+BRASA;objeto;O que o serafim tocou nos lábios de Isaías.;isaias,serafim,labios,purificacao;Isaías 6
+BARRO;objeto;Matéria que o oleiro molda, imagem de Deus e do seu povo.;oleiro,isaias,vaso,deus;Isaías 64
+VERME;animal;Animal enviado por Deus para ferir a planta que dava sombra a Jonas.;jonas,planta,sombra,ninive;Jonas 4
+TEMPO;conceito;Segundo o Pregador, há uma estação certa para cada coisa debaixo do céu.;eclesiastes,estacao,tudo;Eclesiastes 3
+BEIJO;conceito;Sinal combinado por Judas para trair Jesus.;judas,jesus,traicao,getsemani;Mateus 26
+LENÇO;objeto;Pano tocado por Paulo que, segundo Atos, curava doenças.;paulo,efeso,cura,pano;Atos 19
+CORPO;conceito;Imagem que Paulo usa para a igreja, formada de muitos membros.;paulo,igreja,membros,cristo;1 Coríntios 12
+CARTA;objeto;Escrito enviado por Paulo às igrejas.;paulo,igrejas,epistola,escrita;Romanos 16
+CHAVE;objeto;Objeto que Cristo diz possuir, da morte e do Hades.;jesus,morte,hades,apocalipse;Apocalipse 1
+NOITE;conceito;Tempo que, na nova Jerusalém, já não existirá.;apocalipse,cidade,luz;Apocalipse 21
+IRMÃO;conceito;Palavra com que os primeiros cristãos se tratavam.;igreja,fraternidade,atos;Atos 1
+UMBRAL;objeto;Parte da porta onde foi aplicado o sangue do cordeiro na Páscoa.;pascoa,sangue,porta,egito;Êxodo 12
+IMPURO;conceito;Palavra que a Lei aplicava a certos animais proibidos como alimento.;lei,animais,alimento,levitico;Levítico 11
+IMUNDO;conceito;Palavra que o leproso devia gritar ao se aproximar de alguém.;lepra,lei,isolamento;Levítico 13
+CABELO;objeto;Sinal do voto de nazireu de Sansão, em que estava sua força.;sansao,dalila,nazireu,forca;Juízes 16
+ENIGMA;conceito;Desafio que Sansão propôs aos convidados da festa de casamento em Timnate.;sansao,festa,timnate,desafio;Juízes 14
+CHIFRE;objeto;Recipiente de azeite com que Samuel ungiu Davi.;samuel,davi,uncao,azeite;1 Samuel 16
+MARFIM;objeto;Material de que Salomão fez um grande trono.;salomao,trono,luxo;1 Reis 10
+ESPOSA;personagem;Quem a encontra, diz Provérbios, acha o bem.;proverbios,casamento,bem;Provérbios 18
+PAREDE;objeto;Lugar onde dedos escreveram durante o banquete de Belsazar.;belsazar,daniel,banquete,escrita;Daniel 5
+CREDOR;personagem;Quem emprestou quinhentos denários, na parábola de Jesus a Simão.;jesus,parabola,divida,perdao;Lucas 7
+DÍVIDA;conceito;O que o rei perdoou ao servo que lhe devia dez mil talentos.;jesus,parabola,rei,perdao;Mateus 18
+TOALHA;objeto;Peça com que Jesus enxugou os pés dos discípulos.;jesus,discipulos,lava pes,servico;João 13
+ORELHA;objeto;O que Pedro cortou do servo do sumo sacerdote no Getsêmani.;pedro,malco,getsemani,espada;João 18
+LENÇOL;objeto;Pano de linho com que José de Arimateia envolveu o corpo de Jesus.;jesus,jose de arimateia,sepultamento,linho;Marcos 15
+LÍNGUA;conceito;Órgão da fala, que em Pentecostes apareceu em forma de chamas sobre os discípulos.;pentecostes,fogo,discipulos,espirito;Atos 2
+CADEIA;objeto;Prisão ou corrente em que Pedro dormia preso na noite em que o anjo o libertou.;pedro,prisao,anjo,herodes;Atos 12
+PORTÃO;objeto;Peça de ferro que se abriu sozinha para Pedro sair da prisão.;pedro,prisao,anjo,libertacao;Atos 12
+TEATRO;lugar;Lugar onde a multidão se reuniu em Éfeso, gritando contra Paulo.;paulo,efeso,demetrio,multidao;Atos 19
+JANELA;objeto;Lugar de onde Êutico caiu durante a longa pregação de Paulo.;eutico,paulo,troas,queda;Atos 20
+MEMBRO;conceito;Parte do corpo que, segundo Paulo, compõe a igreja, cada um com sua função.;paulo,igreja,corpo;1 Coríntios 12
+OUVIDO;conceito;Parte do corpo que não pode dizer que não precisa do olho, segundo Paulo.;paulo,corpo,igreja;1 Coríntios 12
+CABEÇA;conceito;Título de Cristo em relação à igreja, que é o seu corpo.;cristo,igreja,corpo,paulo;Efésios 1
+PRÊMIO;conceito;O que, na corrida de Paulo, só um recebe, mas que todos devem buscar.;paulo,corrida,coroa,corintios;1 Coríntios 9
+ADOÇÃO;conceito;Condição de filhos de Deus que Paulo diz que recebemos pelo Espírito.;paulo,romanos,filhos,espirito;Romanos 8
+CRENTE;personagem;Quem crê em Cristo, nome comum dos primeiros discípulos.;igreja primitiva,fe,discipulo;Atos 2
+ÁRVORE;conceito;Planta cujas folhas servem para a cura das nações, na visão final.;apocalipse,vida,cura,cidade;Apocalipse 22
+LEVIATÃ;personagem;Monstro marinho descrito pelo Senhor a Jó.;jo,monstro,mar,deus;Jó 41
+BEEMOTE;personagem;Animal gigante descrito pelo Senhor a Jó.;jo,monstro,deus,forca;Jó 40
+FARINHA;objeto;O que não faltou na casa da viúva de Sarepta, por ordem de Elias.;elias,sarepta,viuva,milagre;1 Reis 17
+MORDOMO;personagem;Administrador que perdoou dívidas para garantir seu futuro, na parábola de Jesus.;jesus,parabola,divida,administrador;Lucas 16
+DEVEDOR;personagem;Quem devia dinheiro ao credor, na parábola de Jesus ao fariseu Simão.;jesus,parabola,credor,perdao;Lucas 7
+ESTOICO;povo;Filósofo de uma das escolas que debateram com Paulo em Atenas.;paulo,atenas,filosofia,areopago;Atos 17
+AVENTAL;objeto;Peça de pano que, segundo Atos, também levava a cura aos doentes de Éfeso.;paulo,efeso,cura,pano;Atos 19
+TUMULTO;acontecimento;Confusão provocada pelos ourives de Éfeso contra Paulo.;paulo,efeso,demetrio,diana;Atos 19
+CALÇADO;objeto;Item da armadura de Deus que representa o preparo do evangelho da paz.;paulo,armadura,paz,evangelho;Efésios 6
+ESPELHO;objeto;Objeto em que, segundo Paulo, vemos de modo confuso, até o dia de ver face a face.;paulo,amor,corintios,visao;1 Coríntios 13
+CORRIDA;conceito;Imagem usada por Paulo para a vida cristã, em que todos correm mas um recebe o prêmio.;paulo,premio,coroa,disciplina;1 Coríntios 9
+ENXERTO;conceito;Imagem de Paulo para os gentios unidos à oliveira de Israel.;paulo,oliveira,gentios,israel;Romanos 11
+CRISTÃO;personagem;Nome dado pela primeira vez aos discípulos, em Antioquia.;antioquia,discipulos,igreja,nome;Atos 11
+OMBREIRA;objeto;Lateral da porta onde se aplicou o sangue do cordeiro na primeira Páscoa.;pascoa,sangue,porta,egito;Êxodo 12
+QUEIXADA;objeto;Arma improvisada com que Sansão matou mil filisteus.;sansao,filisteus,jumento,batalha;Juízes 15
+CISTERNA;objeto;Reservatório de água em que Jeremias foi lançado.;jeremias,prisao,lama,profeta;Jeremias 38
+ALICERCE;objeto;Parte da casa que o homem prudente cavou fundo, na parábola de Jesus.;jesus,parabola,casa,rocha;Lucas 6
+ALQUEIRE;objeto;Vasilha de medir sob a qual ninguém esconde a lâmpada, segundo Jesus.;jesus,lampada,luz,sermao;Mateus 5
+PORTEIRO;personagem;Quem abre a porta ao pastor, na imagem de Jesus.;jesus,pastor,ovelhas,porta;João 10
+ÁREOPAGO;lugar;Colina de Atenas onde Paulo falou aos filósofos.;paulo,atenas,filosofos,discurso;Atos 17
+FILÓSOFO;personagem;Pensador como os epicureus e estoicos que debateram com Paulo em Atenas.;paulo,atenas,epicureus,estoicos;Atos 17
+EPICUREU;povo;Seguidor de uma escola filosófica que debateu com Paulo em Atenas.;paulo,atenas,filosofia,areopago;Atos 17
+EDIFÍCIO;conceito;Imagem de Paulo para a nova habitação celestial, não feita por mãos humanas.;paulo,corintios,ceu,tenda;2 Coríntios 5
+CRIATURA;conceito;Ser criado que, segundo Paulo, aguarda a revelação dos filhos de Deus.;paulo,romanos,criacao,esperanca;Romanos 8
+MINISTRO;personagem;Servo de Deus, título que Paulo dá às autoridades em Romanos.;paulo,romanos,autoridade,servo;Romanos 13
+PERDIÇÃO;conceito;Destino do caminho largo, segundo Jesus.;jesus,sermao,caminho,porta larga;Mateus 7
+SERVIDÃO;conceito;Condição dos israelitas no Egito, sob o faraó.;egito,israelitas,escravidao,farao;Êxodo 2
+SOBERANO;conceito;Título dado a Deus na oração dos discípulos, como Senhor do céu e da terra.;deus,oracao,discipulos,senhor;Atos 4
+TRIUNFO;conceito;Vitória que, segundo Paulo, Deus nos dá sempre em Cristo.;paulo,vitoria,cristo,corintios;2 Coríntios 2
+VOCAÇÃO;conceito;Chamado de Deus cujos dons, segundo Paulo, são irrevogáveis.;paulo,chamado,dons,romanos;Romanos 11
+UNGIDO;personagem;Aquele que recebeu unção, como Davi, e título do Messias.;davi,messias,uncao,oleo;1 Samuel 16

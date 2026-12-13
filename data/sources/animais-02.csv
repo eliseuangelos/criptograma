@@ -1,0 +1,116 @@
+#category=animais
+word;subtype;clue;tags;reference;sourceUrl
+SIRI;marinho;Crustáceo de patas achatadas que nada e vive em águas costeiras.;crustaceo,praia,mar,patas;Família Portunidae
+OSTRA;marinho;Molusco de concha rugosa que pode produzir pérolas.;molusco,perola,concha,mar;Família Ostreidae
+MORSA;marinho;Mamífero marinho de grandes presas, típico do Ártico.;mamifero,artico,presas,gelo;Odobenus rosmarus
+NARVAL;marinho;Baleia do Ártico cujo macho tem uma longa presa em espiral.;baleia,artico,presa,mar;Monodon monoceros
+CAÇÃO;marinho;Nome popular de pequenos tubarões no Brasil.;tubarao,mar,peixe;Superordem Selachimorpha
+MARLIM;marinho;Peixe de mar aberto, de bico longo e muito veloz.;peixe,mar,bico,pesca;Gênero Makaira
+PARGO;marinho;Peixe marinho de carne apreciada e cor avermelhada.;peixe,mar,pesca;Família Sparidae
+ATUM;marinho;Peixe marinho veloz de carne vermelha, muito usado em conservas.;peixe,mar,conserva,pesca;Gênero Thunnus
+SALMÃO;marinho;Peixe que vive no mar e sobe os rios para desovar.;peixe,rio,desova,mar;Salmo salar
+TAINHA;marinho;Peixe costeiro de grandes cardumes, conhecido por saltar fora d'água.;peixe,cardume,costa,pesca;Família Mugilidae
+CAVALA;marinho;Peixe marinho prateado, de corpo alongado, muito pescado.;peixe,mar,pesca,cardume;Scomberomorus cavalla
+BONITO;marinho;Peixe marinho da família do atum, de listras escuras no corpo.;peixe,mar,atum,pesca;Katsuwonus pelamis
+GAROUPA;marinho;Grande peixe de recifes, de boca larga e carne saborosa.;peixe,recife,mar,pesca;Família Serranidae
+ROBALO;marinho;Peixe de estuários e costas, muito procurado na pesca esportiva.;peixe,estuario,pesca,costa;Gênero Centropomus
+BADEJO;marinho;Peixe marinho de carne branca, comum nas costas.;peixe,mar,pesca;Gênero Mycteroperca
+CORVINA;marinho;Peixe costeiro que produz sons com a bexiga natatória.;peixe,costa,pesca,som;Família Sciaenidae
+MERLUZA;marinho;Peixe de carne branca e macia, muito consumido.;peixe,mar,pesca,carne branca;Gênero Merluccius
+ARENQUE;marinho;Pequeno peixe prateado de grandes cardumes no Atlântico Norte.;peixe,cardume,atlantico,mar;Clupea harengus
+ANCHOVA;marinho;Pequeno peixe prateado, comum em conservas.;peixe,cardume,conserva,mar;Família Engraulidae
+BACALHAU;marinho;Peixe do Atlântico Norte muito conservado em sal.;peixe,sal,atlantico,pesca;Gadus morhua
+LINGUADO;marinho;Peixe achatado que vive no fundo do mar, com os dois olhos de um lado só.;peixe,achatado,fundo,mar;Ordem Pleuronectiformes
+MEXILHÃO;marinho;Molusco de concha escura que vive preso às rochas.;molusco,concha,rochas,mar;Família Mytilidae
+ESPONJA;marinho;Animal marinho fixo, de corpo poroso, aproveitado em banhos.;mar,poros,fixo,banho;Filo Porifera
+ANÊMONA;marinho;Animal marinho fixo, de tentáculos coloridos, parente das águas-vivas.;mar,tentaculos,recife,colorido;Ordem Actiniaria
+CORAL;marinho;Pequeno animal que forma colônias de esqueleto duro, base dos recifes.;recife,mar,colonia,esqueleto;Classe Anthozoa
+RAIA;marinho;Peixe de corpo achatado que desliza pelo fundo do mar, parente do tubarão.;mar,achatado,tubarao;Superordem Batoidea
+ALPACA;terrestre;Mamífero andino criado por sua lã macia.;la,andes,mamifero,camelideo;Vicugna pacos
+ANTA;terrestre;Maior mamífero terrestre do Brasil, de focinho em forma de pequena tromba.;mamifero,brasil,floresta,focinho;Tapirus terrestris
+ANTÍLOPE;terrestre;Mamífero ágil e de chifres, típico das savanas da África.;savana,africa,chifres,veloz;Família Bovidae
+BÚFALO;terrestre;Grande bovino de chifres curvos, criado em várias regiões.;bovino,chifres,gado,mamifero;Bubalus bubalis
+CATETO;terrestre;Porco-do-mato brasileiro de colar claro no pescoço.;porco do mato,brasil,mata,mamifero;Pecari tajacu
+CHACAL;terrestre;Canídeo de porte médio que vive na África e na Ásia.;canideo,africa,savana,mamifero;Canis aureus
+COIOTE;terrestre;Canídeo norte-americano de uivo característico.;canideo,america do norte,uivo;Canis latrans
+FURÃO;terrestre;Pequeno mamífero de corpo alongado, da família das doninhas.;doninha,mamifero,estimacao;Mustela furo
+GUAXINIM;terrestre;Mamífero de olhos mascarados que costuma molhar o alimento antes de comer.;mamifero,mascara,agua;Procyon lotor
+IGUANA;terrestre;Réptil de crista no dorso, que se alimenta de folhas.;reptil,crista,tropical,folhas;Iguana iguana
+JAVALI;terrestre;Porco selvagem de presas pontudas.;porco,presas,mato,mamifero;Sus scrofa
+LEMING;terrestre;Pequeno roedor do norte europeu, de populações que oscilam muito.;roedor,artico,mamifero;Lemmus lemmus
+LINCE;terrestre;Felino de tufos de pelo nas pontas das orelhas.;felino,orelhas,floresta,mamifero;Lynx lynx
+LONTRA;terrestre;Mamífero de pelagem espessa e hábil nadador.;mamifero,rio,nadador,pelagem;Lontra longicaudis
+MACACO;terrestre;Primata de longos braços, muitas vezes com cauda.;primata,floresta,cauda,mamifero;Ordem Primates
+MARMOTA;terrestre;Roedor que hiberna em tocas durante o inverno.;roedor,hibernacao,toca,montanha;Gênero Marmota
+MICO;terrestre;Pequeno primata brasileiro, parente do sagui.;primata,brasil,mata atlantica,pequeno;Gênero Callithrix
+MUFLÃO;terrestre;Carneiro selvagem de grandes chifres espiralados.;carneiro,chifres,montanha,mamifero;Ovis aries musimon
+PACA;terrestre;Roedor brasileiro de pelagem manchada, que vive perto de rios.;roedor,brasil,rio,floresta;Cuniculus paca
+PREÁ;terrestre;Pequeno roedor brasileiro parecido com o porquinho-da-índia.;roedor,brasil,pequeno,campo;Cavia aperea
+QUATI;terrestre;Mamífero brasileiro de focinho comprido e cauda listrada.;mamifero,brasil,cauda,floresta;Nasua nasua
+RENA;terrestre;Cervídeo de regiões frias, que puxa trenós.;cervo,frio,trenó,artico;Rangifer tarandus
+SURICATO;terrestre;Pequeno mamífero africano que fica de pé para vigiar.;mamifero,africa,vigia,deserto;Suricata suricatta
+TAPIR;terrestre;Mamífero de focinho em pequena tromba, parente da anta.;mamifero,focinho,floresta,anta;Gênero Tapirus
+TOUPEIRA;terrestre;Pequeno mamífero que vive em galerias subterrâneas.;mamifero,subterraneo,tuneis,solo;Família Talpidae
+VEADO;terrestre;Mamífero de galhada, tímido e veloz, comum nas matas.;cervo,galhada,mata,mamifero;Família Cervidae
+VICUNHA;terrestre;Parente selvagem do lhama, de lã finíssima, dos Andes.;lama,andes,la,mamifero;Vicugna vicugna
+WOMBAT;terrestre;Marsupial australiano de corpo robusto que cava tocas.;marsupial,australia,toca,mamifero;Vombatus ursinus
+LHAMA;terrestre;Animal andino de pescoço longo, usado como animal de carga.;andes,carga,pescoco,mamifero;Lama glama
+ALCE;terrestre;Maior dos cervídeos, de enormes chifres espalmados.;cervo,chifres,norte,floresta;Alces alces
+TOURO;terrestre;Macho adulto do gado bovino.;boi,gado,fazenda,chifres;Bos taurus
+VITELO;terrestre;Filhote do gado bovino.;bezerro,gado,fazenda,filhote;Bos taurus
+POTRO;terrestre;Cavalo jovem, ainda não domado.;cavalo,fazenda,filhote,jovem;Equus caballus
+ÉGUA;terrestre;Fêmea do cavalo.;cavalo,fazenda,fêmea,potro;Equus caballus
+JEGUE;terrestre;Nome popular do jumento no Nordeste do Brasil.;jumento,nordeste,carga,sertao;Equus asinus
+LEITÃO;terrestre;Filhote de porco.;porco,fazenda,filhote;Sus scrofa domesticus
+COBAIA;terrestre;Roedor de pelagem macia criado como bicho de estimação.;roedor,estimacao,porquinho,pelagem;Cavia porcellus
+HAMSTER;terrestre;Pequeno roedor de bochechas grandes, criado como animal de estimação.;roedor,estimacao,bochechas,pequeno;Subfamília Cricetinae
+CACHORRO;terrestre;Mamífero doméstico, fiel companheiro do ser humano.;cao,estimacao,latido,casa;Canis lupus familiaris
+RATAZANA;terrestre;Grande roedor de esgotos e porões.;roedor,esgoto,cidade,cauda;Rattus norvegicus
+BISONTE;terrestre;Grande bovino europeu de ombros corcovados.;bovino,europa,corcova,floresta;Bison bonasus
+CARIBU;terrestre;Rena selvagem da América do Norte.;rena,america do norte,cervo,frio;Rangifer tarandus caribou
+CANÁRIO;aereo;Pequena ave de canto melodioso e plumagem amarela.;ave,canto,amarelo,gaiola;Serinus canaria
+CARDEAL;aereo;Ave de topete vermelho, comum no sul do Brasil.;ave,topete,vermelho,brasil;Paroaria coronata
+COTOVIA;aereo;Pequena ave que canta enquanto voa.;ave,canto,voo,campo;Alauda arvensis
+CUCO;aereo;Ave que põe seus ovos em ninhos alheios.;ave,ninho,ovos,canto;Cuculus canorus
+GARÇA;aereo;Ave pernalta de pescoço em S, que pesca em águas rasas.;ave,pernas,lagoa,pesca;Família Ardeidae
+GAVIÃO;aereo;Ave de rapina de voo planado e garras fortes.;ave,rapina,garras,voo;Família Accipitridae
+GRALHA;aereo;Ave de grasnado forte, da família dos corvos.;ave,corvo,grasnar,campo;Gênero Cyanocorax
+GRAÚNA;aereo;Ave toda preta, de canto potente, comum no Brasil.;ave,preto,canto,brasil;Gnorimopsar chopi
+GUARÁ;aereo;Ave de plumagem vermelho-vivo, típica de manguezais.;ave,vermelho,mangue,litoral;Eudocimus ruber
+HARPIA;aereo;Maior ave de rapina das Américas, de garras enormes.;ave,rapina,floresta,amazonia;Harpia harpyja
+MARRECO;aereo;Ave aquática parecida com o pato, de menor porte.;ave,lago,pato,agua;Família Anatidae
+MARITACA;aereo;Pequeno papagaio barulhento, de plumagem verde.;ave,papagaio,verde,barulho;Gênero Psittacara
+MUTUM;aereo;Grande ave da floresta, de plumagem escura e crista encaracolada.;ave,floresta,crista,brasil;Gênero Crax
+PARDAL;aereo;Pequena ave marrom, muito comum nas cidades.;ave,cidade,pequena,marrom;Passer domesticus
+PERU;aereo;Ave de papada vermelha, típica das ceias de fim de ano.;ave,papada,fazenda,ceia;Meleagris gallopavo
+ROUXINOL;aereo;Ave de canto muito celebrado, que costuma cantar à noite.;ave,canto,noite,poesia;Luscinia megarhynchos
+SABIÁ;aereo;Ave canora brasileira, símbolo nacional na poesia.;ave,canto,brasil,poesia;Gênero Turdus
+SERIEMA;aereo;Ave de pernas longas e crista, que come cobras.;ave,pernas,crista,cerrado;Cariama cristata
+TUIUIÚ;aereo;Grande ave do Pantanal, de pescoço vermelho.;ave,pantanal,pescoco,brasil;Jabiru mycteria
+UIRAPURU;aereo;Pequena ave amazônica cujo canto é cercado de lendas.;ave,canto,amazonia,lenda;Cyphorhinus arada
+JACU;aereo;Ave da mata atlântica de plumagem escura e pele nua no pescoço.;ave,mata atlantica,floresta;Gênero Penelope
+ALCATRAZ;aereo;Ave marinha que mergulha de grande altura para pescar.;ave,mar,mergulho,pesca;Família Sulidae
+AZULÃO;aereo;Pequena ave de cor azul-escura e canto belo.;ave,azul,canto,brasil;Cyanoloxia brissonii
+COLEIRO;aereo;Pequena ave de coleira escura no peito, apreciada pelo canto.;ave,canto,coleira,brasil;Sporophila caerulescens
+SUCURI;terrestre;Maior cobra do Brasil, que vive em rios e pântanos.;cobra,rio,pantano,constritora;Eunectes murinus
+CASCAVEL;terrestre;Cobra de guizo na ponta da cauda.;cobra,guizo,veneno,serpente;Gênero Crotalus
+SURUCUCU;terrestre;Maior serpente peçonhenta das Américas, de florestas úmidas.;cobra,veneno,floresta,serpente;Lachesis muta
+JARARACA;terrestre;Serpente peçonhenta brasileira, de desenho em V nas costas.;cobra,veneno,brasil,serpente;Bothrops jararaca
+CÁGADO;terrestre;Réptil de casco que vive em água doce, parecido com a tartaruga.;reptil,casco,rio,lagoa;Família Chelidae
+PERERECA;terrestre;Anfíbio de dedos com ventosas, que vive em árvores.;anfibio,arvore,coaxar,chuva;Família Hylidae
+CALANGO;terrestre;Pequeno lagarto que toma sol sobre pedras e muros.;lagarto,sol,pedras,reptil;Família Tropiduridae
+TEIÚ;terrestre;Grande lagarto brasileiro de língua bifurcada.;lagarto,brasil,reptil,lingua;Salvator merianae
+GECO;terrestre;Pequeno lagarto de patas aderentes que anda até no teto.;lagarto,patas,parede,reptil;Família Gekkonidae
+VARANO;terrestre;Grande lagarto carnívoro, como o dragão-de-komodo.;lagarto,reptil,carnivoro,komodo;Gênero Varanus
+PITON;terrestre;Serpente constritora de grande porte da África e da Ásia.;cobra,constritora,africa,asia;Família Pythonidae
+CAIMÃO;terrestre;Réptil parecido com o jacaré, de focinho mais curto.;reptil,jacare,rio,americas;Subfamília Caimaninae
+GIRINO;terrestre;Larva do sapo e da rã, que vive na água.;anfibio,larva,lagoa,sapo;Ordem Anura
+CUPIM;terrestre;Inseto social que se alimenta de madeira e constrói ninhos de terra.;inseto,madeira,colonia,ninho;Ordem Blattodea
+SAÚVA;terrestre;Formiga cortadeira que carrega folhas para o ninho.;formiga,folhas,colonia,inseto;Gênero Atta
+MOSQUITO;aereo;Inseto de picada coçante, transmissor de várias doenças.;inseto,picada,doenca,agua parada;Família Culicidae
+MUTUCA;aereo;Mosca grande cuja picada incomoda o gado.;inseto,mosca,gado,picada;Família Tabanidae
+VAGALUME;aereo;Inseto que emite luz própria à noite.;inseto,luz,noite,besouro;Família Lampyridae
+ZANGÃO;aereo;Macho da abelha, que não trabalha na colmeia.;abelha,colmeia,macho,inseto;Apis mellifera
+CARUNCHO;terrestre;Pequeno besouro que estraga grãos armazenados.;besouro,graos,inseto,praga;Família Bruchidae
+LACRAIA;terrestre;Animal de muitas patas e picada venenosa, que vive em locais úmidos.;patas,veneno,umido,aracnideo;Classe Chilopoda
+PULGÃO;terrestre;Pequeno inseto que suga a seiva das plantas.;inseto,plantas,seiva,praga;Família Aphididae

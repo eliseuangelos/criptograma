@@ -1,0 +1,165 @@
+#category=biblicas
+word;subtype;clue;tags;reference;sourceUrl
+ZILÁ;personagem;Uma das esposas de Lameque, mãe de Tubalcaim.;lameque,genealogia,mulher;Gênesis 4
+JABAL;personagem;Filho de Lameque, pai dos que habitam em tendas e criam gado.;lameque,tendas,gado;Gênesis 4
+JUBAL;personagem;Filho de Lameque, pai de todos os que tocam harpa e flauta.;lameque,musica,harpa;Gênesis 4
+ENOS;personagem;Filho de Sete, em cujos dias se começou a invocar o nome do Senhor.;sete,genealogia,adao;Gênesis 4
+CAINÃ;personagem;Filho de Enos, bisneto de Sete.;enos,genealogia,sete;Gênesis 5
+JEREDE;personagem;Pai de Enoque, descendente de Sete.;enoque,genealogia,sete;Gênesis 5
+JAFÉ;personagem;Um dos três filhos de Noé.;noe,filhos,arca,genealogia;Gênesis 9
+MADAI;personagem;Terceiro filho de Jafé na tabela das nações.;jafe,noe,nacoes;Gênesis 10
+JAVÃ;personagem;Quarto filho de Jafé na tabela das nações.;jafe,noe,nacoes;Gênesis 10
+TUBAL;personagem;Quinto filho de Jafé na tabela das nações.;jafe,noe,nacoes;Gênesis 10
+TIRAS;personagem;Sétimo e último filho de Jafé na tabela das nações.;jafe,noe,nacoes;Gênesis 10
+MAGOGUE;personagem;Filho de Jafé, cujo nome reaparece em visões de Ezequiel e do Apocalipse.;jafe,gogue,nacoes;Gênesis 10
+MESEQUE;personagem;Sexto filho de Jafé na tabela das nações.;jafe,noe,nacoes;Gênesis 10
+GÔMER;personagem;Mulher com quem o profeta Oseias se casou.;oseias,profeta,casamento;Oseias 1
+MIZRAIM;personagem;Filho de Cam, cujo nome é a forma hebraica de Egito.;cam,egito,nacoes;Gênesis 10
+NINRODE;personagem;Poderoso caçador diante do Senhor, fundador de reinos em Sinar.;cam,cacador,babel,reino;Gênesis 10
+ASSUR;personagem;Filho de Sem, citado na tabela das nações.;sem,assiria,nacoes;Gênesis 10
+ARFAXADE;personagem;Filho de Sem e ancestral de Abraão.;sem,genealogia,abraao;Gênesis 11
+PELEGUE;personagem;Descendente de Sem em cujos dias a terra foi repartida.;sem,genealogia,terra;Gênesis 10
+JOCTÃ;personagem;Irmão de Pelegue, pai de treze filhos citados em Gênesis 10.;pelegue,sem,genealogia;Gênesis 10
+SERUGUE;personagem;Bisavô de Abraão, filho de Reú.;abraao,genealogia,sem;Gênesis 11
+NAOR;personagem;Irmão de Abraão e avô de Rebeca.;abraao,rebeca,genealogia;Gênesis 11
+MILCA;personagem;Esposa de Naor, avó de Rebeca.;naor,rebeca,betuel;Gênesis 11
+ISCÁ;personagem;Filha de Harã e irmã de Milca, citada na genealogia de Abraão.;hara,milca,genealogia;Gênesis 11
+ABRÃO;personagem;Nome de Abraão antes de Deus mudá-lo.;abraao,patriarca,promessa;Gênesis 17
+SARAI;personagem;Nome de Sara antes de Deus mudá-lo.;sara,abraao,patriarca;Gênesis 17
+ELIEZER;personagem;Servo de Damasco que seria herdeiro de Abraão antes do nascimento de Isaque.;abraao,damasco,servo,herdeiro;Gênesis 15
+ANER;personagem;Amorreu aliado de Abrão.;abrao,amorreu,mamre;Gênesis 14
+ESCOL;personagem;Irmão de Mamre e de Aner, aliados de Abrão.;abrao,aner,mamre;Gênesis 14
+MAMRE;personagem;Amorreu aliado de Abrão, irmão de Escol e de Aner.;abrao,aner,escol;Gênesis 14
+FICOL;personagem;Chefe do exército de Abimeleque que firmou aliança com Abraão.;abraao,abimeleque,alianca;Gênesis 21
+QUETURA;personagem;Mulher que Abraão tomou depois da morte de Sara.;abraao,sara,esposa;Gênesis 25
+BETUEL;personagem;Pai de Rebeca e de Labão.;rebeca,labao,naor;Gênesis 24
+REBECA;personagem;Esposa de Isaque, mãe de Esaú e Jacó.;isaque,esau,jaco,esposa;Gênesis 24
+BASEMATE;personagem;Esposa de Esaú, filha de Ismael.;esau,ismael,esposa;Gênesis 36
+TIMNA;personagem;Concubina de Elifaz, filho de Esaú.;esau,elifaz,edom;Gênesis 36
+TEMÃ;personagem;Primeiro filho de Elifaz, neto de Esaú, e chefe edomita.;esau,edom,genealogia;Gênesis 36
+OMAR;personagem;Segundo filho de Elifaz, neto de Esaú.;esau,elifaz,edom;Gênesis 36
+QUENAZ;personagem;Quinto filho de Elifaz, neto de Esaú, e chefe edomita.;esau,elifaz,edom;Gênesis 36
+BILHA;personagem;Serva de Raquel, mãe de Dã e Naftali.;raquel,jaco,serva,da;Gênesis 30
+ZILPA;personagem;Serva de Leia, mãe de Gade e Aser.;leia,jaco,serva,gade;Gênesis 30
+GADE;personagem;Sétimo filho de Jacó, nascido da serva de Leia.;jaco,zilpa,tribo;Gênesis 30
+ASER;personagem;Oitavo filho de Jacó, nascido da serva de Leia.;jaco,zilpa,tribo;Gênesis 30
+LEVI;personagem;Terceiro filho de Jacó, ancestral da tribo sacerdotal.;jaco,leia,tribo,sacerdocio;Gênesis 29
+DINÁ;personagem;Filha de Jacó e Leia.;jaco,leia,siquem;Gênesis 34
+HAMOR;personagem;Príncipe heveu cujo filho Siquém desonrou Diná.;dina,siquem,jaco;Gênesis 34
+PEREZ;personagem;Filho de Judá e Tamar, ancestral de Davi.;juda,tamar,davi,genealogia;Gênesis 38
+ZERA;personagem;Gêmeo de Perez, cuja mão apareceu primeiro no parto.;juda,tamar,perez,gemeos;Gênesis 38
+HEZROM;personagem;Filho de Perez e ancestral de Davi.;perez,juda,davi,genealogia;Rute 4
+POTIFAR;personagem;Oficial egípcio, dono de José, cuja esposa o acusou falsamente.;jose,egito,prisao;Gênesis 39
+POTIFERA;personagem;Sacerdote de Om e pai de Asenate.;jose,asenate,egito;Gênesis 41
+ASENATE;personagem;Esposa egípcia de José, filha de um sacerdote de Om.;jose,egito,esposa;Gênesis 41
+SIFRÁ;personagem;Parteira hebreia que temeu a Deus e poupou os meninos no Egito.;parteira,egito,faraó,meninos;Êxodo 1
+GÉRSON;personagem;Primeiro filho de Moisés e Zípora.;moises,zipora,filho;Êxodo 2
+JETRO;personagem;Sacerdote de Midiã e sogro de Moisés.;moises,midia,sogro;Êxodo 3
+REUEL;personagem;Outro nome do sogro de Moisés, sacerdote de Midiã.;moises,midia,jetro;Êxodo 2
+HOBABE;personagem;Filho de Reuel, midianita convidado por Moisés a acompanhar Israel.;moises,deserto,midianita;Números 10
+NADABE;personagem;Filho mais velho de Arão, morto por oferecer fogo estranho.;arao,abiu,fogo,sacerdote;Levítico 10
+ABIÚ;personagem;Filho de Arão, morto com Nadabe por oferecer fogo estranho.;arao,nadabe,fogo,sacerdote;Levítico 10
+ELEAZAR;personagem;Filho de Arão que sucedeu o pai como sumo sacerdote.;arao,sacerdote,josue;Números 20
+ITAMAR;personagem;Filho de Arão, sacerdote.;arao,sacerdote,filho;Êxodo 6
+FINEIAS;personagem;Sacerdote, neto de Arão, que agiu com zelo em Sitim.;arao,sacerdote,zelo;Números 25
+CORÉ;personagem;Levita que se rebelou contra Moisés e Arão no deserto.;rebeliao,moises,arao,levita;Números 16
+DATÃ;personagem;Rubenita que se rebelou com Coré e Abirão.;core,abirao,rebeliao;Números 16
+ABIRÃO;personagem;Rubenita que se rebelou com Coré e Datã.;core,data,rebeliao;Números 16
+BEZALEL;personagem;Artesão cheio do Espírito que construiu a arca e o tabernáculo.;artesao,tabernaculo,arca;Êxodo 31
+AOLIABE;personagem;Artesão da tribo de Dã que ajudou Bezalel no tabernáculo.;bezalel,artesao,tabernaculo;Êxodo 31
+BALAÃO;personagem;Adivinho chamado para amaldiçoar Israel, cuja jumenta falou.;jumenta,balaque,moabe;Números 22
+BALAQUE;personagem;Rei de Moabe que contratou Balaão contra Israel.;balaao,moabe,rei;Números 22
+ZIPOR;personagem;Pai de Balaque, rei de Moabe.;balaque,moabe;Números 22
+BEOR;personagem;Pai do adivinho Balaão.;balaao,adivinho;Números 22
+SEOM;personagem;Rei dos amorreus derrotado por Israel no deserto.;amorreus,israel,rei,hesbom;Números 21
+OGUE;personagem;Rei de Basã, de cama de ferro, derrotado por Israel.;basa,gigante,rei,israel;Deuteronômio 3
+ZINRI;personagem;Israelita morto por Finéias por pecar abertamente com uma midianita.;fineias,sitim,cozbi;Números 25
+COZBI;personagem;Midianita morta por Finéias junto com Zinri.;zinri,fineias,midianita;Números 25
+JAIR;personagem;Juiz de Israel natural de Gileade, que teve trinta filhos.;juiz,gileade,filhos;Juízes 10
+MAQUIR;personagem;Filho de Manassés, ancestral dos gileaditas.;manasses,gileade,tribo;Números 26
+HOGLA;personagem;Uma das cinco filhas de Zelofeade que pediram herança.;zelofeade,heranca,filhas;Números 27
+TIRZA;personagem;Uma das cinco filhas de Zelofeade, que também deu nome a uma cidade do reino do norte.;zelofeade,heranca,filhas;Números 27
+JABIM;personagem;Rei de Canaã que oprimiu Israel até Débora e Baraque o vencerem.;sisera,debora,baraque,canaa;Juízes 4
+SÍSERA;personagem;General de Jabim morto por Jael com uma estaca de tenda.;jael,debora,baraque,tenda;Juízes 4
+HEBER;personagem;Queneu, marido de Jael, que viveu em paz com Jabim.;jael,sisera,queneu;Juízes 4
+TOLA;personagem;Juiz de Israel que governou vinte e três anos.;juiz,issacar,israel;Juízes 10
+ELOM;personagem;Juiz de Israel da tribo de Zebulom.;juiz,zebulom,israel;Juízes 12
+ABDOM;personagem;Juiz de Israel com quarenta filhos e trinta netos.;juiz,efraim,filhos;Juízes 12
+OTNIEL;personagem;Primeiro juiz de Israel, sobrinho de Calebe.;juiz,calebe,israel;Juízes 3
+EGLOM;personagem;Rei gordo de Moabe morto por Eúde.;eude,moabe,rei,juiz;Juízes 3
+EÚDE;personagem;Juiz canhoto da tribo de Benjamim que matou o rei Eglom.;juiz,eglom,canhoto;Juízes 3
+SANGAR;personagem;Juiz que matou seiscentos filisteus com uma aguilhada de bois.;juiz,filisteus,aguilhada;Juízes 3
+MANOÁ;personagem;Pai de Sansão, da tribo de Dã.;sansao,da,pai,anjo;Juízes 13
+MICA;personagem;Homem de Efraim que fez uma imagem de prata e contratou um levita.;efraim,levita,idolo;Juízes 17
+HOFNI;personagem;Filho do sacerdote Eli, morto com o irmão Finéias na batalha.;eli,fineias,silo,sacerdote;1 Samuel 4
+PENINA;personagem;Segunda esposa de Elcana, que provocava Ana.;elcana,ana,esposa;1 Samuel 1
+ICABÔ;personagem;Nome do filho de Finéias, nascido quando a arca foi tomada.;fineias,arca,filisteus;1 Samuel 4
+NAÁS;personagem;Rei amonita que cercou Jabes-Gileade, derrotado por Saul.;saul,amonitas,jabes;1 Samuel 11
+QUIS;personagem;Pai de Saul, da tribo de Benjamim.;saul,benjamim,pai;1 Samuel 9
+MERABE;personagem;Filha mais velha de Saul.;saul,filha,davi;1 Samuel 14
+MICAL;personagem;Filha de Saul que se casou com Davi.;saul,davi,esposa;1 Samuel 18
+AGAGUE;personagem;Rei amalequita poupado por Saul e morto por Samuel.;saul,samuel,amalequitas;1 Samuel 15
+DOEGUE;personagem;Edomita chefe dos pastores de Saul, que matou os sacerdotes de Nobe.;saul,nobe,sacerdotes,edomita;1 Samuel 22
+ABIATAR;personagem;Sacerdote que escapou da matança de Nobe e serviu a Davi.;davi,nobe,sacerdote;1 Samuel 22
+AQUIS;personagem;Rei filisteu de Gate que acolheu Davi quando fugia de Saul.;davi,gate,filisteus,rei;1 Samuel 27
+NABAL;personagem;Marido de Abigail, homem rico e grosseiro de Carmelo.;abigail,davi,carmelo,ovelhas;1 Samuel 25
+ZERUIA;personagem;Mãe de Joabe, Abisai e Asael, irmã de Davi.;davi,joabe,abisai,asael;2 Samuel 2
+ASAEL;personagem;Irmão de Joabe, veloz como uma gazela, morto por Abner.;joabe,abner,velocidade;2 Samuel 2
+AMASA;personagem;Comandante de Absalão, depois de Davi, morto por Joabe.;absalao,joabe,davi;2 Samuel 20
+SEBA;personagem;Benjamita que se rebelou contra Davi e foi decapitado.;rebeliao,davi,joabe,benjamim;2 Samuel 20
+ZIBA;personagem;Servo de Saul que cuidou de Mefibosete e depois o acusou.;saul,mefibosete,davi,servo;2 Samuel 9
+HUSAI;personagem;Arquita amigo de Davi que frustrou o conselho de Aitofel.;davi,absalao,aitofel,conselho;2 Samuel 17
+AITOFEL;personagem;Conselheiro de Davi que se uniu a Absalão e se enforcou.;davi,absalao,conselheiro;2 Samuel 17
+SIMEI;personagem;Benjamita que amaldiçoou Davi durante a fuga de Absalão.;davi,absalao,maldicao;2 Samuel 16
+BARZILAI;personagem;Gileadita idoso que sustentou Davi em Maanaim.;davi,gileade,maanaim;2 Samuel 17
+JONADABE;personagem;Primo de Amnom que lhe sugeriu o plano contra Tamar.;amnom,tamar,davi;2 Samuel 13
+AMNOM;personagem;Filho mais velho de Davi, morto por Absalão depois de violentar Tamar.;davi,tamar,absalao;2 Samuel 13
+MAACA;personagem;Esposa de Davi e mãe de Absalão.;davi,absalao,esposa;2 Samuel 3
+RISPA;personagem;Concubina de Saul que guardou os corpos de seus filhos.;saul,concubina,luto;2 Samuel 21
+ARAUNA;personagem;Jebuseu cuja eira Davi comprou para erguer um altar.;davi,eira,altar,jebuseu;2 Samuel 24
+BENAIA;personagem;Chefe da guarda de Davi que serviu depois a Salomão.;davi,salomao,guarda;1 Reis 2
+ZADOQUE;personagem;Sacerdote fiel a Davi que ungiu Salomão como rei.;davi,salomao,sacerdote;1 Reis 1
+ADONIAS;personagem;Filho de Davi que tentou tomar o trono antes de Salomão.;davi,salomao,trono;1 Reis 1
+ABISAGUE;personagem;Sunamita jovem que cuidou do rei Davi em sua velhice.;davi,sunamita,velhice;1 Reis 1
+ABIAS;personagem;Rei de Judá, filho de Roboão.;roboao,juda,rei;1 Reis 15
+BAASA;personagem;Rei de Israel que fez guerra contra Asa, de Judá.;israel,rei,asa,juda;1 Reis 15
+ONRI;personagem;Rei de Israel que fundou a cidade de Samaria.;samaria,acabe,israel,rei;1 Reis 16
+JORÃO;personagem;Rei de Israel, filho de Acabe, que lutou contra Moabe.;acabe,israel,rei,moabe;2 Reis 3
+ACAZIAS;personagem;Rei de Israel que caiu de uma janela e consultou Baal-Zebube.;israel,rei,elias,baal;2 Reis 1
+JOÁS;personagem;Rei de Judá coroado aos sete anos de idade.;juda,rei,joiada,templo;2 Reis 11
+AMAZIAS;personagem;Rei de Judá, filho de Joás, que derrotou Edom.;juda,rei,joas,edom;2 Reis 14
+JOTÃO;personagem;Rei de Judá, filho de Uzias, que reinou com retidão.;juda,rei,uzias;2 Reis 15
+ACAZ;personagem;Rei de Judá, pai de Ezequias, que buscou a ajuda da Assíria.;juda,rei,ezequias,assiria;2 Reis 16
+AMOM;personagem;Rei de Judá, pai de Josias, assassinado pelos próprios servos.;juda,rei,josias;2 Reis 21
+GEDALIAS;personagem;Governador de Judá nomeado pelos babilônios, assassinado por Ismael.;juda,babilonia,governador;2 Reis 25
+SALUM;personagem;Rei de Israel que reinou apenas um mês.;israel,rei,assassinato;2 Reis 15
+MENAÉM;personagem;Rei de Israel que pagou tributo à Assíria.;israel,rei,assiria,tributo;2 Reis 15
+PECAÍAS;personagem;Rei de Israel, filho de Menaém, assassinado por Peca.;israel,rei,menaem,peca;2 Reis 15
+PECA;personagem;Rei de Israel que se aliou a Rezim contra Judá.;israel,rei,rezim,juda;2 Reis 15
+REZIM;personagem;Rei da Síria aliado de Peca contra Judá.;siria,rei,peca,acaz;2 Reis 16
+HAZAEL;personagem;Rei da Síria cuja unção foi ordenada a Elias.;siria,rei,elias,eliseu;1 Reis 19
+GEAZI;personagem;Servo de Eliseu castigado com a lepra de Naamã por sua cobiça.;eliseu,naama,lepra,cobica;2 Reis 5
+SUNAMITA;personagem;Mulher de Suném que hospedou Eliseu e teve o filho ressuscitado.;eliseu,sunem,milagre;2 Reis 4
+MICAÍAS;personagem;Profeta que previu a derrota do rei Acabe em Ramote de Gileade.;acabe,profeta,ramote,josafa;1 Reis 22
+HILQUIAS;personagem;Sumo sacerdote que achou o livro da Lei no templo.;josias,livro da lei,templo;2 Reis 22
+SAFÃ;personagem;Escrivão que leu ao rei Josias o livro da Lei.;josias,escrivao,lei;2 Reis 22
+AICÃO;personagem;Filho de Safã, enviado por Josias a consultar a profetisa Hulda.;josias,hulda,safa;2 Reis 22
+ACBOR;personagem;Oficial de Josias enviado a consultar a profetisa Hulda.;josias,hulda,lei;2 Reis 22
+ASAÍAS;personagem;Servo do rei Josias enviado a consultar a profetisa Hulda.;josias,hulda,lei;2 Reis 22
+JABEZ;personagem;Homem honrado que pediu a Deus que alargasse seu território.;oracao,bencao,juda;1 Crônicas 4
+HEMÃ;personagem;Cantor levita do tempo de Davi.;levita,musica,davi;1 Crônicas 6
+LEMUEL;personagem;Rei cujas palavras a mãe ensinou, em Provérbios.;proverbios,rei,mae,sabedoria;Provérbios 31
+AGUR;personagem;Autor de uma coletânea de ditos em Provérbios.;proverbios,sabedoria;Provérbios 30
+ELIÚ;personagem;Jovem que falou depois dos três amigos de Jó.;jo,amigos,sofrimento;Jó 32
+HANANIAS;personagem;Um dos jovens judeus levados à Babilônia, chamado também Sadraque.;daniel,sadraque,babilonia;Daniel 1
+MISAEL;personagem;Um dos jovens judeus levados à Babilônia, chamado também Mesaque.;daniel,mesaque,babilonia;Daniel 1
+AZARIAS;personagem;Um dos jovens judeus levados à Babilônia, chamado também Abede-Nego.;daniel,babilonia,fornalha;Daniel 1
+MESAQUE;personagem;Nome babilônico de Misael, lançado na fornalha com seus amigos.;daniel,fornalha,babilonia;Daniel 3
+DARIO;personagem;Rei medo que lançou Daniel na cova dos leões.;daniel,leoes,medo,rei;Daniel 6
+CIRO;personagem;Rei persa que permitiu aos judeus voltarem a Jerusalém.;persia,retorno,rei,templo;Esdras 1
+HAMÃ;personagem;Ministro persa que tramou exterminar os judeus.;ester,mardoqueu,persia,purim;Ester 3
+ZERES;personagem;Esposa de Hamã que sugeriu a forca de cinquenta côvados.;hama,ester,forca;Ester 5
+JESUA;personagem;Sumo sacerdote que voltou do exílio com Zorobabel.;sacerdote,exilio,zorobabel;Esdras 2
+GESÉM;personagem;Árabe que se opôs a Neemias e à reconstrução dos muros.;neemias,muros,oposicao;Neemias 2
+HANANI;personagem;Irmão de Neemias que lhe trouxe notícias de Jerusalém.;neemias,jerusalem,muros;Neemias 1
+AGEU;personagem;Profeta que incentivou a reconstrução do templo.;profeta,templo,reconstrucao;Ageu 1

@@ -1,0 +1,19 @@
+[
+  { "id": "pastoreio", "keywords": ["pastor", "ovelha", "rebanho", "cordeiro", "cajado"], "tags": ["pastor", "ovelhas", "rebanho", "cajado", "salmos", "davi", "fazenda"] },
+  { "id": "natal", "keywords": ["natal", "nascimento", "menino", "presepio", "belem", "estrela"], "tags": ["natal", "belem", "magos", "estrela", "jesus", "pastores", "anjo", "maria", "presente"] },
+  { "id": "criacao", "keywords": ["criacao", "criador", "mundo", "jardim", "principio", "natureza"], "tags": ["criacao", "eden", "adao", "eva", "jardim", "natureza", "principio"] },
+  { "id": "diluvio", "keywords": ["noe", "arca", "diluvio", "chuva", "arco"], "tags": ["noe", "arca", "diluvio", "chuva", "animais", "juizo", "montanha"] },
+  { "id": "exodo", "keywords": ["moises", "egito", "libertacao", "liberdade", "pascoa", "deserto"], "tags": ["moises", "egito", "farao", "libertacao", "deserto", "marvermelho", "pascoa"] },
+  { "id": "fe", "keywords": ["fe", "esperanca", "confianca", "crer", "acreditar", "salvacao"], "tags": ["fe", "graca", "salvacao", "escudo", "armadura", "oracao"] },
+  { "id": "amor", "keywords": ["amor", "amar", "caridade", "carinho", "misericordia"], "tags": ["graca", "salvacao", "misericordia", "perdao", "esposa", "casamento"] },
+  { "id": "louvor", "keywords": ["louvor", "louvar", "cantar", "canto", "musica", "aleluia", "adoracao"], "tags": ["louvor", "musica", "salmos", "davi", "harpa", "adoracao", "cantico"] },
+  { "id": "sabedoria", "keywords": ["sabedoria", "sabio", "conhecimento", "entendimento", "ensino"], "tags": ["sabedoria", "salomao", "rei", "ensino", "mestre"] },
+  { "id": "batalha", "keywords": ["batalha", "guerra", "soldado", "vitoria", "forca", "coragem", "luta"], "tags": ["batalha", "guerra", "golias", "davi", "espada", "escudo", "exercito", "forca"] },
+  { "id": "flores", "keywords": ["flor", "jardim", "primavera", "perfume", "buque"], "tags": ["flor", "jardim", "perfume", "primavera", "petalas"] },
+  { "id": "mar", "keywords": ["mar", "oceano", "praia", "onda", "marinheiro", "pescador", "navio"], "tags": ["mar", "oceano", "pescador", "galileia", "praia", "onda", "ilha"] },
+  { "id": "animais", "keywords": ["animal", "bicho", "fauna", "selva", "floresta", "campo"], "tags": ["animais", "selva", "savana", "fazenda", "floresta", "mamifero"] },
+  { "id": "familia", "keywords": ["familia", "pai", "mae", "filho", "irmao", "casamento", "esposa"], "tags": ["familia", "irmaos", "esposa", "sogra", "filho", "pai", "casamento", "genealogia"] },
+  { "id": "oracao", "keywords": ["oracao", "orar", "rezar", "jejum", "pedir"], "tags": ["oracao", "jejum", "louvor", "jesus", "painosso"] },
+  { "id": "luz", "keywords": ["luz", "sol", "dia", "aurora", "amanhecer", "claridade", "lua"], "tags": ["luz", "sol", "aurora", "amanhecer", "ceu", "estrela", "fogo"] },
+  { "id": "agua", "keywords": ["agua", "rio", "chuva", "tempestade", "lago", "fonte"], "tags": ["agua", "rio", "chuva", "lago", "tempestade", "diluvio", "mar"] }
+]

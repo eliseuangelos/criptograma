@@ -1,0 +1,12 @@
+# MODELO DE IMPORTAÇÃO — copie este arquivo para data/sources/ (ex.: data/sources/lote-02.csv), preencha e rode: npm run bank:build
+# Separador de colunas: ponto e vírgula (;). NÃO use ";" dentro da dica. Tags separadas por vírgula (são normalizadas: minúsculas, sem acento).
+# category: biblicas | animais | plantas_natureza   (ou use uma linha "#category=biblicas" no topo e omita a coluna)
+# Regras: uma única palavra real (sem hífen nem espaço) com 4 a 8 letras (acentos não contam); a dica deve ser verdadeira, simples e NÃO conter a resposta.
+# Bíblicas: reference = livro do cânon protestante (66 livros) + capítulo, ex.: Gênesis 6. Nada de apócrifos/deuterocanônicos.
+# Animais e plantas: reference = nome científico ou fonte lexical/institucional confiável; sourceUrl (opcional) = endereço da fonte (https://...).
+# Cada palavra só pode existir uma vez em todo o banco (o validador acusa repetições, mesmo entre categorias).
+word;category;subtype;clue;tags;reference;sourceUrl
+# Exemplos (remova o "#" do início da linha para importar):
+# ELIÚ;biblicas;personagem;Jovem que falou depois dos três amigos de Jó.;jo,amigos,sofrimento;Jó 32;
+# ANTA;animais;terrestre;Maior mamífero terrestre do Brasil, de focinho em forma de pequena tromba.;mamifero,brasil,floresta;Tapirus terrestris;
+# JACA;plantas_natureza;fruto;Grande fruto tropical de casca com espinhos moles e gomos amarelos adocicados.;fruta,tropical,arvore;Artocarpus heterophyllus;

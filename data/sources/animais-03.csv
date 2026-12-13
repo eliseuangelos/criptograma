@@ -1,0 +1,53 @@
+#category=animais
+word;subtype;clue;tags;reference;sourceUrl
+ARIRANHA;terrestre;Grande lontra amazônica que vive em grupos familiares.;lontra,amazonia,rio,mamifero;Pteronura brasiliensis
+ZORRILHO;terrestre;Mamífero que libera líquido malcheiroso para se defender.;mamifero,cheiro,defesa;Família Mephitidae
+MARACAJÁ;terrestre;Pequeno felino brasileiro, ótimo escalador de árvores.;felino,brasil,arvore,mamifero;Leopardus wiedii
+SERELEPE;terrestre;Esquilo brasileiro de cauda felpuda.;esquilo,brasil,cauda,mata;Guerlinguetus brasiliensis
+MURIQUI;terrestre;Maior primata das Américas, ameaçado, da mata atlântica.;primata,mata atlantica,ameacado;Gênero Brachyteles
+UACARI;terrestre;Primata amazônico de rosto vermelho e cauda curta.;primata,amazonia,rosto vermelho;Gênero Cacajao
+CUÍCA;terrestre;Pequeno marsupial brasileiro de cauda longa, que também dá nome a um instrumento do samba.;marsupial,brasil,cauda;Família Didelphidae
+MANGUSTO;terrestre;Pequeno mamífero ágil que enfrenta cobras venenosas.;mamifero,cobra,africa,asia;Família Herpestidae
+FENECO;terrestre;Pequena raposa do deserto, de orelhas enormes.;raposa,deserto,orelhas;Vulpes zerda
+OCELOTE;terrestre;Felino de pelagem manchada, das florestas americanas.;felino,manchas,americas;Leopardus pardalis
+CAMURÇA;terrestre;Mamífero de montanha, parente da cabra, de chifres curtos e curvos.;montanha,cabra,chifres;Rupicapra rupicapra
+BABUÍNO;terrestre;Primata africano de focinho comprido que passa muito tempo no chão.;primata,africa,savana,focinho;Gênero Papio
+MANDRIL;terrestre;Primata africano de rosto colorido em vermelho e azul.;primata,africa,rosto colorido;Mandrillus sphinx
+OKAPI;terrestre;Parente da girafa de listras nas patas, que vive em florestas da África.;girafa,africa,floresta,listras;Okapia johnstoni
+IAQUE;terrestre;Bovino de pelagem longa que vive nas montanhas do Himalaia.;bovino,himalaia,montanha,pelagem;Bos grunniens
+ZEBU;terrestre;Bovino de corcova nas costas, comum na pecuária brasileira.;bovino,corcova,gado,fazenda;Bos indicus
+ARMINHO;terrestre;Pequeno mamífero cuja pelagem fica branca no inverno.;mamifero,inverno,branco,pelagem;Mustela erminea
+VISON;terrestre;Pequeno mamífero de pelagem macia, criado por sua pele.;mamifero,pelagem,rio;Neovison vison
+EQUIDNA;terrestre;Mamífero australiano coberto de espinhos que põe ovos.;australia,espinhos,ovos,mamifero;Família Tachyglossidae
+GIBÃO;terrestre;Primata de braços muito longos que se move balançando nas árvores.;primata,bracos,floresta,asia;Família Hylobatidae
+IRARA;terrestre;Mamífero brasileiro ágil, de pelagem escura e cabeça clara, que gosta de mel.;mamifero,brasil,mel,floresta;Eira barbara
+CORMORÃO;marinho;Ave marinha mergulhadora de plumagem escura.;ave,mar,mergulho,pesca;Família Phalacrocoracidae
+FRAGATA;marinho;Ave marinha de grande envergadura, cujo macho infla uma bolsa vermelha no peito.;ave,mar,voo,bolsa;Família Fregatidae
+ATOBÁ;marinho;Ave marinha que mergulha para pescar, de bico forte e pontudo.;ave,mar,pesca,mergulho;Gênero Sula
+BIGUÁ;aereo;Ave mergulhadora de plumagem escura, comum em rios e lagoas.;ave,rio,mergulho,pesca;Nannopterum brasilianus
+MANTA;marinho;Raia gigante de nadadeiras em forma de asas.;raia,mar,asas,gigante;Gênero Mobula
+NAUTILO;marinho;Molusco marinho de concha em espiral dividida em câmaras.;molusco,concha,espiral,mar;Gênero Nautilus
+OPILIÃO;terrestre;Aracnídeo de patas finíssimas e muito longas, parecido com uma aranha.;aracnideo,patas,aranha;Ordem Opiliones
+EMBUÁ;terrestre;Animal de corpo cilíndrico e muitas patas, que se enrola ao ser tocado.;patas,enrolar,solo,umido;Classe Diplopoda
+LESMA;terrestre;Molusco terrestre sem concha, que deixa um rastro de muco.;molusco,muco,umido,jardim;Ordem Stylommatophora
+CARAMUJO;terrestre;Molusco de concha que vive em terra ou na água.;molusco,concha,lento;Classe Gastropoda
+OURIÇO;terrestre;Mamífero coberto de espinhos que se enrola ao ser ameaçado.;mamifero,espinhos,enrolar,jardim;Família Erinaceidae
+TATURANA;terrestre;Lagarta peluda cujo contato provoca queimação.;lagarta,pelos,queimadura,mariposa;Gênero Lonomia
+BARBEIRO;terrestre;Inseto que se alimenta de sangue e transmite a doença de Chagas.;inseto,sangue,chagas,doenca;Subfamília Triatominae
+LAGARTA;terrestre;Larva de borboleta ou mariposa, que se alimenta de folhas.;larva,borboleta,folhas,casulo;Ordem Lepidoptera
+FAISÃO;terrestre;Ave de plumagem vistosa e cauda longa, criada para caça e ornamentação.;ave,plumagem,cauda,caca;Phasianus colchicus
+JAÇANÃ;aereo;Ave de patas e dedos muito longos que caminha sobre plantas aquáticas.;ave,lago,patas,dedos;Jacana jacana
+JURITI;aereo;Pequena pomba de canto triste, comum nas matas e quintais.;ave,pomba,canto,mata;Gênero Leptotila
+PATATIVA;aereo;Pequena ave canora do sertão, símbolo da poesia popular nordestina.;ave,canto,sertao,nordeste;Sporophila plumbea
+ARAPONGA;aereo;Ave de canto metálico que lembra golpes de martelo na bigorna.;ave,canto,mata atlantica,metal;Procnias nudicollis
+SANHAÇO;aereo;Pequena ave de plumagem azulada, que gosta de frutas.;ave,frutas,azul,jardim;Gênero Thraupis
+TUCANUÇU;aereo;Maior tucano do Brasil, de grande bico alaranjado.;ave,bico,tucano,pantanal;Ramphastos toco
+CÓNDOR;aereo;Grande ave de rapina dos Andes, de envergadura imensa.;ave,andes,rapina,voo;Vultur gryphus
+GUIRA;aereo;Ave de crista arrepiada e hábitos em bando, comum nos campos do Brasil.;ave,crista,bando,campo;Guira guira
+CHOPIM;aereo;Ave preta que deposita ovos nos ninhos de outras aves.;ave,preto,ninho,ovos;Molothrus bonariensis
+CURIÓ;aereo;Pequena ave canora de plumagem escura e ventre alaranjado.;ave,canto,pequena,brasil;Sporophila angolensis
+JANDAIA;aereo;Ave da família dos papagaios, de cabeça amarela e corpo verde.;ave,papagaio,amarelo,nordeste;Aratinga jandaya
+CACATUA;aereo;Ave de topete móvel e plumagem clara, da Oceania.;ave,topete,oceania,papagaio;Gênero Cacatua
+TIRIBA;aereo;Pequeno papagaio de cauda longa e avermelhada.;ave,papagaio,verde,cauda;Gênero Pyrrhura
+SAIRA;aereo;Pequena ave de plumagem colorida, que se alimenta de frutas e insetos.;ave,colorida,frutas;Gênero Tangara
+FRANGO;terrestre;Galinha ou galo jovem, criado para consumo.;ave,fazenda,granja,galinha;Gallus gallus domesticus

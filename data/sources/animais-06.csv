@@ -1,0 +1,10 @@
+#category=animais
+word;subtype;clue;tags;reference;sourceUrl
+MUÇURANA;terrestre;Cobra preta não peçonhenta que caça outras serpentes.;cobra,preto,caca,serpente;Boiruna maculata
+JANDAÍRA;aereo;Abelha sem ferrão do Nordeste, produtora de mel.;abelha,mel,nordeste,inseto;Melipona subnitida
+JATAÍ;aereo;Pequena abelha sem ferrão, produtora de mel delicado.;abelha,mel,pequena,inseto;Tetragonisca angustula
+ÁCARO;terrestre;Pequeno aracnídeo, muitas vezes microscópico, como os que vivem na poeira.;aracnideo,microscopico,poeira;Subclasse Acari
+CURURU;terrestre;Sapo grande de glândulas de veneno atrás dos olhos.;sapo,veneno,anfibio,brasil;Gênero Rhinella
+CATITA;terrestre;Pequeno marsupial brasileiro de olhos grandes, ágil em árvores e arbustos.;marsupial,brasil,cauda;Gênero Marmosops
+MOCÓ;terrestre;Roedor das pedras do sertão, ágil em rochedos.;roedor,sertao,rochas,nordeste;Kerodon rupestris
+PARATI;marinho;Peixe parecido com a tainha, de cardumes costeiros.;peixe,cardume,costa,tainha;Mugil curema
